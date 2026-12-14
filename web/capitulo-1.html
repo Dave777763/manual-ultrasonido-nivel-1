@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capítulo 1: Principios de Ultrasonido · Manual de Ultrasonido Nivel I</title>
+<link rel="stylesheet" href="css/estilo.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script src="js/busqueda.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/lector.js" defer></script>
+</head>
+<body data-archivo="capitulo-1.html">
+<header class="barra">
+<button class="btn-menu" id="btn-menu" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+<a class="marca" href="index.html">Manual de Ultrasonido Nivel I</a>
+<button class="btn-escuchar" id="btn-escuchar" type="button" aria-pressed="false" title="Escuchar el contenido">&#128264; <span>Escuchar</span></button>
+<div class="buscador">
+<input type="search" id="q" placeholder="Buscar en el manual…" autocomplete="off" aria-label="Buscar">
+<div id="resultados" class="resultados" hidden></div>
+</div>
+</header>
+<aside class="lateral" id="lateral">
+<details class="caps" open><summary>Capítulos</summary><ul>
+<li><a href="index.html">Portada e índice</a></li>
+<li><a href="introduccion.html">Introducción</a></li>
+<li><a class="actual" href="capitulo-1.html">Capítulo 1: Principios de Ultrasonido</a></li>
+<li><a href="capitulo-2.html">Capítulo 2: Introducción al Equipo Ultrasónico</a></li>
+<li><a href="capitulo-3.html">Capítulo 3: Técnicas de Inspección</a></li>
+<li><a href="capitulo-4.html">Capítulo 4: Consideraciones Prácticas</a></li>
+<li><a href="capitulo-5.html">Capítulo 5: Procedimientos de Calibración</a></li>
+<li><a href="capitulo-6.html">Capítulo 6: Ejercicios Prácticos usando el USM 35</a></li>
+<li><a href="capitulo-7.html">Capítulo 7: Códigos y Especificaciones</a></li>
+<li><a href="capitulo-8.html">Capítulo 8: Tablas y Fórmulas</a></li>
+</ul></details>
+<div class="esquema-t">En esta página</div>
+<ul class="esquema" id="esquema">
+<li class="n1"><a href="#cap-1">Capítulo 1: Principios de Ultrasonido</a></li>
+<li class="n2"><a href="#c1-i">i. Principios de Ultrasonido</a></li>
+<li class="n2"><a href="#c1-ii">ii. Inspección por ultrasonido</a></li>
+<li class="n2"><a href="#c1-iii">iii. Onda Ultrasónica</a></li>
+<li class="n3"><a href="#c1-iii-1">1. Ciclo</a></li>
+<li class="n3"><a href="#c1-iii-2">2. Longitud de Onda</a></li>
+<li class="n3"><a href="#c1-iii-3">3. Frecuencia</a></li>
+<li class="n3"><a href="#c1-iii-4">4. Velocidad Acústica</a></li>
+<li class="n2"><a href="#c1-iv">iv. Modos de Onda</a></li>
+<li class="n2"><a href="#c1-v">v. Generación de Vibraciones Ultrasónicas</a></li>
+<li class="n2"><a href="#c1-vi">vi. Características de Propagación de la Onda Ultrasónica</a></li>
+</ul>
+</aside>
+<div class="velo" id="velo"></div>
+<main><article>
+<span class="pag" id="pag-16" data-pag="16"></span>
+<h1 id="cap-1">Capítulo 1: Principios de Ultrasonido</h1>
+
+<h2 id="c1-i">i. Principios de Ultrasonido</h2>
+
+<p>El <em>ultrasonido</em> no se diferencia, en cuanto a sus características fundamentales, del sonido perceptible a través del oído del ser humano. Dicho con sencillez, son ondas acústicas de idéntica naturaleza que las ondas sónicas. Ahora bien, ¿qué sucede en la materia a través de la cual se propaga el ultrasonido?.</p>
+
+<p>Bueno, para responder a la pregunta en primer lugar vamos a suponer que la materia se compone de pequeñas partículas que se encuentran unidas entre sí por medio de fuerzas elásticas, veamos la figura No. 2:</p>
+
+<p>Siendo así, es factible que pueda existir un movimiento de dichas partículas a partir de su posición fija. Basándose en lo anterior, si una de estas partículas se empuja, empieza a oscilar y comunica su energía a las partículas vecinas.</p>
+
+<figure id="fig-1"><img src="img/p016-fig01.png" alt="Modelo de cuerpo elástico: partículas unidas por resortes" loading="lazy">
+<figcaption><b>Figura No. 1:</b> Modelo de Cuerpo Elástico</figcaption></figure>
+
+<p>La energía se propaga, por tanto, a través de las partículas individuales de la materia. El número de oscilaciones o vibraciones de las partículas nos indica si se trata de sonido perceptible por el oído humano o de <em>ultrasonido</em>.</p>
+
+<p>En el sonido perceptible el número de oscilaciones se encuentra en un rango de entre 16 a 20,000 ciclos/segundo, mientras que al tratarse de ultrasonido es superior a los 20,000 ciclos/segundo. Por lo tanto, estos 20,000 ciclos/segundo son el límite entre el sonido perceptible y el ultrasonido, este valor ha sido fijado arbitrariamente.</p>
+
+<p>En la inspección de materiales por ultrasonido las frecuencias son, por regla general, notablemente más elevadas y varían entre 0.5 y 25 millones de ciclos/segundo (figura No. 3). Sin embargo, existen aplicaciones para frecuencias tan bajas como 25,000 ciclos/segundo y tan altas como 200 millones de ciclos/segundo.</p>
+
+<span class="pag" id="pag-17" data-pag="17"></span>
+<p>La facilidad con la cual viaja el sonido depende, sobre todo, de su frecuencia y la naturaleza del medio. Con frecuencias mayores a 100,000 ciclos / segundo, y gracias a su energía, el ultrasonido forma un haz, similar a la luz, por lo que puede ser utilizado para rastrear el volumen de un material. Un haz ultrasónico cumple con algunas reglas físicas de óptica por lo que puede ser reflejado, refractado, difractado y absorbido.</p>
+
+<figure id="fig-2"><img src="img/p017-fig02.png" alt="Escala de frecuencias: infrasonido, sonido (16 Hz a 20 KHz), ultrasonido de aplicaciones industriales (0.5 MHz a 25 MHz) e hipersonido hasta 200 MHz" loading="lazy">
+<figcaption><b>Figura No. 2:</b> Ondas Acústicas</figcaption></figure>
+
+<p>Por principio, las ondas ultrasónicas pueden propagarse a través de todos los medios donde existe materia, esto es, átomos o partículas capaces de vibrar, por lo que, se considera, se propagan a través de sólidos, líquidos y gases. Por el contrario, no pueden propagarse en el vacío, por no existir materia que las sustente. El movimiento que se presenta de los átomos es extremadamente pequeño, al desplazamiento máximo de un átomo desde su posición original se le conoce como <em>amplitud</em>. La prueba por <em>ultrasonido</em> emplea esfuerzos de baja amplitud los cuales no afectan permanentemente a los materiales.</p>
+
+<h2 id="c1-ii">ii. Inspección por ultrasonido</h2>
+
+<p>La inspección ultrasónica actualmente se realiza por el método básico en el cual:</p>
+
+<p>“El ultrasonido se transmite y se propaga dentro de una pieza hasta que es reflejado; el ultrasonido reflejado regresa a un receptor proporcionándole información acerca de su recorrido; la información proporcionada se basa en la cantidad de energía reflejada del ultrasonido y en la distancia recorrida por el ultrasonido”.</p>
+
+<p>El principio físico en el que se basa la inspección por <em>ultrasonido</em> es el hecho que los materiales diferentes presentan diferentes <em>“Impedancias Acústicas”</em>.</p>
+
+<h4>Sistema de inspección ultrasónica</h4>
+
+<p>Cuando se lleva a cabo una inspección por ultrasonido industrial, tanto para la detección de fallas como para la medición de espesores, se requiere del uso de un Sistema de Inspección Ultrasónica (figura No.3), que consiste de los componentes básicos siguientes:</p>
+
+<ol>
+<li>Un generador de la señal eléctrica, un instrumento ultrasónico,</li>
+<li>Un conductor de la señal eléctrica, un cable coaxial,</li>
+<li><span class="pag" id="pag-18" data-pag="18"></span>El accesorio que convierte la señal eléctrica en mecánica y/o viceversa, un transductor ultrasónico,</li>
+<li>Un medio para transferir la energía acústica a la pieza y viceversa, el acoplante acústico, y</li>
+<li>La pieza inspeccionada.</li>
+</ol>
+
+<figure id="fig-3"><img src="img/p018-fig03.png" alt="Equipo ultrasónico con transductor aplicado sobre una pieza" loading="lazy">
+<figcaption><b>Figura No. 3:</b> Sistema de Inspección Ultrasónica</figcaption></figure>
+
+<h4>Antecedentes Históricos</h4>
+
+<p>La posibilidad de utilizar el ultrasonido para realizar pruebas no destructivas fue reconocida en 1930 en Alemania por Mulhauser, Trost y Pohlman, y en Rusia por Sokoloff, quienes investigaron varias técnicas empleando ondas continuas.</p>
+
+<p>Los equipos detectores de fallas fueron originalmente desarrollados, basándose en el principio de la interceptación de la energía ultrasónica por discontinuidades grandes durante el paso del haz ultrasónico.</p>
+
+<p>Posteriormente, esta técnica recibió el nombre de inspección <em>a través</em>. Este sistema de inspección presentaba ciertas limitaciones, principalmente, la necesidad del acceso en ambas superficies de la pieza inspeccionada para colocar un transductor en cada superficie.</p>
+
+<p>No se encontró un método práctico de inspección hasta que Firestone (EUA) inventó un aparato empleando haces de ondas ultrasónicas pulsadas para obtener reflexiones de defectos pequeños, conocido como “Reflectoscopio Supersónico”, que fue mejorado por el rápido crecimiento de la instrumentación electrónica. En el mismo periodo en Inglaterra, Sproule desarrolló equipos de inspección ultrasónica en forma independiente.</p>
+
+<p>Como sucedió en la inspección radiográfica, al principio, los equipos fueron desarrollados para ser usados como herramientas de laboratorio y no como equipos de inspección.</p>
+
+<p>Rápidamente se encontraron aplicaciones para la inspección por ultrasonido durante la producción de partes para la detección de problemas críticos de control de calidad.</p>
+
+<span class="pag" id="pag-19" data-pag="19"></span>
+<p>Entre las más importantes aplicaciones iniciales del método destaca la inspección para la detección de discontinuidades internas en forjas para rotores de motores utilizados en la industria aeronáutica. Al mismo tiempo se realizaron investigaciones fundamentales y de aplicaciones.</p>
+
+<p>En la universidad de Michigan, Firestone y su grupo de trabajo investigaron los mecanismos de operación de los transductores, el uso de ondas transversales, la aplicación de las ondas superficiales o de Rayleigh, el dispositivo Raybender para la inspección por haz angular con variación del ángulo, el empleo de la columna de retardo para la inspección en zonas cercanas a la superficie de entrada, un método de resonancia por pulsos para la medición de espesores, y varias técnicas empleando ondas de placa o de Lamb.</p>
+
+<p>Otras aplicaciones importantes fueron: el desarrollo y empleo del medidor de espesores de resonancia por frecuencia modulada por Erwin; el mejoramiento de los sistemas de inspección por inmersión efectuado por Erdman; y varias técnicas ultrasónicas de visualización o graficado de discontinuidades elaboradas y aplicadas por Sproule, Erdman, Wild, Reid, Howry y otros.</p>
+
+<p>El desarrollo reciente del método de inspección por ultrasonido esta relacionado, en primera instancia, con lo siguiente:</p>
+
+<ol>
+<li>Alta velocidad en la aplicación de sistemas automatizados de inspección.</li>
+<li>Instrumentos mejorados para obtener gran resolución en la detección de fallas.</li>
+<li>Una mejor presentación de los datos.</li>
+<li>Interpretación simple de los resultados.</li>
+<li>Estudio avanzado de los cambios finos de las condiciones metalúrgicas.</li>
+<li>Análisis detallado de los fenómenos acústicos involucrados.</li>
+</ol>
+
+<p>Durante este período aquello relacionado directamente con la aplicación del método de inspección por ultrasonido ha contribuido para que llegue a ser utilizado en gran escala, y en el establecimiento de procedimientos y normas, particularmente en la industria aérea, eléctrica y en el campo de la energía nuclear.</p>
+
+<p>El primer instrumento ultrasónico medidor de espesores comercial, que usaba los principios derivados del sonar, fue introducido al final de los años 40. En los años 70 fueron comunes los instrumentos portátiles pequeños utilizados para una amplia variedad de aplicaciones. Recientemente, los avances en la tecnología de microprocesadores ha dejado nuevos niveles de funcionalidad en instrumentos miniatura sofisticados y fáciles de usar.</p>
+
+<h4>Aplicaciones</h4>
+
+<p>Ya que la inspección ultrasónica se basa en un fenómeno mecánico, se puede adaptar para que pueda determinarse la integridad estructural de los materiales de ingeniería.</p>
+
+<p>Se utiliza en el control de calidad e inspección de materiales, en diferentes ramas de la industria.</p>
+
+<p>Sus principales aplicaciones consisten en:</p>
+
+<ol>
+<li>Detección y caracterización de discontinuidades;</li>
+<li>Medición de espesores, extensión y grado de corrosión;</li>
+<li><span class="pag" id="pag-20" data-pag="20"></span>Determinación de características físicas, tales como: estructura metalúrgica, tamaño de grano y constantes elásticas;</li>
+<li>Definir características de enlaces (uniones);</li>
+<li>Evaluación de la influencia de variables de proceso en el material.</li>
+</ol>
+
+<h4>Ventajas</h4>
+
+<p>Las principales ventajas de la inspección por ultrasonido son:</p>
+
+<ul>
+<li>Un gran poder de penetración, lo que permite la inspección de grandes espesores;</li>
+<li>Gran sensibilidad, lo que permite la detección de discontinuidades extremadamente pequeñas;</li>
+<li>Gran exactitud al determinar la posición, estimar el tamaño, caracterizar orientación y forma de las discontinuidades;</li>
+<li>Se necesita una sola superficie de acceso;</li>
+<li>La interpretación de los resultados es inmediata;</li>
+<li>No existe peligro o riesgo en la operación de los equipos;</li>
+<li>Los equipos son portátiles;</li>
+<li>Su aplicación no afecta en operaciones posteriores, y</li>
+<li>Los equipos actuales proporcionan la capacidad de almacenar información en memoria, la cual puede ser procesada digitalmente por una computadora para caracterizar la información almacenada.</li>
+</ul>
+
+<h4>Limitaciones</h4>
+
+<p>Las limitaciones del método de la inspección por ultrasonido incluyen las siguientes:</p>
+
+<ul>
+<li>La operación del equipo y la interpretación de los resultados requiere técnicos experimentados;</li>
+<li>Se requiere gran conocimiento técnico para el desarrollo de los procedimientos de inspección;</li>
+<li>La inspección se torna difícil en superficies rugosas o partes de forma irregular, en piezas pequeñas o muy delgadas;</li>
+<li>Discontinuidades sub-superficiales pueden no ser detectadas;</li>
+<li>Es necesario el uso de un material acoplante, y</li>
+<li>Son necesarios patrones de referencia, para la calibración del equipo y caracterización de discontinuidades.</li>
+</ul>
+
+<h2 id="c1-iii">iii. Onda Ultrasónica</h2>
+
+<p>Como sabemos, la propagación del <em>ultrasonido</em> está caracterizada por vibraciones mecánicas periódicas, las cuales son comúnmente representadas por <em>“movimientos ondulatorios”</em> (ondas sinusoidales). La figura No. 4 muestra un ciclo de vibración.</p>
+
+<p>Del movimiento ondulatorio, debe mencionarse que cuenta con varias características de importancia, dentro de las cuales encontramos:</p>
+
+<span class="pag" id="pag-21" data-pag="21"></span>
+<figure id="fig-4"><img src="img/p021-fig04.png" alt="Ciclo de vibración: onda sinusoidal con amplitud y longitud de onda" loading="lazy">
+<figcaption><b>Figura No. 4:</b> Ciclo de Vibración</figcaption></figure>
+
+<ol>
+<li>Ciclo;</li>
+<li>Longitud de Onda;</li>
+<li>Frecuencia; y</li>
+<li>Velocidad.</li>
+</ol>
+
+<h3 id="c1-iii-1">1. Ciclo</h3>
+
+<p>Puede ser definido como: “El movimiento completo de la onda”, o también como “el movimiento completo de la partícula”.</p>
+
+<h3 id="c1-iii-2">2. Longitud de Onda</h3>
+
+<p>Se puede definir como: “La distancia requerida para completar un ciclo”; o “la distancia desde un punto dado en un ciclo al mismo punto en el siguiente ciclo”. Se identifica con la letra griega “\(\lambda\)” (Lambda).</p>
+
+<p>Se puede manejar en unidades del sistema internacional (metro, centímetro, milímetro) o del sistema inglés (pulgadas). En la figura No. 4 se identifica a la longitud de onda.</p>
+
+<h3 id="c1-iii-3">3. Frecuencia</h3>
+
+<p>Se define como: “el número total de ciclos completos que pasan por un punto por unidad de tiempo”, normalmente un segundo. Se identifica con la letra “<em>f</em> ”. En ultrasonido se utilizan las unidades conocidas como Hertz (Hz), que tienen la siguiente equivalencia:</p>
+
+<div class="formula">\[ 1\ \text{Hertz} = 1\ \text{Hz} = 1\ \text{ciclo/segundo} \]</div>
+
+<p>Debido a las frecuencias tan elevadas que se utilizan en la inspección por ultrasonido se recurre al uso de los siguientes múltiplos:</p>
+
+<span class="pag" id="pag-22" data-pag="22"></span>
+<div class="tabla"><table id="tab-hz">
+<caption>Múltiplos del Hertz</caption>
+<tbody>
+<tr><td>1,000 ciclos/segundo</td><td>=</td><td>1 KiloHertz</td><td>=</td><td>1 KHz</td></tr>
+<tr><td>1,000,000 ciclos/segundo</td><td>=</td><td>1 MegaHertz</td><td>=</td><td>1 MHz</td></tr>
+</tbody>
+</table></div>
+
+<figure id="fig-5"><img src="img/p022-fig05.png" alt="Dos ondas: a) 5 ciclos/segundo y b) 2 ciclos/segundo, ambas en 1 segundo" loading="lazy">
+<figcaption><b>Figura No. 5:</b> Diferentes frecuencias</figcaption></figure>
+
+<h3 id="c1-iii-4">4. Velocidad Acústica</h3>
+
+<p>En ultrasonido se define como: “la distancia total de viaje por unidad de tiempo”. Puede ser identificada con la letra “<em>v</em>” o “C”, y se maneja en unidades del sistema internacional (metro/segundo, centímetro/segundo, milímetro/segundo) o del sistema ingles (pulgadas/segundo).</p>
+
+<p>La velocidad acústica está determinada principalmente por: el módulo de elasticidad del material y su densidad. La velocidad es afectada, en segunda instancia, por la temperatura del material y el modo de onda. Por definición, la velocidad es independiente de la frecuencia.</p>
+
+<p>La velocidad acústica puede conocerse por diferentes medios, por ejemplo, por cálculos haciendo uso de una serie de fórmulas específicas para ello, de tablas, y muy exactamente con los instrumentos ultrasónicos actualmente utilizados.</p>
+
+<p>Los valores de velocidad muy pocas ocasiones son utilizados para resolver problemas de inspección.</p>
+
+<p>La velocidad de propagación de las ondas ultrasónicas es diferente en cada estado de la materia: sólidos, líquidos y gases, debido básicamente a la separación de las partículas (la densidad del material), lo cual se representa en la figura No. 6.</p>
+
+<figure id="fig-6"><img src="img/p022-fig06.png" alt="Partículas en gas, líquido y sólido: separación creciente entre partículas" loading="lazy">
+<figcaption><b>Figura No. 6:</b> Partículas en los estados de la materia</figcaption></figure>
+
+<span class="pag" id="pag-23" data-pag="23"></span>
+<p>En la inspección por ultrasonido, la velocidad acústica es de gran importancia práctica puesto que los instrumentos ultrasónicos deben calibrarse considerando el valor de la misma para el material que será inspeccionado, esto se debe a que una sola calibración con un valor de velocidad no puede ser utilizada para la inspección de una variedad de materiales diferentes, ya que es una constante del material.</p>
+
+<h4>Relación entre Longitud de Onda, Frecuencia y Velocidad</h4>
+
+<p>La siguiente expresión matemática representa la relación entre las características mencionadas de la onda ultrasónica:</p>
+
+<div class="formula">\[ \text{Longitud de Onda}\ (\lambda) = \frac{\text{Velocidad}\ (v)}{\text{Frecuencia}\ (f)} \]</div>
+
+<p>La expresión establece que la longitud de onda es directamente proporcional a la velocidad e inversamente proporcional a la frecuencia.</p>
+
+<h2 id="c1-iv">iv. Modos de Onda</h2>
+
+<p>Como se ha mencionado, la energía ultrasónica se propaga en un material por medio de la vibración de sus partículas, se transmite de un átomo a otro.</p>
+
+<p>La dirección en la que vibran las partículas con respecto a la dirección en la que se propaga la onda ultrasónica hace posible la existencia de varios tipos de ondas. Los modos de vibración o de onda son:</p>
+
+<ul>
+<li>Ondas Longitudinales o de Compresión;</li>
+<li>Ondas de Corte o Transversales;</li>
+<li>Ondas Superficiales o de Rayleigh; y</li>
+<li>Ondas de Lamb o de Placa.</li>
+</ul>
+
+<p>En la inspección por ultrasonido, los modos de onda más frecuentemente utilizados son: las ondas longitudinales y de corte.</p>
+
+<h4>Ondas Longitudinales</h4>
+
+<p>La característica principal de estas ondas es que provocan que las partículas vibren en dirección <em>paralela</em> con respecto a la dirección de propagación de la onda ultrasónica, figura No. 7. También son llamadas “Ondas de Compresión”, ya que existen zonas donde los planos de las partículas se encuentran extremadamente cercanos entre sí, y también existen zonas dilatadas donde los planos de las partículas están muy separados. La distancia entre dos zonas de compresión o dos zonas de dilatación sucesivas corresponde a la <em>Longitud de Onda</em>.</p>
+
+<span class="pag" id="pag-24" data-pag="24"></span>
+<figure id="fig-7"><img src="img/p024-fig07.png" alt="Onda longitudinal: zonas de compresión y dilatación de las partículas con flecha de propagación" loading="lazy">
+<figcaption><b>Figura No. 7:</b> Onda Longitudinal</figcaption></figure>
+
+<p>Es el único modo de onda que puede propagarse a través de sólidos, líquidos y gases. Cuando se utiliza este modo de vibración en la inspección por ultrasonido, se identifica comúnmente con el término de <em>“Haz Recto”</em>, ver figura No. 8.</p>
+
+<figure id="fig-8"><img src="img/p024-fig08.png" alt="Transductor de haz recto sobre una pieza, con movimiento de las partículas y dirección de propagación" loading="lazy">
+<figcaption><b>Figura No. 8:</b> Haz Recto</figcaption></figure>
+
+<h4>Ondas de Corte</h4>
+
+<p>Las ondas de corte están caracterizadas porque las partículas vibran en dirección <em>perpendicular</em> con respecto a la dirección de propagación de la onda ultrasónica, figura No. 9.</p>
+
+<p>Los planos de las partículas se encuentran a la misma distancia entre sí, pero se desplazan lateralmente alcanzando posiciones máximas y mínimas. La distancia entre dos posiciones mínimas o dos máximas sucesivas es constante y corresponde a la <em>Longitud de Onda</em>. Son conocidas como “Ondas Transversales”.</p>
+
+<figure id="fig-9"><img src="img/p024-fig09.png" alt="Onda de corte: desplazamiento lateral de los planos de partículas con flecha de propagación" loading="lazy">
+<figcaption><b>Figura No. 9:</b> Onda de Corte</figcaption></figure>
+
+<span class="pag" id="pag-25" data-pag="25"></span>
+<p>Otra característica, también importante y que debe tenerse presente durante las inspecciones por ultrasonido, es el que su velocidad es de aproximadamente la mitad de la velocidad de las ondas longitudinales para un mismo material. Solo se pueden propagar en sólidos.</p>
+
+<p>Las ondas de corte son introducidas en la pieza utilizando: un transductor de haz angular, en el método por contacto, o inclinando el transductor, en el método de inmersión.</p>
+
+<p>El transductor de haz angular consiste de un accesorio transductor montado sobre una zapata de plástico, para que la onda ultrasónica entre en la pieza a un cierto ángulo, ver figura No.10. En la inspección por ultrasonido, se identifica comúnmente con el término de <em>“Haz Angular”</em>.</p>
+
+<figure id="fig-10"><img src="img/p025-fig10.png" alt="Transductor de haz angular sobre una pieza, con movimiento de las partículas y dirección de propagación" loading="lazy">
+<figcaption><b>Figura No. 10:</b> Haz Angular</figcaption></figure>
+
+<h4>Ondas Superficiales</h4>
+
+<p>Las ondas superficiales originan que las partículas de la superficie o cercanas a ella vibren en forma <em>elíptica</em>. En cierto modo se asemejan a las olas en el agua.</p>
+
+<p>Su energía decae rápidamente por debajo de la superficie hasta que, a una profundidad de aproximadamente una longitud de onda, las partículas prácticamente se encuentran en reposo, figura No. 11.</p>
+
+<figure id="fig-11"><img src="img/p025-fig11.png" alt="Onda superficial: vibración de las partículas cercanas a la superficie con flecha de propagación" loading="lazy">
+<figcaption><b>Figura No. 11:</b> Onda Superficial</figcaption></figure>
+
+<p>Son también conocidas como “Ondas de Rayleigh”; su velocidad es de aproximadamente el 90% de la velocidad de las ondas de corte, y se propagan únicamente a través del borde o superficie libre de sólidos.</p>
+
+<span class="pag" id="pag-26" data-pag="26"></span>
+<p>Las ondas de superficie son adecuadas para detectar fallas superficiales, por ejemplo, grietas; también pueden ser usadas para detectar discontinuidades ligeramente por debajo de la superficie (hasta cerca de media longitud de onda de profundidad).</p>
+
+<p>Pueden viajar sobre superficies curvas y su reflexión ocurre en esquinas agudas, zonas donde se encuentre grasa, aceite y otros líquidos. Se producen utilizando un transductor de haz angular.</p>
+
+<p>En este caso, el accesorio transductor se inclina hasta que la onda resultante sea del modo superficial, ver figura No.12.</p>
+
+<figure id="fig-12"><img src="img/p026-fig12.png" alt="Transductor inclinado generando onda superficial, con movimiento de las partículas y dirección de propagación" loading="lazy">
+<figcaption><b>Figura No. 12:</b> Onda Superficial</figcaption></figure>
+
+<h4>Ondas de Lamb</h4>
+
+<p>Ocurren cuando ondas ultrasónicas viajan a lo largo de piezas con espesores menores a una longitud de onda (placas y/o láminas). Existen dos clases generales de ondas de Lamb o de placa: ondas simétricas y asimétricas; ver figura No.13.</p>
+
+<figure id="fig-13"><img src="img/p026-fig13.png" alt="(a) Onda de Lamb simétrica y (b) onda de Lamb asimétrica" loading="lazy">
+<figcaption><b>Figura No. 13:</b> (a) Onda de Lamb Simétrica; (b) Onda de Lamb Asimétrica</figcaption></figure>
+
+<span class="pag" id="pag-27" data-pag="27"></span>
+<p>La velocidad de estas ondas es dependiente del espesor de la placa, del tipo de material, de la frecuencia, y del tipo de onda.</p>
+
+<h2 id="c1-v">v. Generación de Vibraciones Ultrasónicas</h2>
+
+<p>Después de haber conocido las clases principales de ondas ultrasónicas, surge la pregunta acerca de ¿cómo son generadas?.</p>
+
+<p>En primer lugar, mencionaremos que las vibraciones mecánicas utilizadas para realizar mediciones, análisis o inspecciones son generadas por <em>transductores electromecánicos</em>. En general, un <em>transductor</em> es cualquier accesorio que transforme energía de una forma a otra. El accesorio adaptado a la inspección ultrasónica es conocido como: Transductor, palpador, unidad de rastreo, cristal y sonda. El diseño y construcción de un transductor ultrasónico depende de los factores y variables involucrados en cada aplicación, las consideraciones básicas son:</p>
+
+<ul>
+<li>El material del elemento activo (piezoeléctrico).</li>
+<li>El espesor del elemento activo.</li>
+<li>La placa frontal.</li>
+<li>La forma del transductor, y</li>
+<li>El grado de amortiguamiento.</li>
+</ul>
+
+<p>Existen 4 tipos básicos de transductores ultrasónicos:</p>
+
+<ol>
+<li>Haz recto de contacto,</li>
+<li>Haz angular de contacto,</li>
+<li>Doble cristal de contacto, y</li>
+<li>De inmersión.</li>
+</ol>
+
+<p>Un transductor está constituido por diferentes elementos, el ensamble típico de un transductor (haz recto de contacto) se muestra en la figura No. 14.</p>
+
+<figure id="fig-14"><img src="img/p027-fig14.png" alt="Ensamble típico de un transductor: conector, conexiones eléctricas, material de respaldo, carcaza externa, placa protectora y cristal piezoeléctrico" loading="lazy">
+<figcaption><b>Figura No. 14:</b> Transductor Ultrasónico</figcaption></figure>
+
+<span class="pag" id="pag-28" data-pag="28"></span>
+<p>A continuación mencionaremos algunos de los elementos que forman parte de un transductor ultrasónico:</p>
+
+<ul>
+<li>Elemento activo o cristal piezoeléctrico,</li>
+<li>Material de respaldo,</li>
+<li>Carcaza externa,</li>
+<li>Conector,</li>
+<li>Conexiones eléctricas y electrodos,</li>
+<li>Placa de contacto o protectora.</li>
+<li>Barrera acústica (Doble cristal)</li>
+</ul>
+
+<p>Dependiendo de las aplicaciones, cuando se diseña un transductor se pueden considerar algunos requisitos adicionales:</p>
+
+<ol>
+<li>Mecánicos: área de contacto, resistencia al desgaste, a prueba de agua y conectores.</li>
+<li>Eléctricos: voltajes, formas de onda, capacidad y conexión a tierra.</li>
+<li>Acústicos: nivel de ruido, divergencia del haz y placas.</li>
+</ol>
+
+<h4>El elemento activo</h4>
+
+<p>El elemento principal en un transductor ultrasónico es el elemento activo. En transductores con frecuencias de hasta 100 KHz el elemento activo consiste de un elemento magnetoestrictivo; por otro lado, para la inspección ultrasónica realizada con frecuencias arriba de 100 KHz, son utilizados <em>elementos piezoeléctricos</em>.</p>
+
+<h4>Efecto Piezoeléctrico</h4>
+
+<p>El efecto piezoeléctrico es la propiedad que tienen algunos materiales para transformar energía eléctrica en mecánica y viceversa. Pero, ¿cómo se llevan a cabo estas transformaciones de energía?. La respuesta es sencilla, algunos materiales cristalinos y cerámicos se expanden o contraen bajo la influencia de campos eléctricos variables (efecto piezoeléctrico inverso), esto produce un movimiento similar a la oscilación de un pistón; este fenómeno puede ser reversible, un esfuerzo mecánico (una presión que provoque deformación) crea una señal eléctrica de salida (efecto piezoeléctrico directo), ver figura No. 15.</p>
+
+<figure id="fig-15"><img src="img/p028-fig15.png" alt="Efecto piezoeléctrico directo (presión que genera voltaje) e inverso (voltaje que expande y contrae el cristal)" loading="lazy">
+<figcaption><b>Figura No. 15:</b> Efecto Piezoeléctrico</figcaption></figure>
+
+<span class="pag" id="pag-29" data-pag="29"></span>
+<p>La eficiencia de la conversión es diferente entre la transmisión y la recepción.</p>
+
+<p>El efecto piezoeléctrico fue descubierto en 1880 por J. y P. Curie; ya en este siglo, hasta mediados de los años cuarenta los materiales piezoeléctricos disponibles para transductores ultrasónicos fueron el <b>cuarzo</b> y los <b>cristales de sal de Rochelle</b>. Desde la segunda guerra mundial han sido desarrollados varios materiales cerámicos y cristalinos sintéticos.</p>
+
+<p>A través de los años, los materiales piezoeléctricos con las mejores características para transductores ultrasónicos han sido:</p>
+
+<ul>
+<li>Cristales naturales de cuarzo,</li>
+<li>Cristales de sulfato de litio monohidratado, y</li>
+<li>Cerámicas polarizadas policristalinas (tales como el titanato de bario, metaniobato de plomo y titanato zirconato de plomo).</li>
+</ul>
+
+<p>Las cerámicas polarizados (principalmente el titanato de bario) son las comúnmente utilizadas hoy en día en la fabricación de transductores ultrasónicos.</p>
+
+<p>Todos estos materiales se caracterizan por: sus factores de conversión (eléctrica/mecánica), estabilidad térmica/mecánica, temperatura crítica y otras características físicas/químicas. Es importante mencionar el significado de la característica identificada como temperatura crítica o <em>temperatura Curie</em>, la cual corresponde a: <em>el valor de temperatura arriba del cual el material pierde sus características piezoeléctricas.</em></p>
+
+<p>Los materiales piezoeléctricos pueden cortarse en una variedad de formas diferentes para producir diferentes modos de onda, por ejemplo, cuando se requiere el uso de ondas transversales en estudios especiales.</p>
+
+<p>Para cumplir con necesidades de diseño específicas, un transductor ultrasónico puede contener uno o más elementos activos. Entre la frecuencia de los transductores ultrasónicos y el espesor del cristal piezoeléctrico existe una relación inversa, se utilizan cristales delgados para transductores de alta frecuencia, y cristales gruesos para transductores de baja frecuencia.</p>
+
+<p>Por medio de los electrodos y a través de las caras del elemento activo se aplica un gradiente de voltaje de excitación. El valor del voltaje se encuentra en un rango de 100 a 2000 voltios. Se considera que el valor máximo del voltaje de excitación debería estar limitado a aproximadamente 50 voltios por cada milésima de pulgada del espesor del elemento piezoeléctrico.</p>
+
+<h4>El material de respaldo</h4>
+
+<p>El material de respaldo que soporta al elemento activo tiene una gran influencia sobre la funcionalidad del transductor ultrasónico. Las variaciones en la construcción o en el material de respaldo pueden hacer a un transductor ideal para una aplicación y muy malo para otra.</p>
+
+<p>El material de respaldo tiene dos funciones:</p>
+
+<ul>
+<li>Debe amortiguar las oscilaciones de inercia del elemento activo. Al realizar esta función controla el ancho de banda del transductor.
+<span class="pag" id="pag-30" data-pag="30"></span>
+El material de respaldo aplica una carga sobre el elemento activo con lo cual amortigua las vibraciones. El amortiguamiento máximo ocurre cuando la impedancia del material de respaldo es igual a la impedancia del elemento activo.</li>
+<li>Debe absorber las vibraciones hacia el interior del transductor para que no interaccionen con la carcaza. La energía ultrasónica es producida en dos direcciones, por ello, la que es dirigida hacia el interior del transductor debe ser atenuada para evitar que se formen señales falsas. El material de respaldo es fabricado de fibras plásticas o polvos de metal (por ejemplo tungsteno) combinados con varios materiales plásticos. La atenuación puede ser controlada por el tamaño de los polvos y la impedancia por la proporción entre el polvo de metal y el plástico.</li>
+</ul>
+
+<h4>La placa frontal</h4>
+
+<p>Las funciones principales de la placa frontal son: proteger al elemento activo de las condiciones presentes durante la inspección, y, en algunos casos, actuar como un lente. En transductores de contacto, debe ser de un material durable y resistente a la corrosión. En transductores de inmersión, de haz angular y con línea de retardo tiene la función adicional de servir como un transformador entre el elemento activo y el agua, la zapata o la línea de retardo.</p>
+
+<h4>Principios específicos de transductores</h4>
+
+<p><b>Transductores de Haz Recto de Contacto -</b> Contienen un solo elemento activo que genera ondas longitudinales. Es el transductor frecuentemente utilizado por considerarse el más versátil en la detección de fallas. Debido a que es utilizado en contacto directo con la pieza su superficie de contacto, en general, es de un material altamente resistente al desgaste. La figura No. 16 ilustra ejemplos de transductores de haz recto de contacto.</p>
+
+<p>Aplicaciones:</p>
+
+<ul>
+<li>Detección de fallas con haz recto,</li>
+<li>Medición de espesores,</li>
+<li>Detección y dimensionamiento de laminaciones,</li>
+<li>Caracterización de materiales y medición de la velocidad del sonido,</li>
+<li>Inspección de placas, billets, barras, forjas, fundiciones, extrusiones y una variedad de otros materiales metálicos y componentes no metálicos.</li>
+</ul>
+
+<figure id="fig-16"><img src="img/p030-fig16.png" alt="Fotografía de varios transductores de haz recto de contacto" loading="lazy">
+<figcaption><b>Figura No. 16:</b> Transductores de haz recto de contacto</figcaption></figure>
+
+<span class="pag" id="pag-31" data-pag="31"></span>
+<p>Dentro de los transductores de haz recto de contacto encontramos a los <em>transductores con línea de retardo</em>, los cuales son utilizados en conjunto con una línea de retardo (un tipo de zapata) que en general es reemplazable.</p>
+
+<p>Ventajas del uso de transductores con línea de retardo:</p>
+
+<ul>
+<li>Proporcionan buena resolución cercana,</li>
+<li>Líneas de retardo con contorno mejoran el acoplamiento sobre superficies curvas,</li>
+<li>En algunas aplicaciones son utilizados gracias a que las líneas de retardo proporcionan protección al transductor, por ejemplo en la inspección de superficies rugosas,</li>
+<li>Inspección de materiales a temperaturas elevadas, en estas condiciones se recomienda que el acoplamiento sea intermitente, con un tiempo máximo de contacto de 10 segundos.</li>
+</ul>
+
+<p><b>Transductores de Haz Angular de Contacto -</b> Estos transductores utilizan los principios de refracción y conversión de modo para producir ondas transversales refractadas en la pieza inspeccionada.</p>
+
+<p>Utilizan una zapata, normalmente fabricada de una resina (plexiglass, perspex, lucita, etc.) para que el ultrasonido viaje en forma inclinada, con lo que al ser reflejado por la superficie posterior mejora la habilidad de detección de discontinuidades con una orientación que no es paralela a la superficie de entrada. La figura No. 17 ilustra ejemplos de transductores de haz angular.</p>
+
+<figure id="fig-17"><img src="img/p031-fig17.png" alt="Fotografía de varios transductores de haz angular de contacto con zapatas" loading="lazy">
+<figcaption><b>Figura No. 17:</b> Transductores de haz angular de contacto</figcaption></figure>
+
+<p>Aplicaciones:</p>
+
+<ul>
+<li>Inspección de uniones soldadas,</li>
+<li>Detección y dimensionamiento de grietas,</li>
+<li>Inspección de sistemas de tubería, tubos, forjas, fundiciones y componentes estructurales,</li>
+<li>Transductores de alto amortiguamiento pueden ser utilizados en técnicas de difracción de tiempo de vuelo.</li>
+</ul>
+
+<p>Se encuentran disponibles en una variedad de diseños, por ejemplo: con zapatas intercambiables o integradas, zapatas para materiales a alta temperatura, y zapatas de ángulos estándar para ondas transversales refractadas en acero a 30°, 45°, 60° y 70°.</p>
+
+<span class="pag" id="pag-32" data-pag="32"></span>
+<p><b>Transductores de Doble Cristal (Duales) de Contacto -</b> Estos transductores cuentan con dos elementos activos en una misma carcaza, montados sobre líneas de retardo y ligeramente inclinados y se encuentran separados por una barrera acústica.</p>
+
+<p>Un elemento actúa como transmisor de ondas longitudinales y otro como receptor. La figura No. 18 ilustra ejemplos de transductores de doble cristal (duales).</p>
+
+<figure id="fig-18"><img src="img/p032-fig18.png" alt="Fotografía de varios transductores de doble cristal" loading="lazy">
+<figcaption><b>Figura No. 18:</b> Transductor de doble cristal</figcaption></figure>
+
+<p>Ventajas:</p>
+
+<ul>
+<li>Se elimina el disparo principal mejorando la resolución cercana.</li>
+<li>El diseño del haz inclinado proporciona un seudo-foco que los hace más sensibles a ecos de reflectores de forma irregular tales como corrosión o picaduras, (ver figura No. 19)</li>
+<li>No se requiere el uso de líneas de retardo extras para aplicaciones en altas temperaturas,</li>
+<li>Buen acoplamiento sobre superficies curvas o rugosas,</li>
+<li>Reduce el ruido en materiales de grano grueso o de gran dispersión,</li>
+<li>Ideal para aplicaciones a bajas temperaturas.</li>
+</ul>
+
+<p>Aplicaciones:</p>
+
+<ul>
+<li>Medición del espesor remanente de pared,</li>
+<li>Monitoreo de corrosión/erosión,</li>
+<li>Inspección de soldadura de recubrimiento y determinar buena/mala adherencia</li>
+<li>Detección de discontinuidades, inclusive en espesores delgados.</li>
+</ul>
+
+<figure id="fig-19"><img src="img/p032-fig19.png" alt="Esquema de transductor dual: cristal transmisor, barrera acústica, cristal receptor, cable, recorrido del ultrasonido y pieza con corrosión" loading="lazy">
+<figcaption><b>Figura No. 19:</b> Transductor dual</figcaption></figure>
+
+<span class="pag" id="pag-33" data-pag="33"></span>
+<p>Los transductores duales tienen una limitación importante, pueden ser utilizados únicamente para rangos específicos de espesores, esto se debe al ángulo de inclinación de los cristales. Por lo anterior, debemos tener cuidado en su selección y durante su uso.</p>
+
+<p><b>Transductores de inmersión -</b> Están diseñados para situaciones donde la pieza inspeccionada está parcial o totalmente sumergida en acoplante, generalmente agua; ofrecen tres ventajas sobre los transductores de contacto:</p>
+
+<ol>
+<li>Acoplamiento uniforme que reduce las variaciones en la sensibilidad,</li>
+<li>Reducción del tiempo de barrido gracias al barrido automatizado,</li>
+<li>Uso de transductores focalizados que incrementan la resolución y además la sensibilidad para reflectores pequeños.</li>
+</ol>
+
+<p>Están disponibles en tres configuraciones diferentes: no focalizados (planos), focalizados esféricos (puntuales), y focalizados cilíndricos (línea).</p>
+
+<p>Un transductor no focalizado es utilizado en aplicaciones generales o para inspección de materiales de espesor grueso; un transductor focalizado esférico es usado para mejorar la sensibilidad para discontinuidades pequeñas, y un transductor cilíndrico es utilizado para la inspección de tubería o barras.</p>
+
+<p>Aplicaciones:</p>
+
+<ul>
+<li>Barridos automáticos,</li>
+<li>Medición de espesores en línea,</li>
+<li>Detección de fallas a alta velocidad en tubería, barras, tubos, placas y otros componentes,</li>
+<li>Aplicación de la técnica de tiempo de vuelo,</li>
+<li>Prueba de transmisión,</li>
+<li>Análisis de material y mediciones de velocidad.</li>
+</ul>
+
+<p>La figura No. 20 ilustra ejemplos de transductores de inmersión (se incluye figuras de transductores focalizados puntual y cilíndrico).</p>
+
+<figure id="fig-20"><img src="img/p033-fig20.png" alt="Fotografía de varios transductores de inmersión" loading="lazy">
+<figcaption><b>Figura No. 20:</b> Transductores de inmersión</figcaption></figure>
+
+<p>Los lentes acústicos para transductores focalizados son diseñados de una manera similar a los lentes usados para luz. Por definición, la <em>longitud focal</em> de un transductor es la distancia desde la cara del transductor al punto dentro del campo ultrasónico donde está localizada la señal con la máxima amplitud. Un lente convexo tiene una <em>longitud focal</em> de:</p>
+
+<span class="pag" id="pag-34" data-pag="34"></span>
+<div class="formula">\[ f = r \left( \frac{n}{n-1} \right) \]</div>
+
+<p>Donde:</p>
+
+<dl>
+<dt>\(r\) =</dt><dd>Radio de curvatura del lente</dd>
+<dt>\(f\) =</dt><dd>Longitud focal del lente</dd>
+<dt>\(n\) =</dt><dd>Índice de refracción, es la relación de la velocidad del sonido en el primer medio (el lente) y la velocidad en el segundo medio (el acoplante, agua) o cualquier otro medio</dd>
+</dl>
+
+<p>Ya que la máxima amplitud de una señal se presenta a una distancia equivalente a la longitud del campo cercano, un transductor no puede ser focalizado a una distancia mayor que el límite del campo cercano. Los lentes pueden ser hechos de materiales tales como Lucita, resina epóxica, poliestireno, y deben ser tan delgados como sea posible.</p>
+
+<h4>Funcionamiento de un transductor</h4>
+
+<p>Cinco términos describen la operación de un transductor, los cuales son:</p>
+
+<ol>
+<li>El factor de calidad Q. Es la medición de la funcionalidad de un transductor basándose en la selectividad de su frecuencia, definido por:
+
+<div class="formula">\[ Q = \frac{f_0}{f_2 - f_1} \]</div>
+
+<p>Donde:</p>
+
+<dl>
+<dt>\(f_0\) =</dt><dd>frecuencia fundamental (central)</dd>
+<dt>\(f_1\) =</dt><dd>frecuencia abajo de \(f_0\) la cual tiene una amplitud de 6 dB (0.5) por debajo de \(f_0\)</dd>
+<dt>\(f_2\) =</dt><dd>frecuencia arriba de \(f_0\) la cual tiene una amplitud de 6 dB (0.5) por debajo de \(f_0\)</dd>
+<dt>\(f_2 - f_1\) =</dt><dd>ancho de banda del transductor</dd>
+</dl>
+
+<p>Los transductores utilizados en la inspección por ultrasonido normalmente tienen un factor de calidad en un rango de 1 a 10.</p>
+</li>
+<li>La sensibilidad. Es la habilidad del transductor de detectar ecos de discontinuidades pequeñas. Es proporcional al producto de la eficiencia del transductor como transmisor y como receptor.</li>
+<li>La impedancia acústica. Es el producto de la densidad del elemento y la velocidad del ultrasonido dentro de él.</li>
+</ol>
+
+<span class="pag" id="pag-35" data-pag="35"></span>
+<ol start="4">
+<li><p>El poder de resolución. Es la habilidad de los transductores de separar los ecos de dos o más reflectores cercanos en profundidad entre ellos. El poder de resolución de un transductor está determinado por el material de respaldo. El poder de resolución se clasifica como:</p>
+<p><b>Cercana:</b> Es la habilidad de detectar discontinuidades cercanas a la superficie de entrada del ultrasonido. El poder de resolución cercana del transductor es el tiempo requerido para que el elemento pare de vibrar después de haber sido excitado por el pulso eléctrico. El eco de entrada puede ser muy grande por lo que el eco de una discontinuidad cercana a la superficie puede ser enmascarado.</p>
+<p><b>Lejana:</b> Es la habilidad de separar dos o más ecos cercanos entre sí.</p></li>
+<li><p>El ancho de banda. El transductor produce una banda de energía ultrasónica que cubre un rango de frecuencias.</p></li>
+</ol>
+<p>El rango es expresado como ancho de banda. El material de respaldo y el grado de amortiguamiento sobre el elemento activo determina el ancho de banda de un transductor. Los transductores se clasifican, basándose en su ancho de banda, como sigue:</p>
+<p><b>Transductor de banda ancha -</b> El elemento activo se encuentra fuertemente amortiguado y son producidos pulsos cortos que cuentan con las siguientes características:</p>
+<ul>
+<li>Reducción del campo muerto,</li>
+<li>Se producen pulsos de corta duración, que contienen uno o dos ciclos,</li>
+<li>Gran poder de resolución,</li>
+<li>Menor sensibilidad,</li>
+<li>Menor poder de penetración, y</li>
+<li>Mejor relación señal-ruido.</li>
+</ul>
+<p><b>Transductor de banda angosta -</b> El elemento activo se encuentra ligeramente amortiguado y son producidos pulsos largos que cuentan con las siguientes características:</p>
+<ul>
+<li>Incremento del campo muerto,</li>
+<li>Se producen pulsos de larga duración, que contienen de tres a cinco ciclos,</li>
+<li>Mayor sensibilidad, y</li>
+<li>Mayor poder de penetración.</li>
+</ul>
+<p>Krautkramer ofrece tres series de transductores: Alfa, Gama y la nueva serie Benchmark. Para determinar cuál de las tres series es la mejor para su aplicación, lea la información técnica contenida en esta página.</p>
+<p>Si usted necesita ayuda, contacte a uno de nuestros representantes. Forma de onda en tiempo real y frecuencia son incluidas en el certificado de cada transductor, sin cargo alguno (para mayores detalles consulte la sección técnica).</p>
+
+<span class="pag" id="pag-36" data-pag="36"></span>
+<h4>Características de la Serie Alfa</h4>
+<ul>
+<li>Recomendada para aplicaciones donde la resolución es la consideración primaria.</li>
+<li>Conveniente para aplicaciones tales como medición de espesores y detección de fallas en la zona del campo cercano</li>
+<li>Pulso muy corto - amortiguamiento mecánicamente al límite de la tecnología actual</li>
+<li>La ganancia es usualmente más baja que la usada con las series Gama y Benchmark</li>
+<li>Banda Ancha - Anchos de banda típicos de 6 dB en un rango desde 50% a 100%</li>
+<li>La forma de onda típica Alfa (derecha) muestra de uno a dos ciclos completos de vibración, dependiendo de la frecuencia, tamaño y otros parámetros.</li>
+</ul>
+<h4>Características de la Serie Benchmark</h4>
+<ul>
+<li>Elemento activo fabricado en material compuesto Benchmark</li>
+<li>La penetración en materiales atenuantes es superior a los transductores convencionales</li>
+<li>Alta relación señal ruido en metales de grano grueso y materiales compuestos con fibras reforzadas</li>
+<li>Pulso corto - resolución usualmente superior a la serie Gama</li>
+<li>La ganancia es usualmente más alta que en las series Alfa y Gama</li>
+<li>Banda Ancha - anchos de banda típicos de 6 dB con rangos desde 60% a 120%</li>
+<li>Elementos con baja impedancia acústica mejoran el desempeño del haz angular, línea de retardo y transductores de inmersión - excelente acoplamiento entre plástico y agua</li>
+</ul>
+<h4>Características de la Serie Gama</h4>
+<ul>
+<li>Transductores para usos generales, recomendado para la mayoría de las aplicaciones.</li>
+<li>Pulso medio, amortiguamiento medio, mejor combinación de ganancia y resolución.</li>
+<li>Red de acoplamiento eléctrico que asegura la máxima ganancia y una óptima forma de onda para uso general.</li>
+<li>Banda ancha media - anchos de banda típicos de 6 dB con rangos desde 30% hasta 50%.</li>
+<li>La forma de onda típica de Gama exhibe de tres a cuatro ciclos completos de vibración, dependiendo de la frecuencia, tamaño y otros parámetros.</li>
+</ul>
+<h4>Código de colores para la identificación rápida de frecuencia</h4>
+<p>Para una fácil identificación de frecuencia, la mayoría de los transductores de Krautkramer cuentan con un código de color de acuerdo a la siguiente tabla:</p>
+<div class="tabla"><table id="tab-c1-colores">
+<caption>Código de colores por frecuencia</caption>
+<tbody>
+<tr><th scope="row">Frecuencia MHz</th><td>0.50</td><td>1.0</td><td>2.25</td><td>3.50</td><td>5.0</td><td>10</td></tr>
+<tr><th scope="row">Color</th><td>Gris</td><td>Rojo</td><td>Amarillo</td><td>Azul</td><td>Verde</td><td>Negro</td></tr>
+</tbody>
+</table></div>
+
+<span class="pag" id="pag-37" data-pag="37"></span>
+<p>La figura No. 21 ilustra ejemplos de reportes del análisis de dos transductores con diferente grado de amortiguamiento y ancho de banda, estos resultados corresponden a la forma del pulso y el espectro de frecuencias.</p>
+<figure id="fig-21"><img src="img/p037-fig21.png" alt="Reportes de análisis de un transductor de banda angosta (frecuencia pico 4.97 MHz, ancho de banda 3.10 MHz) y de uno de banda ancha (frecuencia pico 5.10 MHz, ancho de banda 4.25 MHz): forma de onda/pulso y espectro de frecuencias" loading="lazy">
+<figcaption><b>Figura No. 21:</b> Ancho de banda de transductores</figcaption></figure>
+
+<span class="pag" id="pag-38" data-pag="38"></span>
+<h4>Selección de un transductor</h4>
+<p>El transductor es un componente crítico del sistema de inspección, aún estando involucrados factores como: las características del instrumento, los parámetros de calibración, las propiedades del material y las condiciones de acoplamiento, que también juegan un papel importante en la funcionalidad del sistema.</p>
+<p>La primera consideración es la selección adecuada de la frecuencia. Usualmente, es preferible inspeccionar a la frecuencia más baja con la cual se pueda detectar un tamaño mínimo y un tipo de discontinuidad especificado, consistentemente.</p>
+<p>Debido a variaciones en la estructura interna de los materiales, es imposible seleccionar la frecuencia óptima sin contar con experiencia o sin realizar alguna prueba práctica.</p>
+<p>En general, aceros de grano fino son inspeccionados con frecuencias de 2.25 a 5.0 MHz, y para detectar discontinuidades pequeñas se selecciona hasta 10 MHz. Por otro lado, fundiciones de acero de medio carbón son generalmente inspeccionadas con frecuencias de 1 a 5 MHz. Por último, fundiciones de acero de alto carbón pueden requerir el uso de una frecuencia baja, tal como 0.5 MHz.</p>
+<p>Basándose en el grado de amortiguamiento, el transductor es seleccionado para resaltar ya sea la sensibilidad o la resolución del sistema, por ejemplo:</p>
+<ul>
+<li>Un sistema de inspección con buena sensibilidad tiene la habilidad de detectar discontinuidades pequeñas a una distancia dada dentro del material, en muchos casos donde se requiere una buena sensibilidad son seleccionados transductores de bajo amortiguamiento, por ejemplo del tipo Accuscan S.</li>
+<li>Un sistema con buena resolución tiene la habilidad de producir, separar y distinguir dos o más indicaciones de reflectores cercanos entre sí, en profundidad y posición. En aplicaciones donde se requiere una buena resolución axial o en distancia es común seleccionar transductores de alto amortiguamiento, por ejemplo del tipo Videoscan. Un alto grado de amortiguamiento, como sabemos, ayuda al tiempo de recuperación del transductor y le permite al sistema resolver reflectores cercanos a la interfase de entrada. Además, son la mejor selección en inspecciones donde se requiere mejorar la relación señal-ruido en materiales que producen atenuación o dispersión del ultrasonido.</li>
+</ul>
+<p>La configuración específica del transductor también tiene un gran impacto en la funcionalidad del sistema, esta consideración se aplica por ejemplo en la selección de transductores ya sea focalizados o con superficie que resiste al desgaste. Por último la selección adecuada del diámetro del transductor.</p>
+<h2 id="c1-vi">vi. Características de Propagación de la Onda Ultrasónica</h2>
+<p>En las técnicas de inspección por ultrasonido se debe considerar el siguiente principio: <i>la propagación de un haz ultrasónico es influenciada por las propiedades acústicas del medio en el cual se propaga.</i></p>
+
+<span class="pag" id="pag-39" data-pag="39"></span>
+<h4>Impedancia acústica</h4>
+<p>Un parámetro de importancia en un material es su <i>impedancia acústica</i>, la cual se define como: <i>la resistencia que oponen los materiales a la propagación del sonido</i>. La impedancia acústica ( \(Z\) ) está definida como el producto de la densidad del material ( \(\rho\) ) y la velocidad de propagación del sonido ( \(v\) ), normalmente longitudinal, está dada por:</p>
+<div class="formula">\[ Z = \rho v \]</div>
+<p>Donde:</p>
+<dl>
+<dt>\(Z =\)</dt><dd>Impedancia acústica, gramos/cm²-segundo</dd>
+<dt>\(\rho =\)</dt><dd>densidad del material, gramos/cm³</dd>
+<dt>\(v =\)</dt><dd>velocidad de propagación, cm/segundo</dd>
+</dl>
+<p>El valor de impedancias acústicas se localiza en tablas, no es práctico calcularlo.</p>
+<h4>Efectos de interfases acústicas</h4>
+<p>Las variaciones en las propiedades acústicas del medio en el que se propaga un haz ultrasónico pueden producir: <i>reflexión, refracción, conversión de modo</i> y <i>difracción</i> del haz, o combinaciones de estos efectos. En condiciones que no sean ideales, una situación común en las aplicaciones prácticas, el análisis completo de todos los efectos involucrados es difícil y en muchas ocasiones olvidado, con los consecuentes errores durante la interpretación en la inspección por ultrasonido. Los factores típicos que producen variación en los efectos son: la rugosidad superficial, la curvatura de la pieza, variaciones en la estructura, la forma irregular de las discontinuidades y las características no uniformes del haz ultrasónico.</p>
+<p><b>Interfase acústica -</b> Es el límite entre dos materiales o medios con diferente impedancia acústica.</p>
+<h4>Reflexión</h4>
+<p>Uno de los efectos que se presentan durante la propagación de una onda ultrasónica, y en el cual se basa en cierta medida la inspección por ultrasonido, es la reflexión, una onda ultrasónica es <i>“reflejada”</i> cuando encuentra un cambio en el material, una interfase acústica.</p>
+<p>A continuación se establecen dos situaciones relacionadas con la reflexión:</p>
+<ul>
+<li>Cuando la onda que incide es perpendicular a la interfase acústica (conocida como: <i>incidencia normal</i>), la onda es reflejada hacia la fuente desde la cual fue emitida, en la misma dirección pero en sentido opuesto, ver figura No. 22.</li>
+<li>Cuando la onda que incide es oblicua a la interfase acústica (un ángulo diferente a 0° con respecto a la normal a la interfase acústica, conocida como: <i>incidencia angular</i>), la onda es reflejada a un ángulo igual al de incidencia, figura No. 23.</li>
+</ul>
+
+<span class="pag" id="pag-40" data-pag="40"></span>
+<figure id="fig-22-23"><span id="fig-22"></span><span id="fig-23"></span><img src="img/p040-fig22.png" alt="Reflexión: a la izquierda onda incidente oblicua reflejada con ángulo igual al de incidencia; a la derecha incidencia normal con onda reflejada en sentido opuesto" loading="lazy">
+<figcaption><b>Figuras Nos. 22 y 23:</b> Reflexión</figcaption></figure>
+<p>Sucede que, en muchos casos, no toda la energía de una onda que incide es reflejada cuando encuentra un cambio de medio, el porcentaje de energía reflejada depende de: la relación de impedancias acústicas \(Z_2/Z_1\) y el ángulo de incidencia.</p>
+<p><b>Incidencia Normal -</b> En la incidencia normal (el caso más simple), la relación entre la intensidad de la onda reflejada \(I_r\) y la intensidad de la onda que incide \(I_i\), está dada por el coeficiente de reflexión \(R\), donde:</p>
+<div class="formula">\[ R = \frac{I_r}{I_i} = \left( \frac{Z_2 - Z_1}{Z_2 + Z_1} \right)^2 = \left( \frac{r - 1}{r + 1} \right)^2 \]</div>
+<p>La relación entre la intensidad de la onda transmitida \(I_t\) y la intensidad de la onda que incide \(I_i\), está dada por el coeficiente de transmisión \(T\):</p>
+<div class="formula">\[ T = \frac{I_t}{I_i} = \frac{4 Z_2 Z_1}{(Z_2 + Z_1)^2} = \frac{4r}{(r + 1)^2} \]</div>
+<p>Donde:</p>
+<dl>
+<dt>\(Z_1 =\)</dt><dd>Impedancia acústica en el medio 1, gramos / cm²-segundo</dd>
+<dt>\(Z_2 =\)</dt><dd>Impedancia acústica en el medio 2, gramos / cm²-segundo</dd>
+<dt>\(r =\)</dt><dd>\(Z_2/Z_1\)</dd>
+</dl>
+<p>La suma de los coeficientes de reflexión y transmisión es la unidad:</p>
+<div class="formula">\[ R + T = 1 \]</div>
+<p>Para obtener el porcentaje de energía reflejada o transmitida, al aplicar las fórmulas anteriores el resultado debe ser multiplicado por 100. La relación de impedancias o factor \(r\), se encuentra en el orden de 20 para interfases líquidos-metales (posiblemente el 80% de reflexión) y cerca de 100,000 para interfases gases-metales (virtualmente el 100% de reflexión).</p>
+<p>Las ecuaciones anteriores pueden ser usadas para determinar el resultado al pasar una onda a través de cualquier número de interfases. Las posibles aplicaciones incluyen: la comparación entre bloques de prueba de diferentes materiales, evaluación de las condiciones de adherencia y la calibración de instrumentos. En la incidencia angular se incluyen efectos adicionales.</p>
+
+<span class="pag" id="pag-41" data-pag="41"></span>
+<h4>Refracción</h4>
+<p>La <i>refracción</i> es otro efecto que puede presentarse durante la propagación de una onda ultrasónica, es: <i>el cambio de dirección de una onda ultrasónica cuando pasa de un medio a otro medio con diferente velocidad y con un ángulo de incidencia diferente a cero grados con respecto a la norma de la interfase</i>, figura No. 24.</p>
+<figure id="fig-24"><img src="img/p041-fig24.png" alt="Refracción: onda incidente con ángulo alfa respecto a la normal, interfase entre medios de velocidad v1 y v2, onda refractada con ángulo theta" loading="lazy">
+<figcaption><b>Figura No. 24:</b> Refracción</figcaption></figure>
+<p><b>Incidencia Oblicua (angular) -</b> En la propagación de una onda, las relaciones angulares (la relación de ángulos entre la onda incidente y refractadas) están dadas por una ecuación conocida en óptica como Ley de Snell, esta ley, como se utiliza en la inspección ultrasónica, se escribe como:</p>
+<div class="formula">\[ \frac{\operatorname{Sen}\alpha}{v_1} = \frac{\operatorname{Sen}\theta}{v_2} \quad \Rightarrow \quad \frac{\operatorname{Sen}\alpha}{\operatorname{Sen}\theta} = \frac{v_1}{v_2} \]</div>
+<p>Donde:</p>
+<dl>
+<dt>\(\alpha =\)</dt><dd>Ángulo entre la línea normal a la interfase y la onda ultrasónica que incide, en el medio 1</dd>
+<dt>\(\theta =\)</dt><dd>Ángulo entre la línea normal a la interfase y la onda ultrasónica refractada, en el medio 2</dd>
+<dt>\(v_1 =\)</dt><dd>Velocidad de la onda en el medio 1</dd>
+<dt>\(v_2 =\)</dt><dd>Velocidad de la onda en el medio 2</dd>
+</dl>
+<h4>Conversión de Modo</h4>
+<p>Cuando una onda ultrasónica incide sobre una interfase acústica, parte de su energía puede ser convertida en otros modos de vibración (o tipos de onda), durante la reflexión o la refracción; este efecto es causado por que la onda tenga un ángulo de incidencia diferente a cero grados con respecto a la normal a la interfase acústica, figura No. 25.</p>
+
+<span class="pag" id="pag-42" data-pag="42"></span>
+<figure id="fig-25"><img src="img/p042-fig25.png" alt="Conversión de modo: onda incidente que genera una primera onda refractada longitudinal y una segunda onda refractada de corte, además de ondas reflejadas" loading="lazy">
+<figcaption><b>Figura No. 25:</b> Conversión de modo</figcaption></figure>
+<p>Un ejemplo de la presencia de la conversión de modo es en la reflexión de una onda longitudinal que incide sobre una superficie dentro de un sólido, como se ilustra en la figura No. 26, se reflejó una onda longitudinal y otra transversal.</p>
+<p>En la práctica, esta condición ocurre frecuentemente como resultado de la divergencia del haz y produce indicaciones conocidas como fantasmas.</p>
+<figure id="fig-26"><img src="img/p042-fig26.png" alt="Transductor sobre un sólido con una superficie inclinada: onda longitudinal incidente que se refleja como onda transversal y onda longitudinal" loading="lazy">
+<figcaption><b>Figura No. 26:</b> Conversión de modo</figcaption></figure>
+<p>Varios son los casos de incidencia oblicua, en la práctica los comunes son:</p>
+<ul>
+<li>Interfase sólido-sólido: inciden ondas longitudinales (contacto).</li>
+<li>Interfase líquido-sólido: inciden ondas longitudinales solamente (inmersión).</li>
+</ul>
+<p>En cada caso las ondas reflejadas y transmitidas pueden incluir ondas longitudinales y transversales a menos que: (1) se excedan los ángulos críticos, o (2) el medio es un líquido que puede soportar solamente ondas longitudinales.</p>
+
+<span class="pag" id="pag-43" data-pag="43"></span>
+<p>La figura No. 27 muestra la energía relativa de las ondas longitudinales, transversales y superficiales en acero para diferentes ángulos de incidencia de ondas longitudinales en plástico, las curvas mostradas fueron obtenidas usando zapata de plástico sobre acero.</p>
+<figure id="fig-27"><img src="img/p043-fig27.png" alt="Gráfica de amplitud relativa contra ángulo de incidencia (0 a 75 grados) para ondas longitudinal, de corte y superficial" loading="lazy">
+<figcaption><b>Figura No. 27:</b> Amplitud relativa</figcaption></figure>
+<p><b>Primer ángulo crítico -</b> Es el valor del ángulo de incidencia \(\alpha\) con el cual la onda longitudinal es refractada a 90° ( \(\theta_L = 90^\circ\) ) con respecto a la normal, ver figura No. 28(a). A un ángulo de incidencia mayor al primer ángulo crítico no se tienen ondas longitudinales refractadas en el medio 2, solamente existirán ondas transversales refractadas.</p>
+<figure id="fig-28"><img src="img/p043-fig28.png" alt="Ángulos críticos: (a) onda longitudinal refractada a 90 grados; (b) onda de corte refractada a 90 grados" loading="lazy">
+<figcaption><b>Figura No. 28:</b> Ángulos críticos</figcaption></figure>
+<p><b>Segundo ángulo crítico -</b> Es el valor del ángulo de incidencia “\(\alpha\)” con el cual la onda de corte es refractada a 90° ( \(\theta_T = 90^\circ\) ) con respecto a la normal, ver figura no. 28(b). A un ángulo de incidencia mayor al segundo ángulo crítico no se encuentran ondas de corte refractadas en el medio 2. Si es empleado un ángulo de incidencia ligeramente mayor al segundo ángulo crítico (5° a 10°) son generadas ondas superficiales.</p>
+<p><b>Interfase Plexiglás-Acero -</b> Debido a la aplicación práctica en el ensayo de materiales mediante ultrasonido, al emplear los denominados palpadores angulares, el caso más interesante de incidencia oblicua se produce cuando el medio 1 es plexiglás y el 2 es acero. En la figura No. 29 el medio 1 es plexiglás y el 2 es acero, las respectivas velocidades de propagación para las ondas longitudinales y de corte en ambos medios son:</p>
+
+<span class="pag" id="pag-44" data-pag="44"></span>
+<ul>
+<li>Plexiglás <sub>(Longitudinal)</sub> = 0.11 pulg/µs</li>
+<li>Plexiglás <sub>(Corte)</sub> = 0.043 pulg/µs</li>
+<li>Acero <sub>(Longitudinal)</sub> = 0.232 pulg/µs</li>
+<li>Acero <sub>(Corte)</sub> = 0.128 pulg/µs</li>
+</ul>
+<p>Aplicando la Ley de Snell obtendremos que sí el ángulo de incidencia es de 12°, existirán en la pieza de acero dos ondas refractadas, una a 26 grados y otra a 14° aproximadamente, siendo el primer ángulo de la onda longitudinal y el segundo de la onda de corte.</p>
+<figure id="fig-29"><img src="img/p044-fig29.png" alt="Interfase plexiglás-acero: onda incidente con ángulo alfa, primera onda refractada longitudinal y segunda onda refractada de corte" loading="lazy">
+<figcaption><b>Figura No. 29:</b> Interfase Plexiglás-Acero</figcaption></figure>
+<p>Hemos visto anteriormente como una onda longitudinal que incide da origen a dos ondas refractadas, una longitudinal y otra de corte, dependiendo del valor de su ángulo; en el ensayo de materiales por ultrasonido y concretamente en el examen de soldaduras se procura que, en el medio a inspeccionar, solo se propague un tipo de ondas. Como sabemos, variando el ángulo de incidencia se logra que en el medio 2 la onda longitudinal sea refractada prácticamente sobre la superficie límite, con lo cual se tendrá únicamente una onda de corte en este medio, y que cuando el ángulo de incidencia es mayor al segundo ángulo crítico se tiene una reflexión total de ambos tipos de onda, no existe transmisión al segundo medio.</p>
+<p>La mayoría de las inspecciones por haz angular se realizan entre el primero y el segundo ángulo crítico, lo que significa que son utilizadas ondas de corte.</p>
+<p>En aplicaciones especiales se utilizan, simultáneamente, diferentes modos de onda, por ejemplo, para la detección y caracterización de grietas. Una de estas técnicas especiales de inspección es llamada “30-70-70” (se considera ideal para detectar y dimensionar Grietas por Esfuerzos de Corrosión Intergranular), la cual utiliza una zapata que crea una onda longitudinal refractada a 70°, así como una onda de corte a aproximadamente 30° en acero. La onda de corte al incidir sobre la superficie posterior produce una onda longitudinal y una onda superficial (Onda Creeping). La presencia o ausencia de varias indicaciones en la pantalla es usada como base para detectar defectos y para determinar sus dimensiones.</p>
+<p>Por otro lado, cuando hablamos de un transductor con una zapata identificada con 45°, 60° o 70°, ¿de qué estamos hablando?</p>
+
+<span class="pag" id="pag-45" data-pag="45"></span>
+<p>Como podemos observar en la figura No. 30, cuando hablamos de una zapata marcada con un ángulo de 45° para acero, se refiere al hecho que la zapata produce una onda de corte refractado a 45° dentro de piezas de acero.</p>
+<figure id="fig-30"><img src="img/p045-fig30.png" alt="Transductor de haz angular con zapata de 45 grados sobre acero que produce una onda transversal refractada a 45 grados" loading="lazy">
+<figcaption><b>Figura No. 30:</b> Transductor de haz angular</figcaption></figure>
+<p>Cuando se realice una inspección en otro material diferente a acero, es necesario utilizar zapatas exclusivas para la inspección de ese material, o pueden usarse las mismas zapatas para acero pero deben calcularse los ángulos de refracción utilizando la Ley de Snell.</p>
+<p>Desde el punto de vista práctico, el mayor ángulo que puede ser utilizado para las ondas transversales refractadas es de 80°, lo anterior se debe a que para ángulos mayores se produce la aparición de las denominadas ondas superficiales, que pueden provocar molestias, por ejemplo, en la inspección de soldaduras por ultrasonido.</p>
+<h4>Atenuación</h4>
+<p>La teoría elemental de las ondas planas asume normalmente que no existen otros efectos además de las pérdidas por transmisión, sin embargo, la pérdida de energía ocurre en todos los materiales, en algunos casos en gran proporción, por lo que debe ser considerada en ciertos aspectos de la inspección ultrasónica.</p>
+<p>Atenuación se define como: <i>la disminución o pérdida gradual de la intensidad o energía de una onda ultrasónica al propagarse a través de un medio.</i></p>
+<p>En la figura No. 31 son mostrados los efectos que se presentan durante la inspección por ultrasonido debido a las pérdidas de energía, la figura representa lo que podría observarse en la pantalla del instrumento ultrasónico; se considera la presencia de discontinuidades con las mismas características (forma, dimensiones, etc.) pero localizadas a diferente profundidad por lo cual las indicaciones varían en su amplitud.</p>
+
+<span class="pag" id="pag-46" data-pag="46"></span>
+<figure id="fig-31"><img src="img/p046-fig31.png" alt="Tres transductores sobre una pieza con discontinuidades a diferente profundidad y las pantallas correspondientes con ecos de distinta amplitud" loading="lazy">
+<figcaption><b>Figura No. 31:</b> Atenuación</figcaption></figure>
+<p>Debido a que existen muchos factores que afectan la señal que regresa, cuando es aplicada la técnica pulso-eco, el valor directo y exacto de la atenuación en un material es difícil de determinar. La atenuación se mide en términos de la relación de pérdida de energía por unidad de longitud, decibeles/metro o decibeles/pulgada.</p>
+<p>La señal detectada depende ampliamente de una variedad de factores, por ejemplo la frecuencia de operación, la geometría de la onda (plana u otra), y también de la naturaleza de los materiales que están siendo evaluados, en este caso los materiales son ampliamente variados debido a diferentes circunstancias: su historia térmica, balance de la aleación, proceso mecánico (forjado, rolado, extruido, etc.).</p>
+<p>La atenuación se debe a varios mecanismos de pérdida, que son:</p>
+<ul>
+<li><b><i>El acoplamiento.</i></b> Con anterioridad mencionamos que en una interfase acústica parte de la energía que incide se refleja y parte se transmite debido a las diferencias de impedancias acústicas, además, existen pérdidas debidas a la condición o acabado superficial, por la presión que se ejerza sobre el transductor se puede variar la cantidad de acoplante que exista entre el transductor y la pieza que está siendo inspeccionado.</li>
+<li><b><i>La divergencia del haz ultrasónico.</i></b> En materiales homogéneos, de grano fino y con propiedades elásticas isotrópicas, la energía de la onda ultrasónica es afectada principalmente por la naturaleza de su fuente y sus patrones de directividad. Patrones cerrados (ángulos de divergencia pequeños) viajan más allá que patrones muy divergentes (la energía de un haz que tiene un ángulo de divergencia grande está distribuida en un área mayor), ver figura No.32.
+<span class="pag" id="pag-47" data-pag="47"></span>
+<figure id="fig-32"><img src="img/p047-fig32.png" alt="Divergencia del haz: dos transductores con diferente ángulo de divergencia" loading="lazy">
+<figcaption><b>Figura No. 32:</b> Divergencia del haz</figcaption></figure></li>
+<li><b><i>La dispersión del medio.</i></b> Cuando una onda ultrasónica pasa a través de materiales de ingeniería, que generalmente son homogéneos pero que contienen elementos distribuidos al azar (tales como porosidad, inclusiones y bordes de grano), la onda es parcialmente reflejada por ellos, por lo cual se dice que la energía es dispersada en diferentes direcciones. La figura No. 33 ilustra las pérdidas por dispersión.
+<figure id="fig-33"><img src="img/p047-fig33.png" alt="Dispersión del medio: haz ultrasónico dispersado por partículas y por bordes de grano e inclusiones" loading="lazy">
+<figcaption><b>Figura No. 33:</b> Dispersión del medio</figcaption></figure>
+<p>El impacto que produce la presencia de fuentes de dispersión depende de su tamaño en comparación con la longitud de onda de la onda ultrasónica. Los efectos de la atenuación sobre las indicaciones en la pantalla pueden ser parcialmente compensados utilizando longitudes de onda más largas (frecuencias menores), teniendo como consecuencia adversa la disminución en la sensibilidad y la resolución.</p>
+<p>Algunos dispersores, como los granos columnares en aceros inoxidables y compuestos laminados, exhiben alta anisotropía elástica, en tales casos la onda cambia de dirección (se propaga mejor en ciertas direcciones preferentes) en respuesta a la condición del material. Por lo anterior, el examen por ultrasonido puede ser inútil para realizar la evaluación de esos materiales.</p></li>
+<li><b><i>La absorción del medio.</i></b> En algunos materiales una onda ultrasónica puede ser absorbida por diferentes procesos tales como la fricción interna y otros, estos procesos ocurren en materiales no elásticos como plásticos, hules y plomo.
+<span class="pag" id="pag-48" data-pag="48"></span>
+Mientras la onda intenta propagarse a través de estos materiales parte de su energía se convierte en calor y no es recuperable. Este mecanismo de atenuación es una de las razones por las cuales la inspección por ultrasonido de tales materiales está limitada a espesores delgados.</li>
+</ul>
+<p>En la mayoría de trabajos de inspección para la detección de discontinuidades es de gran ayuda conocer la “penetración” aproximada en los materiales, en términos de una muestra similar de referencia de un material conocido. Grandes diferencias en atenuación son indicadas como cambios en las reflexiones obtenidas desde la cara posterior de una pieza plana, en la práctica, esta técnica es conocida comúnmente como “método de la pérdida de la reflexión de pared posterior”.</p>
+<h4>Difracción</h4>
+<p>Las ondas ultrasónicas planas avanzan a través de medios elásticos isotrópicos y homogéneos y tienden a viajar en patrones rectos a menos que encuentren un cambio en las propiedades del medio; una interfase plana (más grande que el haz que incide) de diferentes propiedades acústicas redirige la onda actuando como un espejo; por otro lado, cuando una onda encuentra un punto reflector (pequeño en comparación con una longitud de onda) es redirigida con un frente de onda esférico; por último, cuando una onda plana encuentra los extremos de interfases reflectoras, tal como la punta de una grieta por fatiga, ocurre reflexión a lo largo de la superficie plana de la grieta y en los extremos se forman ondas cilíndricas.</p>
+<p>La figura No. 34 muestra ejemplos de ondas planas que se convierten en esféricas o cilíndricas como resultado de la difracción producida por reflectores puntuales, extremos lineales y aperturas (como en un transductor).</p>
+<figure id="fig-34"><img src="img/p048-fig34.png" alt="Difracción: onda plana que incide sobre un reflector puntual produce frente de onda esférico; sobre el extremo de un reflector produce frente de onda cilíndrico" loading="lazy">
+<figcaption><b>Figura No. 34:</b> Dispersión del medio</figcaption></figure>
+<p>El comportamiento mencionado es característico de ondas pulsadas o continuas cuando son aplicadas a extremos o aperturas que sirven como fuentes de haces ultrasónicos y es conocido como <i>difracción</i> de onda, como en óptica; es la base fundamental para conceptos tales como divergencia del haz (directividad), campo cercano, y como ayuda en el dimensionamiento de discontinuidades utilizando la técnica de dos transductores (difracción en la punta de grietas).</p>
+
+<span class="pag" id="pag-49" data-pag="49"></span>
+<h4>Características del haz ultrasónico</h4>
+<p>En su propagación un haz ultrasónico no se comporta como un pistón, es decir, no tiene una proyección con lados rectos y con intensidad uniforme desde la cara del transductor. El haz ultrasónico se esparce, como resultado de los efectos de difracción, con el incremento de distancia desde la cara del transductor y varía en intensidad. El haz ultrasónico se ha dividido en diferentes zonas o áreas por sus características, como puede observarse en la figura No. 35.</p>
+<figure id="fig-35"><img src="img/p049-fig35.png" alt="Haz ultrasónico: campo muerto, campo cercano (N), campo lejano, eje acústico con intensidad 100% y mitad del ángulo de divergencia" loading="lazy">
+<figcaption><b>Figura No. 35:</b> El haz ultrasónico</figcaption></figure>
+<p><b>Campo muerto o zona muerta -</b> En la inspección con haz recto por contacto, existe una área frente a la cara del palpador en la que no se puede hacer ningún tipo de inspección, debido a que no se puede observar la reflexión de una discontinuidad cercana a la superficie ya que el pulso inicial en la pantalla es demasiado grande, como sabemos, se debe a que la energía reflejada regresaría al palpador mientras está todavía transmitiendo. La zona muerta o zona de no-inspección es inherente a todos los instrumentos ultrasónicos. En algunos equipos, la zona muerta no es demasiado obvia porque la longitud del pulso inicial puede ser disminuida electrónicamente.</p>
+<p>La longitud de la zona muerta puede ser estimado y medida en los equipos con presentación de barrido Tipo A; después de realizar la calibración de distancia, se mide la longitud desde el cero de la pantalla del equipo hasta que la inflexión del pulso inicial regresa a la línea de tiempo base. En el método de inmersión la zona muerta es la longitud del pulso reflejado en la interfase entre el agua y el material sujeto a inspección. En la práctica, para minimizar la longitud de la zona muerta se emplean transductores con alto amortiguamiento (banda ancha).</p>
+<p><b>Eje central o acústico -</b> Es la línea central a lo largo del haz ultrasónico donde se concentra la energía (donde se encuentra el 100% de la intensidad de acuerdo a la distancia desde el transductor).</p>
+<p><b>Zona o campo cercano -</b> Extendiéndose desde la cara del palpador existe un área que se caracteriza por las variaciones en la intensidad del haz ultrasónico, esto se debe a que la distribución de presiones varía constantemente, esta área se denomina <i>campo cercano</i> (Zona de Fresnel), identificado normalmente como “N”.</p>
+<p>Así como en el análisis de un haz de luz, se utiliza el Principio de Huygens para llevar a cabo el análisis de un haz ultrasónico.</p>
+
+<span class="pag" id="pag-50" data-pag="50"></span>
+<p><b>Principio de Huygens -</b> La cara de un transductor no vibra en forma uniforme, lo hace como un mosaico compuesto por cristales diminutos que vibran, emitiendo un frente de onda esférico, en la misma dirección pero ligeramente fuera de fase con respecto a sus vecinos, debido a lo anterior la presión acústica varía irregularmente presentando máximos y mínimos. La figura No. 36 ilustra el principio de Huygens.</p>
+<figure id="fig-36"><img src="img/p050-fig36.png" alt="Principio de Huygens: generación de una onda plana y presión acústica que varía irregularmente presentando máximos y mínimos" loading="lazy">
+<figcaption><b>Figura No. 36:</b> Principio de Huygens</figcaption></figure>
+<p>Debido a las variaciones en amplitud inherentes, esta zona no es recomendada para la inspección. En esta zona se puede detectar discontinuidades, medir espesores o conocer la profundidad a la que se encuentra una discontinuidad pero no se pueden evaluar discontinuidades por comparación contra indicaciones obtenidas de reflectores conocidos a diferentes profundidades y cuando su área es menor que la del transductor, ver figura No. 37.</p>
+<figure id="fig-37"><img src="img/p050-fig37.png" alt="Efectos del campo cercano: haz ultrasónico, presión acústica y altura del eco en función de la distancia (1/4, 1/2, N, 2, 3)" loading="lazy">
+<figcaption><b>Figura No. 37:</b> Efectos del campo cercano</figcaption></figure>
+
+<span class="pag" id="pag-51" data-pag="51"></span>
+<p>Con diámetros de elementos transductores y frecuencias más pequeñas se obtienen longitudes de campo cercano más cortas. La longitud del campo cercano puede calcularse en forma teórica con la siguiente ecuación:</p>
+<div class="formula">\[ N = \frac{D^2 f}{4 v} = \frac{D^2}{4 \lambda} = \frac{A}{\pi \lambda} \]</div>
+<p>Donde:</p>
+<dl>
+<dt>\(N =\)</dt><dd>Longitud del campo cercano</dd>
+<dt>\(D =\)</dt><dd>Diámetro del transductor</dd>
+<dt>\(f =\)</dt><dd>Frecuencia del transductor</dd>
+<dt>\(v =\)</dt><dd>Velocidad de la onda ultrasónica</dd>
+<dt>\(\lambda =\)</dt><dd>Longitud de onda</dd>
+<dt>\(A =\)</dt><dd>Área de la superficie de contacto del transductor</dd>
+</dl>
+<p><b>Zona o campo lejano -</b> La zona que se encuentra a continuación del campo cercano es llamada <i>campo lejano</i> (Zona de Fraunhöfer), figura No. 35. En este campo la intensidad del haz ultrasónico, la distribución de presiones acústicas, decae de manera exponencial conforme se incrementa la distancia desde la cara del transductor.</p>
+<p><b>Distancia amplitud -</b> La figura No. 38 es un ejemplo de una curva de amplitud contra distancia, debemos notar la curva irregular en el área del campo cercano. Lo importante que debe recordarse es que, cuando se inspecciona dentro del campo cercano, pueden ocurrir grandes variaciones en amplitud de las indicaciones de discontinuidades de un mismo tamaño a diferentes profundidades, siempre será mejor comparar las señales de discontinuidades con las señales de los reflectores de patrones de referencia, como por ejemplo, agujeros de fondo plano que tengan la misma distancia de viaje que la discontinuidad o bien en una zona donde se pueda predecir el tamaño equivalente de la discontinuidad por medio de la amplitud; lo anterior puede realizarse solamente en el campo lejano.</p>
+<figure id="fig-38"><img src="img/p051-fig38.png" alt="Curva de amplitud contra distancia con campo cercano irregular y campo lejano decreciente" loading="lazy">
+<figcaption><b>Figura No. 38:</b> Curva de respuesta de amplitud de un transductor típico</figcaption></figure>
+
+<span class="pag" id="pag-52" data-pag="52"></span>
+<p><b>Divergencia del haz -</b> En el campo cercano el haz ultrasónico se propaga en línea recta desde la cara del palpador, en el campo lejano el sonido se esparce hacia afuera (presenta divergencia) como se muestra en la figura No. 35. A una frecuencia dada, entre mayor sea el diámetro del transductor el haz será mas recto; con transductores de menor diámetro el haz tendrá una mayor divergencia.</p>
+<p>De la misma manera, con un mismo diámetro, los transductores de mayor frecuencia tendrán una menor divergencia, como se puede observar en la figura No. 39. La mitad del ángulo de divergencia (\(\phi\)) se calcula en forma teórica como utilizando la fórmula siguiente:</p>
+<div class="formula">\[ \operatorname{Sen}\phi = 1.22\,\frac{v}{D f} = 1.22\,\frac{\lambda}{D} \]</div>
+<p>Donde:</p>
+<dl>
+<dt>\(\phi =\)</dt><dd>Mitad del ángulo de divergencia</dd>
+<dt>\(D =\)</dt><dd>Diámetro del transductor</dd>
+<dt>\(f =\)</dt><dd>Frecuencia del transductor</dd>
+<dt>\(v =\)</dt><dd>Velocidad de la onda ultrasónica</dd>
+<dt>\(\lambda =\)</dt><dd>Longitud de onda</dd>
+</dl>
+<aside class="nota"><p><b>NOTA:</b> La constante 1.22 en la ecuación anterior es usada para una intensidad teóricamente nula (energía del haz ultrasónico de 0%). 1.08 es usada para un punto con 20 dB abajo (energía del haz ultrasónico del 10%, que es también el porcentaje de amplitud del pico de la indicación con respecto a la máxima que puede ser obtenida). 0.88 es usada para un punto con 10 dB abajo (energía del haz ultrasónico del 32%, que es también el porcentaje de amplitud del pico de la indicación con respecto a la máxima que puede ser obtenida). 0.7 o 0.5 es usada para un punto con 6 dB abajo (energía del haz ultrasónico del 50%, que es también el porcentaje de amplitud del pico de la indicación con respecto a la máxima que puede ser obtenida).</p></aside>
+<p>Es importante considerar la divergencia cuando se realizan inspecciones porque, en ciertas aplicaciones, el haz ultrasónico que ha presentado divergencia puede reflejarse en las paredes o extremos del componente y ocasionar una confusión en las señales de la pantalla del equipo ultrasónico.</p>
+<figure id="fig-39"><img src="img/p052-fig39.png" alt="Divergencia del haz ultrasónico para tres transductores D1, D2 y D3 con distintas frecuencias y diámetros" loading="lazy">
+<figcaption><b>Figura No. 39:</b> Divergencia del haz ultrasónico</figcaption></figure>
+
+<span class="pag" id="pag-53" data-pag="53"></span>
+<p><b>Fenómeno de lóbulos laterales -</b> Así como ocurre con el haz ultrasónico principal, basándose en el párrafo anterior, también se presenta con una pequeña cantidad de energía conocida como <i>lobular lateral</i>. Todos los palpadores, aún cuando emiten ondas ultrasónicas rectas, producen señales de baja amplitud en dirección lateral, como se muestra en la figura No. 40.</p>
+<figure id="fig-40"><img src="img/p053-fig40.png" alt="Haz ultrasónico principal y lóbulos laterales" loading="lazy">
+<figcaption><b>Figura No. 40:</b> Haz ultrasónico principal y lóbulos laterales</figcaption></figure>
+<p>En superficies tersas, la energía lobular lateral no se refleja o se refleja muy poco y por lo tanto, no interfieren con la inspección, por otro lado, en superficies rugosas generan una disminución del poder de resolución debido a las indicaciones producidas por la energía lobular lateral.</p>
+
+
+</article>
+<nav class="paginacion" aria-label="Navegación entre capítulos"><a class="ant" href="introduccion.html">&larr; Introducción</a><a class="sig" href="capitulo-2.html">Capítulo 2: Introducción al Equipo Ultrasónico &rarr;</a></nav>
+</main>
+<button id="arriba" class="arriba" aria-label="Volver arriba" hidden>&uarr;</button>
+</body>
+</html>

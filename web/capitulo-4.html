@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capítulo 4: Consideraciones Prácticas · Manual de Ultrasonido Nivel I</title>
+<link rel="stylesheet" href="css/estilo.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script src="js/busqueda.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/lector.js" defer></script>
+</head>
+<body data-archivo="capitulo-4.html">
+<header class="barra">
+<button class="btn-menu" id="btn-menu" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+<a class="marca" href="index.html">Manual de Ultrasonido Nivel I</a>
+<button class="btn-escuchar" id="btn-escuchar" type="button" aria-pressed="false" title="Escuchar el contenido">&#128264; <span>Escuchar</span></button>
+<div class="buscador">
+<input type="search" id="q" placeholder="Buscar en el manual…" autocomplete="off" aria-label="Buscar">
+<div id="resultados" class="resultados" hidden></div>
+</div>
+</header>
+<aside class="lateral" id="lateral">
+<details class="caps" open><summary>Capítulos</summary><ul>
+<li><a href="index.html">Portada e índice</a></li>
+<li><a href="introduccion.html">Introducción</a></li>
+<li><a href="capitulo-1.html">Capítulo 1: Principios de Ultrasonido</a></li>
+<li><a href="capitulo-2.html">Capítulo 2: Introducción al Equipo Ultrasónico</a></li>
+<li><a href="capitulo-3.html">Capítulo 3: Técnicas de Inspección</a></li>
+<li><a class="actual" href="capitulo-4.html">Capítulo 4: Consideraciones Prácticas</a></li>
+<li><a href="capitulo-5.html">Capítulo 5: Procedimientos de Calibración</a></li>
+<li><a href="capitulo-6.html">Capítulo 6: Ejercicios Prácticos usando el USM 35</a></li>
+<li><a href="capitulo-7.html">Capítulo 7: Códigos y Especificaciones</a></li>
+<li><a href="capitulo-8.html">Capítulo 8: Tablas y Fórmulas</a></li>
+</ul></details>
+<div class="esquema-t">En esta página</div>
+<ul class="esquema" id="esquema">
+<li class="n1"><a href="#cap-4">Capítulo 4: Consideraciones Prácticas</a></li>
+<li class="n2"><a href="#c4-i">i. Métodos de inspección</a></li>
+<li class="n3"><a href="#c4-i-1">1. Contacto</a></li>
+<li class="n3"><a href="#c4-i-2">2. Inmersión</a></li>
+<li class="n3"><a href="#c4-i-3">3. Ventajas y desventajas de los métodos de inspección</a></li>
+<li class="n2"><a href="#c4-ii">ii. Ensayos con incidencia normal</a></li>
+<li class="n2"><a href="#c4-iii">iii. Técnicas de inspección por contacto</a></li>
+<li class="n3"><a href="#c4-iii-1">1. Técnica con haz recto</a></li>
+<li class="n3"><a href="#c4-iii-2">2. Técnica con haz angular</a></li>
+<li class="n3"><a href="#c4-iii-3">3. Técnica con onda superficial</a></li>
+<li class="n3"><a href="#c4-iii-4">4. Técnica con transductores duales</a></li>
+<li class="n3"><a href="#c4-iii-5">5. Técnica con transductores con línea de retardo</a></li>
+<li class="n2"><a href="#c4-iv">iv. Interpretación de la señal</a></li>
+<li class="n2"><a href="#c4-v">v. Evaluación de discontinuidades</a></li>
+<li class="n3"><a href="#c4-v-1">1. Métodos de evaluación</a></li>
+</ul>
+</aside>
+<div class="velo" id="velo"></div>
+<main><article>
+<span class="pag" id="pag-119" data-pag="119"></span>
+<h1 id="cap-4">Capítulo 4: Consideraciones Prácticas</h1>
+<p>En los ensayos de materiales por ultrasonido, las técnicas de operación vienen establecidas, principalmente, por la naturaleza del problema y por la muestra inspeccionada.</p>
+<p>En relación con los problemas de detección de discontinuidades, las técnicas de operación deben adecuarse a la naturaleza, morfología, orientación, posición y tamaño de las mismas y muy especialmente en lo que respecta a su morfología, orientación y posición.</p>
+<p>Así mismo, las técnicas de operación están supeditadas a las características de la muestra que será inspeccionada: naturaleza, estado, forma, tamaño, accesibilidad, condición o estado y curvatura de la superficie que será explorada.</p>
+<p>En primer lugar, se dispone de distintos modos o tipos de ondas: longitudinales, transversales, de superficie, etc., además de la posibilidad de recurrir a ensayos de incidencia normal o angular. Hemos visto la posibilidad de operar según los métodos de pulso-eco o transmisión, bien por contacto con la superficie o bien por inmersión, permitiendo esta última técnica el ensayo automático.</p>
+<p>Además, se cuenta con una gran variedad de palpadores cuyas características propias (frecuencia, diámetro y disposición) unidas a las del propio instrumento ultrasónico, permiten conjugar los diversos parámetros del ensayo: longitud del campo cercano, divergencia del haz, penetración, sensibilidad, poder de resolución, etc. Y establecer las condiciones óptimas.</p>
+<p>Los medios disponibles son, entonces, numerosos y variados, lo que abre un campo amplio de posibilidades, cubiertas por una gama extensa de técnicas operatorias.</p>
+<p>Las técnicas de operación aplicadas a muestras de formas semejantes son generalmente comunes, aunque dichas muestras difieran en naturaleza y estado. No obstante, algunos procesos de fabricación otorgan a las muestras características intrínsecas peculiares y unos parámetros de ensayo específicos.</p>
+<p>En los ensayos por pulso-eco se emplean palpadores de cristal único o de doble cristal, en este caso para disminuir el tamaño de la zona muerta, a fin de detectar heterogeneidades próximas a la superficie de muestras o también para realizar mediciones en muestras de poco espesor. En los ensayos por transmisión son precisos, naturalmente, dos palpadores del tipo de cristal único.</p>
+<p>Los ensayos por pulso-eco se pueden realizar ya sea por la técnica de eco simple o por la técnica de ecos múltiples, esta última solo es aplicable a muestras que presenten dos superficies paralelas relativamente próximas, ambas técnicas se pueden llevar a cabo por los métodos de “contacto” o “inmersión”.</p>
+<p>La forma de la muestra y la característica que se desea medir o detectar (discontinuidades) en la misma implican, una vez seleccionado el método, la elección del tipo de ensayo ya sea incidencia normal o angular, y del modo o tipo de ondas a propagar, bien por contacto o por inmersión, haremos pues una primera exposición de las posibilidades de estos diferentes tipos de ensayos.</p>
+
+<span class="pag" id="pag-120" data-pag="120"></span>
+<h2 id="c4-i">i. Métodos de inspección</h2>
+<h3 id="c4-i-1">1. Contacto</h3>
+<p>Como ya mencionamos anteriormente, el método por contacto es el más aplicado, en este el transductor es usado en forma directa sobre la superficie de prueba. Se utiliza una capa ligera de acoplante. Algunas veces son usadas membranas de plástico, zapatas angulares y/o líneas de retardo en la cara del transductor.</p>
+<p>Se considera el método de contacto cuando el haz es transmitido a la pieza que está siendo inspeccionada a través de una sustancia que no sea agua.</p>
+<h3 id="c4-i-2">2. Inmersión</h3>
+<p>Cualquiera de las tres formas siguientes es considerada como inmersión:</p>
+<ul>
+<li>Cuando el transductor y la pieza están sumergidas en agua.</li>
+<li>Cuando el haz es transmitido a través de una columna de agua, o es una capa ligera de agua pero alimentada constantemente.</li>
+<li>Cuando se utiliza el transductor tipo rueda.</li>
+</ul>
+<h3 id="c4-i-3">3. Ventajas y desventajas de los métodos de inspección</h3>
+<h4>Contacto</h4>
+<h4>Ventajas</h4>
+<ul>
+<li>Portabilidad</li>
+<li>Gran poder de penetración</li>
+<li>Posible uso de ondas de superficie</li>
+<li>Se pueden inspeccionar piezas de gran tamaño</li>
+</ul>
+<h4>Desventajas</h4>
+<ul>
+<li>Restringido a frecuencias bajas</li>
+<li>Acoplante acústico no uniforme</li>
+<li>La condición de la superficie de prueba</li>
+<li>Complicado en inspecciones automatizadas</li>
+<li>Problemas para la remoción del acoplante</li>
+</ul>
+<h4>Inmersión</h4>
+<h4>Ventajas</h4>
+<ul>
+<li>Uso de altas frecuencias</li>
+<span class="pag" id="pag-121" data-pag="121"></span>
+<li>Fácil inclinación del haz</li>
+<li>Fácil rastreo</li>
+<li>Mejor resolución</li>
+<li>La zona muerta es eliminada</li>
+<li>Facilidad en el acoplamiento (agua)</li>
+<li>Uniformidad en el acoplamiento</li>
+</ul>
+<h4>Desventajas</h4>
+<ul>
+<li>Costo (accesorios)</li>
+<li>El tamaño de las piezas a inspeccionar</li>
+</ul>
+
+<h2 id="c4-ii">ii. Ensayos con incidencia normal</h2>
+<p>Se aplican en los métodos de pulso-eco y por transmisión, empleándose normalmente ondas longitudinales. En algunos problemas de caracterización se emplean ondas transversales.</p>
+<p>La incidencia normal se aplica, generalmente, en los ensayos de muestras de forma geométrica simple y en la medición de espesores. Se detectan, preferentemente, discontinuidades de morfología laminar cuyo plano principal sea perpendicular al eje del haz, así como también de morfología esférica o cilíndrica.</p>
+
+<h2 id="c4-iii">iii. Técnicas de inspección por contacto</h2>
+<h3 id="c4-iii-1">1. Técnica con haz recto</h3>
+<p>La técnica por haz recto es realizada proyectando a la pieza de prueba un haz longitudinal normal a la superficie.</p>
+<p>Esta técnica incluye el método de inspección por transmisión en el cual dos transductores son empleados uno como receptor y otro como emisor. Cuando una discontinuidad interrumpe el haz, causa una reducción en la señal recibida.</p>
+<h3 id="c4-iii-2">2. Técnica con haz angular</h3>
+<p>Los transductores angulares consisten, generalmente, de un solo cristal que genera ondas longitudinales, montado sobre una zapata de plástico, inclinado a un ángulo determinado para producir una onda refractada apropiada para diferentes necesidades.</p>
+<p>En función del ángulo de incidencia, en la pieza inspeccionada pueden producir ondas transversales, longitudinales o superficiales.</p>
+<p>Son utilizadas membranas de plástico removibles, comúnmente identificadas como zapatas, entre el transductor y el material de prueba, para evitar el desgaste del transductor y obtener un mejor acoplamiento con superficies excesivamente rugosas.</p>
+
+<span class="pag" id="pag-122" data-pag="122"></span>
+<p>El método de inspección por haz angular es usado para transmitir un haz angular predeterminado de prueba, de acuerdo al ángulo de incidencia es el tipo de ondas producidas dentro del material. Algunos aspectos de la inspección por haz angular son:</p>
+<ul>
+<li>Normalmente producen solo ondas de corte dentro del material.</li>
+<li>No hay reflexión de pared posterior.</li>
+<li>La calibración en distancia requiere dos puntos o distancias conocidas.</li>
+<li>Permite la detección de discontinuidades que no sean paralelas a la superficie.</li>
+<li>Permite la inspección en áreas no accesibles por haz recto.</li>
+</ul>
+<h4 id="c4-iii-2-a">a) Inspección de soldaduras por ultrasonido</h4>
+<p>Cuando un palpador angular, acoplado a un instrumento ultrasónico, se apoya sobre la superficie de una placa, el haz de ondas de corte refractadas se propaga en “zigzag” a través de la placa, como se observa en la figura No. 65, y si, en su camino, no encuentra ningún reflector de orientación favorable, continuará su propagación a través de la placa por lo que en la pantalla del instrumento no habrá indicaciones.</p>
+<figure id="fig-65"><img src="img/p122-fig65.png" alt="Propagación del haz de ondas de corte en una placa" loading="lazy">
+<figcaption><b>Figura No. 65:</b> Propagación del haz de ondas de corte</figcaption></figure>
+<p>Imaginemos ahora que el haz de ondas de corte incide en el borde de la placa. En este caso, aparecerá un eco en la pantalla y, siempre que el rango elegido en el equipo sea el adecuado, el eco se producirá bien cuando el haz incida en el borde inferior o bien cuando incida en el superior.</p>
+<p>El eco de máxima altura corresponderá a la reflexión de la parte central del haz en el borde inferior de la placa al producirse la primera reflexión. A continuación, los ecos sucesivos, debidos a reflexiones en los bordes, serán lógicamente de menor amplitud a medida que el palpador vaya alejándose del borde de la placa puesto que el haz, al tener que recorrer mayor camino, sufrirá una atenuación mayor.</p>
+<p>De lo anterior, se deduce que se puede obtener las reflexiones correspondientes a los bordes, inferior y superior, de la placa sin más que situar el palpador de forma que el haz incida primeramente en el borde inferior y después en el borde superior (después de haber sufrido una reflexión en la superficie inferior de la placa). La reflexión en la esquina inferior del borde de placa se produce a una distancia SD/2 entre el punto de salida del haz del palpador y el borde de la placa y la reflexión en esquina superior, se produce a una distancia SD, figura No. 66.</p>
+
+<span class="pag" id="pag-123" data-pag="123"></span>
+<figure id="fig-66"><img src="img/p123-fig66.png" alt="Distancia de salto y de medio salto" loading="lazy">
+<figcaption><b>Figura No. 66:</b> Distancia de salto y de medio salto (SD y SD/2)</figcaption></figure>
+<p>De lo anterior se deduce, que el haz barre toda la sección transversal de la placa al desplazar el palpador entre SD/2 y SD. A la distancia SD se le denomina “SALTO” y a SD/2 “MEDIO SALTO”, conociendo el ángulo de entrada del palpador y el espesor del material se puede calcular el valor de SD, utilizando la siguiente expresión:</p>
+<div class="formula">\[ \operatorname{Tg}\,\theta = \frac{SD}{2t}\text{, por lo tanto: } SD = 2t\,\operatorname{Tg}\,\theta \]</div>
+<p>Ahora supongamos que se va a inspeccionar un cordón de soldadura mediante ultrasonido, por medio de un palpador angular, para poder barrer toda la sección transversal del cordón será necesario desplazar el palpador entre las distancias correspondientes a “Medio Salto” y un “Salto”, veamos la figura No.67:</p>
+<figure id="fig-67"><img src="img/p123-fig67.png" alt="Inspección de un cordón de soldadura con transductor de haz angular" loading="lazy">
+<figcaption><b>Figura No. 67:</b> Inspección de un cordón de soldadura con transductor de haz angular</figcaption></figure>
+<p>Efectivamente, desde la posición de “Medio Salto” el haz incide en la raíz del cordón; al desplazar hacia atrás el palpador, el haz barre paulatinamente la sección del cordón, desde la raíz hasta el sobre-espesor, momento en el cual el palpador se encontrará a la distancia de un “Salto”. De lo anterior se deduce que el operario que va a realizar el control tiene la certeza de barrer con el haz del palpador todo el cordón desplazándolo entre las distancias SD/2 y SD, ahora bien, la distancia del salto y medio salto, varían considerablemente en función de los ángulos de entrada.</p>
+
+<span class="pag" id="pag-124" data-pag="124"></span>
+<p>Como se observa en la figura anterior la forma en “V” del recorrido de la onda ultrasónica (Trayectoria en “V”) permite realizar la inspección de soldaduras. La parte inferior de la soldadura se observa utilizando la “Primera Pierna” de la “V”, mientras la segunda pierna es utilizada para observar la parte superior de la soldadura.</p>
+<h4 id="c4-iii-2-b">b) Determinando la posición de una discontinuidad detectada con haz angular</h4>
+<p>Supongamos que al inspeccionar con un palpador de haz angular se detecta una discontinuidad la cual producirá, si es de orientación favorable al haz, un eco en la pantalla del instrumento, como se indica en la figura siguiente.</p>
+<p>Consideremos que la posición de la discontinuidad dentro de la pieza es representada en la figura No. 68, si el instrumento ha sido calibrado en recorrido del haz, podemos conocer, sin más que leer directamente en la pantalla, la distancia angular (DA), a la que se encuentra la discontinuidad.</p>
+<figure id="fig-68"><img src="img/p124-fig68.png" alt="Posición de una discontinuidad: esquema de la pieza y pantalla del instrumento" loading="lazy">
+<figcaption><b>Figura No. 68:</b> Posición de una discontinuidad</figcaption></figure>
+<p>En la figura anterior podemos observar que la posición de la discontinuidad puede conocerse determinando los valores de los componentes del triángulo rectángulo, el cateto opuesto (distancia superficial) y el cateto adyacente (profundidad).</p>
+<p>Podemos utilizar la información de la distancia angular y de “θ”, que es conocido puesto que corresponde al ángulo de refracción del haz, para determinar la posición en la que se encuentra ubicada la discontinuidad.</p>
+<p>La “Distancia Superficial”, corresponde a la distancia angular proyectada en la superficie, entre el punto índice y la discontinuidad, y la “Profundidad”, corresponde a la distancia desde la superficie y hasta la discontinuidad.</p>
+<p>Ahora bien, recurriendo a expresiones sencillas de trigonometría tendremos que:</p>
+<div class="formula">\[ \operatorname{Sen}\,\theta = \frac{\text{Distancia Superficial}}{\text{Distancia Angular}} \]</div>
+
+<span class="pag" id="pag-125" data-pag="125"></span>
+<p>Por lo tanto: &nbsp; \( \text{Distancia Superficial} = \text{Distancia Angular} \times \operatorname{Sen}\,\theta \) y:</p>
+<div class="formula">\[ \operatorname{Cos}\,\theta = \frac{\text{Profundidad}}{\text{Distancia Angular}} \]</div>
+<p>Por lo tanto: &nbsp; \( \text{Profundidad} = \text{Distancia Angular} \times \operatorname{Cos}\,\theta \)</p>
+<p>Ahora, considerando que la discontinuidad se detecta después de una reflexión del haz en la superficie interior de la pieza, esto es con la segunda pierna (figura No. 69), en la pantalla observamos que es mayor la distancia a la cual aparece la indicación; con base en las expresiones anteriores, tendremos que, para calcular la “Distancia Superficial”, podemos utilizar la misma expresión sin importar que la discontinuidad sea detectada con la primera, segunda o cualquier pierna del recorrido del haz ultrasónico.</p>
+<figure id="fig-69"><img src="img/p125-fig69.png" alt="Detección de una discontinuidad con segunda pierna" loading="lazy">
+<figcaption><b>Figura No. 69:</b> Detección de una discontinuidad con “segunda pierna”</figcaption></figure>
+<p>En este caso, el cálculo de la profundidad a la que se encuentra la discontinuidad es algo complicado, puesto que debe considerarse el espesor de la pieza y la pierna con la cual se está realizando la detección de la discontinuidad.</p>
+<p>Sin embargo, en la práctica, ya no es necesario utilizar estas expresiones trigonométricas, esto es gracias a los nuevos equipos digitales, que llevan a cabo los cálculos automáticamente, requiriendo únicamente alimentar al instrumento con los datos del ángulo de refracción en uso y el espesor de la pieza inspeccionada.</p>
+<h3 id="c4-iii-3">3. Técnica con onda superficial</h3>
+<p>Es una aplicación y adaptación especial de la técnica por haz angular y que da como resultado la propagación de ondas de superficie. Como sabemos, este tipo de ondas son usadas principalmente para la detección de discontinuidades en la superficie o que se localicen a aproximadamente media longitud de onda de profundidad.</p>
+
+<span class="pag" id="pag-126" data-pag="126"></span>
+<h3 id="c4-iii-4">4. Técnica con transductores duales</h3>
+<p>Esta técnica proporciona un método para incrementar la resolución (especialmente en la superficie). En el método de contacto, el elemento doble permite que la función del cristal receptor se encuentre electrónica y acústicamente aislado de los efectos del pulso de excitación. El cristal receptor se encuentra en un estado permanente de reposo y puede responder a una señal reflejada de una discontinuidad cercana a la superficie de prueba.</p>
+<h3 id="c4-iii-5">5. Técnica con transductores con línea de retardo</h3>
+<p>En la aplicación de esta técnica los transductores cuentan con una zapata o línea de retardo y se tiene como aplicación primaria la medición de espesores, aunque puede ser usada para la detección de discontinuidades en piezas de prueba con superficies que no sean paralelas.</p>
+
+<h2 id="c4-iv">iv. Interpretación de la señal</h2>
+<p>La interpretación de señales ultrasónicas recibidas desde superficies reflectoras dentro de piezas inspeccionadas puede ser muy compleja, dependiendo de la geometría de la pieza, del modo de onda y el barrido que está siendo utilizado. La medición más confiable que se encuentra disponible en un sistema de inspección con presentación “A” es el tiempo de arribo del pulso ultrasónico.</p>
+<p>El tiempo preciso de arribo normalmente es determinado donde el pulso inicia su levantamiento desde la línea de tiempo base. En sistemas que utilizan accesorios con umbral de detección (compuertas) puede existir error, dependiendo de la pendiente del tiempo de levantamiento del pulso y el nivel al cual se ajusto el accesorio.</p>
+<p>La amplitud de las señales es generalmente confiable para el ajuste de los instrumentos, basada en el uso de bloques de calibración y sus reflectores de referencia, pero, la amplitud de pulsos recibidos desde reflectores producidos en forma natural tiene un alto nivel de variabilidad dependiendo, como sabemos, de la orientación y morfología del reflector, ninguna de las cuales es normalmente conocida en la mayoría de circunstancias.</p>
+<p>La correlación de la amplitud de las señales con reflectores específicos es generalmente reconocida como un medio válido para establecer el nivel de sensibilidad de un sistema ultrasónico.</p>
+<p>En barrenos de fondo plano, con sección transversal más pequeña que el haz ultrasónico que incide en dirección normal sobre ellos, las señales de respuesta son proporcionales al área del reflector, pero, la correlación con discontinuidades producidas en forma natural de forma y orientación irregular es menos exacta, debido principalmente a la inhabilidad de satisfacer los requisitos de incidencia normal sobre su superficie y al factor adicional que raramente las superficies son planas y tersas.</p>
+<p>Aunque el grado de correlación entre la señal y la discontinuidad con un transductor sencillo es menor que la deseada, observando cambios en la señal de respuesta mientras el transductor es movido a lo largo, a lo ancho, sobre y alrededor de áreas sospechosas puede sugerir si el reflector es redondo o plano (lineal), rugoso o terso, paralelo o vertical, y si está lleno con un material más o menos denso que el material inspeccionado.</p>
+
+<span class="pag" id="pag-127" data-pag="127"></span>
+<p>La tabla siguiente lista las técnicas utilizadas para realizar estas determinaciones.</p>
+<div class="tabla"><table id="tab-c4-1">
+<caption>Técnicas para determinar las características de la discontinuidad (tabla sin número en el original)</caption>
+<thead><tr><th>Características de la discontinuidad</th><th>Acción (Movimiento del transductor)</th><th>Respuesta en el barrido “A” (indicación en la pantalla)</th></tr></thead>
+<tbody>
+<tr><td>Orientación (superficie frontal)</td><td>Girar, Acercar</td><td>Máxima amplitud</td></tr>
+<tr><td>Vertical (dimensión)</td><td>Transversal</td><td>“Camina” (izquierda o derecha)</td></tr>
+<tr><td>Planicidad</td><td>Girar</td><td>Unidireccional</td></tr>
+<tr><td>Esférica</td><td>Girar</td><td>Omnidireccional</td></tr>
+<tr><td>Espesor</td><td>Diferentes direcciones</td><td>Delgada si uno de sus lados predomina (forma gráfica)</td></tr>
+<tr><td>Longitud (dimensión)</td><td>Traslado en la dirección mayor</td><td>Caída en los extremos</td></tr>
+<tr><td>Profundidad/ancho</td><td>Traslado en la dirección menor</td><td>Caída en los extremos (forma gráfica). Dirección en las puntas.</td></tr>
+<tr><td>Textura superficial tersa</td><td></td><td>Recta, rápida elevación rugosa</td></tr>
+<tr><td>Multi-reflector</td><td></td><td>Múltiples</td></tr>
+<tr><td>Contenido</td><td></td><td>Fase inversa con presentación RF</td></tr>
+</tbody></table></div>
+<p>La presencia de señales irrelevantes debido a las características geométricas es una consideración mayor durante la inspección. La más de estas son los múltiplos de la pared posterior, afortunadamente son fácilmente reconocidos, sin embargo, en el caso de indicaciones irrelevantes producidas por la raíz de una soldadura puede no ser tan fácilmente diferenciadas de indicaciones de discontinuidades.</p>
+<p>Por esta razón se requiere un análisis cuidadoso, en el que se debe considerar la divergencia del haz y la conversión de modo.</p>
+
+<h2 id="c4-v">v. Evaluación de discontinuidades</h2>
+<p>Cuando una indicación es identificada como falla o discontinuidad, normalmente se requiere estimar su tamaño.</p>
+<p>Para llevar a cabo la estimación del tamaño de una discontinuidad y su evaluación se demanda la habilidad y experiencia del técnico, además, que el equipo funcione en óptimas condiciones, todo esto se debe principalmente a los problemas involucrados al realizar esta función. La exactitud en la estimación del tamaño y la evaluación de una discontinuidad depende de los siguientes factores:</p>
+<ol>
+<li>Exactitud de la calibración</li>
+<li>Tipo de discontinuidad</li>
+<li>Orientación de la discontinuidad</li>
+<li>Tamaño de la discontinuidad</li>
+<li>Forma de la discontinuidad</li>
+<span class="pag" id="pag-128" data-pag="128"></span>
+<li>Ubicación de la discontinuidad</li>
+<li>Tipo y condiciones del material inspeccionado, por ejemplo tamaño de grano y orientación, y configuración de la pieza</li>
+<li>Características del transductor</li>
+<li>Características del haz ultrasónico</li>
+<li>La experiencia del personal</li>
+</ol>
+<p>En la inspección por ultrasonido los métodos tradicionales de evaluación se basan en la reflexión del ultrasonido producida por una discontinuidad, y en algunos casos la atenuación de la R. P. P. es un método complementario.</p>
+<h3 id="c4-v-1">1. Métodos de evaluación</h3>
+<p>En general, existen dos métodos para la evaluación o estimación de las dimensiones de una discontinuidad, en función del tamaño del reflector contra la sección transversal del haz:</p>
+<h4 id="c4-v-1-a">a) Método de evaluación por comparación con reflectores de referencia o de discontinuidades menores</h4>
+<ul>
+<li>Aplicable en inspecciones con transductores de haz recto, haz angular y doble cristal.</li>
+<li>El ajuste de sensibilidad se efectúa contra reflectores de referencia de magnitudes conocidas como: ranuras, barrenos laterales, de fondo plano, etc.</li>
+<li>Se requiere maximización de la indicación.</li>
+<li>La evaluación se efectúa contra Curvas DAC.</li>
+<li>En ocasiones se emplea la técnica de caída de 6 dB.</li>
+<li>En ocasiones se requiere la compensación por diferencia de atenuación entre la pieza y los bloques.</li>
+<li>Se aplica en la inspección de: uniones soldadas, piezas fundidas, piezas forjadas, etc.</li>
+</ul>
+<h4>Curva DAC</h4>
+<p>Debido a que la amplitud de una indicación disminuye con el incremento de distancia entre el transductor y un reflector, y de acuerdo con algunos requisitos específicos, es necesario recurrir a un método de evaluación que utiliza uno o varios bloques de referencia con reflectores de dimensiones conocidas localizados a diferentes distancias (también conocidas) desde el transductor, figura No. 70.</p>
+<p>La Curva “DAC” en la pantalla representa la amplitud de reflectores de ciertas dimensiones para un rango de distancias dado. La curva representa la pérdida de energía debido a la atenuación.</p>
+
+<span class="pag" id="pag-129" data-pag="129"></span>
+<figure id="fig-70"><img src="img/p129-fig70.png" alt="Juego de bloques ASTM tipo B" loading="lazy">
+<figcaption><b>Figura No. 70:</b> Juego de bloques ASTM tipo “B”</figcaption></figure>
+<h4>Construcción de una Curva DAC</h4>
+<p>Maximizar la indicación del reflector que proporcione la mayor amplitud.</p>
+<figure id="figs-1"><img src="img/p129-a.png" alt="Bloque con barreno, transductor (alturas 0.500 y 0.750 pulgadas) y pantalla con la indicación maximizada" loading="lazy"></figure>
+<p>Con el control de ganancia ajustar la amplitud de la indicación al 80% de la altura total de la pantalla (+/- 5%). Marcar sobre la pantalla la posición del pico de la indicación.</p>
+<figure id="figs-2"><img src="img/p129-b.png" alt="Pantalla con la indicación ajustada al 80% y marcada con una cruz" loading="lazy"></figure>
+<p>Sucesivamente maximizar la indicación de cada uno de los reflectores restantes y marcar sobre la pantalla la posición del pico de cada indicación.</p>
+
+<span class="pag" id="pag-130" data-pag="130"></span>
+<figure id="figs-3"><img src="img/p130-a.png" alt="Reflector a 0.750 pulgadas y su indicación marcada en pantalla" loading="lazy"></figure>
+<figure id="figs-4"><img src="img/p130-b.png" alt="Reflector a 1.500 pulgadas y su indicación marcada en pantalla" loading="lazy"></figure>
+<figure id="figs-5"><img src="img/p130-c.png" alt="Reflector a 3.000 pulgadas y su indicación marcada en pantalla" loading="lazy"></figure>
+<p>Trazar una línea que conecte las marcas para obtener la Curva de Corrección Distancia Amplitud (Curva DAC), figura No. 71.</p>
+<figure id="fig-71"><img src="img/p130-fig71.png" alt="Trazado de la curva DAC sobre la pantalla" loading="lazy">
+<figcaption><b>Figura No. 71:</b> Trazado de la curva DAC</figcaption></figure>
+<h4>Técnica de caída de 6 dB</h4>
+<p>Esta técnica consiste en lo siguiente: Después de obtener la máxima amplitud de la indicación de una discontinuidad (maximización), se debe desplazar el transductor en una dirección, elegida al azar, y detener el desplazamiento en el momento que el eco de la discontinuidad sufra una caída de amplitud del 50%, con respecto a su amplitud máxima (lo cual equivale a -6 dB).</p>
+
+<span class="pag" id="pag-131" data-pag="131"></span>
+<p>La base de esta técnica es asumir que la indicación de la discontinuidad tiene una caída de amplitud a la mitad cuando la parte central del haz se encuentra en el extremo de la discontinuidad, esto es, que se está detectando el borde de la discontinuidad en ese punto.<br>
+El siguiente paso es marcar, sobre la superficie de la pieza inspeccionada, un punto que corresponda a la parte central del transductor.</p>
+<p>Se puede realizar el mismo procedimiento de desplazamiento y marcado en cualquier dirección y la cantidad de ocasiones que se desee, buscando determinar, lo más real posible, el contorno de la discontinuidad y con esto obtener, por medición directa, sus dimensiones tales como longitud y ancho; y además, basándose en los datos en pantalla, profundidad y la altura, figura No. 72.</p>
+<figure id="fig-72"><img src="img/p131-fig72.png" alt="Técnica de caída de 6 dB: posiciones A, B y C del transductor sobre la soldadura y pantallas correspondientes" loading="lazy">
+<figcaption><b>Figura No. 72:</b> Técnica de caída de 6 dB</figcaption></figure>
+<h4 id="c4-v-1-b">b) Método de evaluación por caída de amplitud o de discontinuidades mayores</h4>
+<ul>
+<li>Aplicable en la inspección de piezas con superficies paralelas, usando normalmente haz recto.</li>
+<li>Utilizada para determinar el contorno y extensión de una discontinuidad.</li>
+<li>La calibración en distancia se realiza empleando múltiplos de R.P.P., colocando el transductor sobre una zona sana del material.</li>
+<li>El ajuste de sensibilidad se realiza colocando la primera R.P.P. a una amplitud fija entre el 50% y 75% de la E.V.P. sobre una zona sana del material.</li>
+<li>Exploración dinámica para evaluar la discontinuidad.</li>
+<li>Emplea la técnica de caída de 6 dB.</li>
+<li>Se aplica en la inspección de: placas roladas ( A-435 ) y piezas forjadas ( A-388 ).</li>
+</ul>
+<p>Para este método de evaluación, con la técnica de caída de 6 dB se dibuja con buena exactitud el contorno de las discontinuidades.</p>
+
+
+</article>
+<nav class="paginacion" aria-label="Navegación entre capítulos"><a class="ant" href="capitulo-3.html">&larr; Capítulo 3: Técnicas de Inspección</a><a class="sig" href="capitulo-5.html">Capítulo 5: Procedimientos de Calibración &rarr;</a></nav>
+</main>
+<button id="arriba" class="arriba" aria-label="Volver arriba" hidden>&uarr;</button>
+</body>
+</html>

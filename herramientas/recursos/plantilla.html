@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@TITULO@@ · @@SITIO@@</title>
+<link rel="stylesheet" href="css/estilo.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script src="js/busqueda.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/lector.js" defer></script>
+</head>
+<body data-archivo="@@ARCH@@">
+<header class="barra">
+<button class="btn-menu" id="btn-menu" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+<a class="marca" href="index.html">@@SITIO@@</a>
+<button class="btn-escuchar" id="btn-escuchar" type="button" aria-pressed="false" title="Escuchar el contenido">&#128264; <span>Escuchar</span></button>
+<div class="buscador">
+<input type="search" id="q" placeholder="Buscar en el manual…" autocomplete="off" aria-label="Buscar">
+<div id="resultados" class="resultados" hidden></div>
+</div>
+</header>
+<aside class="lateral" id="lateral">
+<details class="caps" open><summary>Capítulos</summary><ul>
+@@CAPS@@
+</ul></details>
+<div class="esquema-t">En esta página</div>
+<ul class="esquema" id="esquema">
+@@ESQUEMA@@
+</ul>
+</aside>
+<div class="velo" id="velo"></div>
+<main><article>
+@@CUERPO@@
+</article>
+@@PIE@@
+</main>
+<button id="arriba" class="arriba" aria-label="Volver arriba" hidden>&uarr;</button>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Fuente original y escaneos (no se publican)
+*.pdf
+_paginas/
+# Locales
+.claude/
+__pycache__/
+herramientas/_cache_voz/
+*.pyc

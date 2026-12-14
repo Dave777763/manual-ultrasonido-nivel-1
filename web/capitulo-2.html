@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capítulo 2: Introducción al Equipo Ultrasónico · Manual de Ultrasonido Nivel I</title>
+<link rel="stylesheet" href="css/estilo.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script src="js/busqueda.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/lector.js" defer></script>
+</head>
+<body data-archivo="capitulo-2.html">
+<header class="barra">
+<button class="btn-menu" id="btn-menu" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+<a class="marca" href="index.html">Manual de Ultrasonido Nivel I</a>
+<button class="btn-escuchar" id="btn-escuchar" type="button" aria-pressed="false" title="Escuchar el contenido">&#128264; <span>Escuchar</span></button>
+<div class="buscador">
+<input type="search" id="q" placeholder="Buscar en el manual…" autocomplete="off" aria-label="Buscar">
+<div id="resultados" class="resultados" hidden></div>
+</div>
+</header>
+<aside class="lateral" id="lateral">
+<details class="caps" open><summary>Capítulos</summary><ul>
+<li><a href="index.html">Portada e índice</a></li>
+<li><a href="introduccion.html">Introducción</a></li>
+<li><a href="capitulo-1.html">Capítulo 1: Principios de Ultrasonido</a></li>
+<li><a class="actual" href="capitulo-2.html">Capítulo 2: Introducción al Equipo Ultrasónico</a></li>
+<li><a href="capitulo-3.html">Capítulo 3: Técnicas de Inspección</a></li>
+<li><a href="capitulo-4.html">Capítulo 4: Consideraciones Prácticas</a></li>
+<li><a href="capitulo-5.html">Capítulo 5: Procedimientos de Calibración</a></li>
+<li><a href="capitulo-6.html">Capítulo 6: Ejercicios Prácticos usando el USM 35</a></li>
+<li><a href="capitulo-7.html">Capítulo 7: Códigos y Especificaciones</a></li>
+<li><a href="capitulo-8.html">Capítulo 8: Tablas y Fórmulas</a></li>
+</ul></details>
+<div class="esquema-t">En esta página</div>
+<ul class="esquema" id="esquema">
+<li class="n1"><a href="#cap-2">Capítulo 2: Introducción al Equipo Ultrasónico</a></li>
+<li class="n2"><a href="#c2-i">i. Instrumentos ultrasónicos</a></li>
+<li class="n2"><a href="#c2-ii">ii. Instrumentos ultrasónicos medidores de espesores</a></li>
+<li class="n3"><a href="#c2-ii-1">1. Principios de la medición de espesores de pared por ultrasonido</a></li>
+<li class="n3"><a href="#c2-ii-2">2. Métodos para la medición de espesores de pared por ultrasonido</a></li>
+<li class="n3"><a href="#c2-ii-3">3. Límites de la medición de espesores por ultrasonido</a></li>
+<li class="n3"><a href="#c2-ii-4">4. Medición de espesores de pared por ultrasonido</a></li>
+<li class="n3"><a href="#c2-ii-5">5. Influencia del material inspeccionado</a></li>
+<li class="n3"><a href="#c2-ii-6">6. Influencia de las modificaciones en la temperatura</a></li>
+<li class="n3"><a href="#c2-ii-7">7. Medición del espesor de pared residual o remanente</a></li>
+<li class="n3"><a href="#c2-ii-8">8. Aplicación del acoplante</a></li>
+<li class="n3"><a href="#c2-ii-9">9. Selección del palpador</a></li>
+<li class="n3"><a href="#c2-ii-10">10. Información de aplicación</a></li>
+<li class="n3"><a href="#c2-ii-11">11. Descripción de controles y funciones de un instrumento ultrasónico medidor de espesores</a></li>
+<li class="n2"><a href="#c2-iii">iii. Instrumentos ultrasónicos detectores de fallas</a></li>
+<li class="n3"><a href="#c2-iii-1">1. Descripción de circuitos</a></li>
+<li class="n3"><a href="#c2-iii-2">2. Revisión del funcionamiento y descripción de controles del detector de fallas ultrasónico modelo USM 35</a></li>
+<li class="n3"><a href="#c2-iii-3">3. Revisión del funcionamiento y descripción de controles del detector de fallas ultrasónico modelo USN 60</a></li>
+</ul>
+</aside>
+<div class="velo" id="velo"></div>
+<main><article>
+<span class="pag" id="pag-54" data-pag="54"></span>
+<h1 id="cap-2">Capítulo 2: Introducción al Equipo Ultrasónico</h1>
+
+<h2 id="c2-i">i. Instrumentos ultrasónicos</h2>
+<p>Básicamente todos los instrumentos ultrasónicos realizan las funciones de generar, recibir, medir la amplitud y determinar el tiempo de viaje de pulsos eléctricos, aunque los controles y funciones usadas en un instrumento ultrasónico pueden variar en características y capacidades. En la actualidad existen instrumentos ultrasónicos medidores de espesores, medidores de espesores con barrido tipo "A" incorporados y detectores de fallas completamente digitales; sin embargo, en cualquier instrumento ultrasónico se encuentran los mismos controles básicos sin importar el modelo o marca.</p>
+<p>Los instrumentos ultrasónicos, en esencia, son básicamente equipos de comparación contra un estándar de referencia, consecuentemente, un instrumento ultrasónico debe ser calibrado antes de ser utilizado. Siendo así, podemos decir que la calibración es el proceso de ajustar el instrumento utilizando un estándar de referencia.</p>
+<p>La mayoría de los instrumentos ultrasónicos, considerados para utilizarse en la industria, son unidades que operan por la técnica pulso-eco con presentación tipo "A", los cuales, incluyen una gran variedad de configuraciones que difieren en cuanto al grado de complejidad, portabilidad, tipo de pantalla, capacidad de almacenamiento de datos en la memoria integrada, etc.</p>
+<p>En el funcionamiento de un instrumento ultrasónico se incluye la determinación del tiempo de aparición y de la amplitud de la señal; como accesorios que pueden encontrarse integrados se puede mencionar a la curva DAC electrónica, compuertas, monitor, medición de espesores digitalmente y cálculos matemáticos de distancias, también en forma digital, cuando se utiliza haz angular.</p>
+
+<h2 id="c2-ii">ii. Instrumentos ultrasónicos medidores de espesores</h2>
+<p>Son similares en concepto con los detectores de fallas ultrasónicos, la diferencia es que en un medidor de espesores ultrasónico, los datos de la inspección (los valores obtenidos del espesor) son presentados en una pantalla digital, y en el caso de un detector de fallas, los datos de la inspección son mostrados sobre un tubo de rayos catódicos, una pantalla electroluminiscente, una pantalla de cristal líquido (LCD) o una pantalla de video.</p>
+
+<h3 id="c2-ii-1">1. Principios de la medición de espesores de pared por ultrasonido</h3>
+<p>En primer lugar, el instrumento ultrasónico genera un pulso eléctrico inicial que envía al transductor (elemento) transmisor del palpador, donde es convertido en un pulso ultrasónico mecánico.</p>
+<p>Por medio de un acoplante, el pulso ultrasónico es transmitido desde el palpador al material inspeccionado, a través del cual viaja con una velocidad típica para el material (velocidad del ultrasonido en el material), hasta que encuentra un cambio en el material.</p>
+<span class="pag" id="pag-55" data-pag="55"></span>
+<p>En este punto una parte de la energía del pulso se refleja y regresa al palpador (eco). Si el pulso llega primero a la superficie posterior de la pieza inspeccionada, el pulso reflejado se denomina eco de pared posterior.</p>
+<p>Un palpador puede tener uno (palpador con elemento sencillo o emisor-receptor) o varios elementos transductores (palpador dual o con doble elemento).</p>
+<p>Los palpadores duales son particularmente adecuados para:</p>
+<ul>
+<li>fallas cercanas a la superficie de entrada del ultrasonido,</li>
+<li>especialmente usados donde existe corrosión y erosión profundas.</li>
+</ul>
+
+<h3 id="c2-ii-2">2. Métodos para la medición de espesores de pared por ultrasonido</h3>
+<h4>Método de medición con palpador dual</h4>
+<p>En el método de medición con palpador dual (doble elemento), las funciones de transmitir o emitir (T) y recibir (R) se realizan por medio de un arreglo de dos elementos transductores separados mecánicamente. En el elemento emisor se genera un pulso inicial que es transmitido al objeto inspeccionado. Los ecos se reciben en el receptor y se convierten en pulsos eléctricos (muy débiles). El instrumento ultrasónico mide el tiempo entre la emisión y la recepción del pulso ultrasónico (tiempo de vuelo). Con base en este tiempo medido y la velocidad del ultrasonido en el material, el instrumento ultrasónico determina el espesor del material. El principio de funcionamiento de un palpador dual se muestra en la figura No. 41.</p>
+<figure id="fig-41"><img src="img/p055-fig41.png" alt="Principio de funcionamiento de un palpador dual: elemento emisor, elemento receptor, pulso transmitido, pulso reflejado, objeto y pared posterior" loading="lazy">
+<figcaption><b>Figura No. 41:</b> Principio de funcionamiento de un palpador dual</figcaption></figure>
+<p>Los transductores duales siempre serán más sensibles que los transductores de un solo cristal a ecos producidos en la base de picaduras, que representan el espesor de pared mínimo remanente.</p>
+<p>También, son más efectivos sobre superficies externas rugosas o corroídas, ya que el acoplante atrapado en zonas de medición bastante irregulares puede producir ecos de entrada anchos que pueden interferir con la resolución cercana a la superficie, como sucede al utilizar palpadores de un solo cristal, además, el elemento receptor difícilmente recogería esas señales falsas.</p>
+
+<span class="pag" id="pag-56" data-pag="56"></span>
+<h4>Método de medición con palpador de elemento sencillo (SIP)</h4>
+<p>En este método de medición, para la emisión y recepción del eco se utiliza un palpador de elemento sencillo (emisor-receptor).</p>
+<p>Para la medición del espesor de pared, el instrumento ultrasónico determina el tiempo de vuelo entre el eco de entrada y el primer eco que rebase la compuerta, o umbral de detección. El eco de entrada es producido durante el tránsito del pulso acústico entre el palpador y el objeto inspeccionado.</p>
+
+<h4>Método de medición con eco múltiple (DUAL-MULTI)</h4>
+<p>El método de medición con eco múltiple ofrece la posibilidad de medir exactamente el espesor de pared del metal debajo de recubrimientos adheridos (recubrimientos de pintura, recubrimientos plásticos, etc.).</p>
+<p>Si tales recubrimientos no son tomados en cuenta en la medición del espesor de pared, el resultado puede ser considerado un error de la medición, dependiendo del espesor del recubrimiento. El método de medición con eco múltiple evita estos errores de medición sin que se deba remover el recubrimiento.</p>
+<p>En este método de medición se utilizan dos (o más) ecos de pared posterior, para determinar el espesor de pared. El método de medición de eco múltiple puede usarse tanto con palpadores de elemento sencillo como con palpadores de doble elemento.</p>
+<p>Como en el método de medición anterior, un pulso ultrasónico se transmite desde el transductor (elemento) del palpador al material inspeccionado, sin embargo, en el método de medición con eco múltiple, una parte de la energía del pulso ultrasónico se refleja en la interfase entre el recubrimiento (capa de pintura) y el material inspeccionado. El resto de la energía del pulso transmitido continúa su viaje a través del material inspeccionado y regresa como eco de pared posterior.</p>
+<p>El tiempo de vuelo entre dos ecos sucesivos de pared posterior se utiliza, junto con la velocidad del ultrasonido en el material, para determinar el espesor del material. Los ecos procedentes del recubrimiento son ignorados. El principio de funcionamiento del modo de medición con eco múltiple utilizando un palpador de elemento sencillo (emisor-receptor) se muestra en la figura No. 42.</p>
+
+<h4>Método de medición de espesores TopCOAT</h4>
+<p>El método de medición de espesores TopCOAT patentado optimiza la medición de la corrosión a través de recubrimientos de pintura. En este método, el objeto inspeccionado y la capa de pintura son medidos simultáneamente y ambos valores son mostrados en la pantalla del instrumento ultrasónico.</p>
+<p>Con este método, las mediciones pueden realizarse aún con paredes posteriores muy corroídas. Para este método se utiliza un palpador especial con dos pares de elementos emisores-receptores, colocados a diferentes distancias de la cara de acoplamiento del palpador.</p>
+
+<span class="pag" id="pag-57" data-pag="57"></span>
+<figure id="fig-42"><img src="img/p057-fig42.png" alt="Principio de funcionamiento del método de medición con eco múltiple: palpador de elemento sencillo, recubrimiento, objeto, primer y segundo eco de pared posterior" loading="lazy">
+<figcaption><b>Figura No. 42:</b> Principio de funcionamiento del método de medición con eco múltiple</figcaption></figure>
+<p>El primer par de elementos (cercanos a la superficie de acoplamiento) determina el espesor del recubrimiento por medio de una onda longitudinal que se propaga por debajo de la superficie del objeto inspeccionado. Al mismo tiempo, el segundo par de elementos determina el espesor total de pared y a este valor se le resta el espesor del recubrimiento, de este modo el instrumento ultrasónico muestra el valor del espesor de pared correcto del objeto. Solo los ecos del segundo par de elementos están visibles en el barrido A. En la figura No. 43 es mostrado el principio de funcionamiento del método TopCOAT usando un palpador especial y el ejemplo de un barrido A correspondiente.</p>
+<figure id="fig-43"><img src="img/p057-fig43.png" alt="Principio de funcionamiento del método TopCOAT con palpador especial y pantalla del instrumento con lectura 9.98 mm, velocidad 5920 y recubrimiento 0.48" loading="lazy">
+<figcaption><b>Figura No. 43:</b> Principio de funcionamiento del método de medición TopCOAT</figcaption></figure>
+<p>Las mediciones con el método TopCOAT sólo son posibles con el instrumento ultrasónico modelo DMS 2TC de General Electric Inspection Technologies.</p>
+<p>Este método de medición siempre permite determinar el espesor de pared basándose en el primer eco de pared posterior.</p>
+<p>De este modo, el método TopCOAT es adecuado para la medición del espesor de pared remanente con superficies de pared posterior muy irregulares, cuando no es posible efectuar la medición entre dos ecos de pared posterior (modo de medición con eco múltiple).</p>
+
+<span class="pag" id="pag-58" data-pag="58"></span>
+<p>Este método de medición requiere que siempre se lleve a cabo la calibración del DMS 2TC junto con el palpador que está siendo utilizado.</p>
+<p>La calibración permite determinar el recorrido del ultrasonido del primer par de elementos emisor-receptor, que constituye la base para todos los cálculos posteriores. La calibración incluye también introducir la velocidad del ultrasonido de un estándar de referencia de cobre para la velocidad del ultrasonido utilizada en el DMS 2TC.</p>
+
+<h4>Método de medición de la Trayectoria en "V" Automática (Auto-V)</h4>
+<p>El método de medición Auto-V permite la medición del espesor de pared en objetos que no tengan recubrimiento, sin que sea conocida la velocidad del ultrasonido en el material.</p>
+<p>Con esta función se determina la velocidad del ultrasonido simultáneamente con la medición del espesor de pared. Lo que hace posible medir espesores de pared en materiales que no tengan recubrimiento, sin que se deba recurrir a una calibración adicional y sin usar bloques de referencia.</p>
+<p>Para este método también se usa el palpador especial descrito anteriormente, que cuenta con dos pares de elementos emisores-receptores.</p>
+<p>Un par de elementos calcula la velocidad del ultrasonido en el material por medio de una onda longitudinal que se propaga por debajo de la superficie del objeto inspeccionado junto con el recorrido conocido del ultrasonido (que corresponde a la distancia entre el emisor y el receptor).</p>
+<p>Al mismo tiempo, el segundo par determina el tiempo de vuelo del pulso ultrasónico dentro del objeto inspeccionado, y calcula el espesor de pared utilizando este valor y la velocidad del ultrasonido en el material, que ha sido determinada por el primer par de elementos.</p>
+<p>De este modo, los cambios en la velocidad del ultrasonido, debido a variaciones en la temperatura o a heterogeneidades locales dentro del material, también se tienen en cuenta para el cálculo del espesor de pared. Las mediciones con el método Auto-V sólo son posibles con el instrumento ultrasónico modelo DMS 2TC de General Electric Inspection Technologies.</p>
+<p>Un requisito previo para obtener resultados de medición correctos es que el material sea homogéneo en el lugar donde se realice la medición. Por el contrario, las heterogeneidades grandes son consideradas en el cálculo del espesor de pared. La figura No. 44 muestra el método Auto-V y un barrido A correspondiente.</p>
+<p>Tanto para el método de medición TopCOAT como para el método Auto-V, el instrumento ultrasónico DMS 2TC utiliza un bloque de referencia especial para la velocidad del ultrasonido, fabricado de cobre.</p>
+<p>Los datos de este bloque de referencia normalmente se encuentran guardados en el DMS 2TC. Se debe comprobar que los datos guardados, correspondientes a la velocidad del ultrasonido y al número de serie, coinciden con los del bloque de referencia. Si es necesario se pueden introducir nuevos datos, como en el caso de la pérdida del bloque de referencia original.</p>
+
+<span class="pag" id="pag-59" data-pag="59"></span>
+<figure id="fig-44"><img src="img/p059-fig44.png" alt="Método de medición Auto-V: palpador, objeto y pantalla del instrumento con lectura 9.93 mm y velocidad 5922" loading="lazy">
+<figcaption><b>Figura No. 44:</b> Método de medición Auto-V</figcaption></figure>
+
+<h4>Barrido "B"</h4>
+<p>El barrido "B" es una representación especial, en función del recorrido del ultrasonido dentro del espesor de pared del objeto inspeccionado. Esta representación es ideal para mostrar secciones corroídas. Para obtener esta representación, se hace un barrido sobre la superficie del objeto inspeccionado. La sección transversal de la pared, representada en la pantalla del instrumento ultrasónico, proporciona al inspector una vista general rápida de la distribución de los espesores en el objeto. De este modo, son visibles claramente, de forma especial, los espesores de pared mínimos. La figura No. 45 muestra un barrido "B" típico en la pantalla de un medidor de espesores ultrasónico.</p>
+<figure id="fig-45"><img src="img/p059-fig45.png" alt="Barrido B típico en la pantalla de un medidor de espesores, lectura 1.74 mm" loading="lazy">
+<figcaption><b>Figura No. 45:</b> Barrido "B" típico</figcaption></figure>
+
+<h3 id="c2-ii-3">3. Límites de la medición de espesores por ultrasonido</h3>
+<p>La información obtenida de una inspección ultrasónica únicamente se refiere a aquellas porciones o partes del objeto inspeccionado cubiertas por el haz ultrasónico generado por el palpador utilizado. Por ello, se debe tener el máximo cuidado al intentar aplicar conclusiones de los resultados obtenidos de las áreas inspeccionadas sobre áreas no inspeccionadas del objeto.</p>
+<span class="pag" id="pag-60" data-pag="60"></span>
+<p>Normalmente, tales conclusiones sólo son permitidas cuando existe amplia experiencia con respecto a las piezas inspeccionadas y se encuentran disponibles métodos de adquisición de datos estadísticos.</p>
+<p>Las interfases acústicas dentro del objeto inspeccionado pueden reflejar completamente el haz ultrasónico, por lo que las zonas de reflexión más profundas, por ejemplo, la superficie posterior del objeto inspeccionado, no pueden ser alcanzadas por el haz ultrasónico.</p>
+<p>Por este motivo, se debe asegurar que las áreas que serán inspeccionadas son adecuadamente cubiertas por el haz ultrasónico.</p>
+
+<h3 id="c2-ii-4">4. Medición de espesores de pared por ultrasonido</h3>
+<p>Cada medición del espesor de pared con ultrasonido se basa en la medición del tiempo de vuelo de pulsos ultrasónicos dentro del objeto que está siendo inspeccionado. Por lo tanto, el requisito para obtener resultados precisos de la medición es que exista una velocidad uniforme del ultrasonido dentro del objeto inspeccionado.</p>
+<p>Cuando las piezas son de acero, aún con diferentes componentes de aleación, normalmente se cumple este requisito. La velocidad del ultrasonido cambia tan ligeramente que sólo tiene importancia para las mediciones que requieren alta precisión.</p>
+<p>Sin embargo, en otros materiales como por ejemplo metales no ferrosos o plásticos, la velocidad del ultrasonido está sujeta a grandes cambios. De este modo, puede verse afectada la exactitud de la medición.</p>
+
+<h3 id="c2-ii-5">5. Influencia del material inspeccionado</h3>
+<p>Si el material no es homogéneo, pueden existir diferentes velocidades del ultrasonido en distintas zonas del objeto inspeccionado. Por lo que, al realizar la calibración del instrumento, se debe tener en cuenta una velocidad promedio del ultrasonido.</p>
+<p>Sin embargo, los mejores resultados se obtienen si el instrumento se calibra con la ayuda de un bloque de referencia fabricado con el mismo material que el del objeto inspeccionado. Este bloque de calibración debe tener superficies planas y paralelas, y un espesor que corresponda con el espesor máximo del objeto inspeccionado.</p>
+<p>Además, el inspector debe tener presente que los tratamientos térmicos producen cambios fundamentales en la velocidad del ultrasonido. Esto debe tenerse en cuenta para la evaluación de la precisión en el espesor de pared medido por el instrumento.</p>
+<p>Si se sospecha que puedan existir modificaciones substanciales en la velocidad del ultrasonido, entonces la calibración del instrumento debe efectuarse a intervalos cortos de tiempo, para adaptarse a los valores existentes de velocidad. Si lo anterior no se hace, pueden obtenerse valores de medición de espesores de pared incorrectos.</p>
+
+<span class="pag" id="pag-61" data-pag="61"></span>
+<h3 id="c2-ii-6">6. Influencia de las modificaciones en la temperatura</h3>
+<p>La velocidad del ultrasonido dentro del objeto inspeccionado cambia con la temperatura del material. Por ello, bajo ciertas condiciones, pueden producirse errores de medición mayores si la calibración del instrumento se realiza en un bloque de referencia frío y la medición del espesor de pared, por el contrario, se efectúa en el objeto caliente.</p>
+<p>Estos errores de medición pueden evitarse si la calibración se realiza con un bloque de referencia calentado a la misma temperatura del objeto inspeccionado o cuando el efecto de la temperatura sobre la velocidad del ultrasonido se toma en cuenta utilizando un factor de corrección.</p>
+
+<h3 id="c2-ii-7">7. Medición del espesor de pared residual o remanente</h3>
+<p>La medición del espesor de pared residual o remanente en piezas erosionadas o corroídas internamente, tales como tuberías, recipientes, contenedores o reactores de todo tipo, requieren un instrumento de medición apropiado, así como un manejo especialmente cuidadoso del palpador.</p>
+<p>En cualquier caso, el inspector siempre debe estar informado sobre los espesores de pared nominal respectiva, así como de las pérdidas previstas del espesor de pared.</p>
+
+<h3 id="c2-ii-8">8. Aplicación del acoplante</h3>
+<p>El inspector debe estar familiarizado con la aplicación del acoplante, de tal forma que sea aplicado del mismo modo en cada medición, de esta forma se evitan variaciones en el espesor del acoplante y los errores derivados en los resultados de las mediciones.</p>
+<p>La calibración del instrumento y la medición del espesor de pared deben realizarse en las mismas condiciones de acoplamiento. Para ello deben utilizarse pequeñas cantidades de acoplante y se debe aplicar presión uniforme sobre el palpador.</p>
+
+<h3 id="c2-ii-9">9. Selección del palpador</h3>
+<p>El palpador utilizado para la medición debe encontrarse en buen estado, por lo que no debe mostrar ningún desgaste de la superficie de acoplamiento o sobre la línea de retardo. El rango de medición (campo de aplicación), indicado en las hojas de datos del palpador correspondiente, debe comprender el rango total de espesores de pared que será medido. Además, la temperatura del objeto inspeccionado debe encontrarse dentro del rango de temperaturas permitidas para el palpador seleccionado.</p>
+<p>La tabla siguiente incluye características importantes y los rangos de medición de la serie de palpadores DA de General Electric Inspection Technologies, utilizados para efectuar la medición de espesores en conjunto con la variedad de sus instrumentos ultrasónicos medidores de espesores. Los valores son aproximados y pueden variar ligeramente, la exactitud de la medición depende de la velocidad del material, condición de la superficie, temperatura y geometría, de tal forma que los valores reales deberían determinarse experimentalmente por el usuario.</p>
+
+<span class="pag" id="pag-62" data-pag="62"></span>
+<div class="tabla"><table id="tab-palpadores-da">
+<caption>Características y rangos de medición de la serie de palpadores DA</caption>
+<thead><tr><th>Palpador Modelo</th><th>No. de parte</th><th>Rango de medición en mm</th><th>Diámetro en mm</th><th>Frecuencia MHz</th><th>Rango de Temperatura en °C</th><th>Cable</th><th>Ajuste del cero</th><th>Características especiales Condiciones</th><th>Uso</th></tr></thead>
+<tbody>
+<tr class="grupo"><th colspan="10" scope="colgroup">Para aplicaciones estándar</th></tr>
+<tr><td>DA 301</td><td>56904</td><td>1.2 – 200</td><td>12.5</td><td>5</td><td>-20 – +60</td><td>DA 231</td><td>ON-Block</td><td></td><td>2,4</td></tr>
+<tr><td>DA 311</td><td>57566</td><td>1.2 – 200</td><td>12.5</td><td>5</td><td>-20 – +60</td><td>DA 233</td><td>ON-Block</td><td>Conector sup.</td><td>2,4</td></tr>
+<tr><td>DA 401</td><td>58637</td><td>1.2 – 200</td><td>12.5</td><td>5</td><td>-20 – +60</td><td>DA 231</td><td>OFF-Block</td><td></td><td>1,2,5,6</td></tr>
+<tr><td>DA 411</td><td>58857</td><td>1.2 – 200</td><td>12.5</td><td>5</td><td>-20 – +60</td><td>DA 233</td><td>OFF-Block</td><td>Conector sup.</td><td>1,2,5,6</td></tr>
+<tr><td>DA 451</td><td>59167</td><td>1.2 – 200</td><td>12.5</td><td>5</td><td>-20 – +60</td><td>DA 231</td><td>ON-Block</td><td></td><td>1,2,3,4</td></tr>
+<tr><td>DA 461</td><td>59170</td><td>1.2 – 200</td><td>12.5</td><td>5</td><td>-20 – +60</td><td>DA 233</td><td>ON-Block</td><td>Conector sup.</td><td>1,2,3,4</td></tr>
+<tr class="grupo"><th colspan="10" scope="colgroup">Para espesores de pared delgados</th></tr>
+<tr><td>DA 312</td><td>56906</td><td>0.6 – 50</td><td>7.5</td><td>10</td><td>-20 – +60</td><td>DA 235</td><td>ON-Block</td><td>Pared delgada</td><td>2,4</td></tr>
+<tr><td>DA 412</td><td>58638</td><td>0.6 – 50</td><td>7.5</td><td>10</td><td>-20 – +60</td><td>DA 235</td><td>OFF-Block</td><td>Pared delgada</td><td>1,2,5,6</td></tr>
+<tr><td>DA 462</td><td>59171</td><td>0.6 – 50</td><td>7.5</td><td>10</td><td>-20 – +60</td><td>DA 235</td><td>ON-Block</td><td>Pared delgada</td><td>1,2,3,4</td></tr>
+<tr class="grupo"><th colspan="10" scope="colgroup">Para espesores de pared muy gruesa</th></tr>
+<tr><td>DA 303</td><td>56905</td><td>5 – 300</td><td>16.1</td><td>2</td><td>-20 – +60</td><td>DA 231</td><td>ON-Block</td><td>Atenuación prom.</td><td>4</td></tr>
+<tr><td>DA 403</td><td>58639</td><td>5 – 300</td><td>16.1</td><td>2</td><td>-20 – +60</td><td>DA 231</td><td>OFF-Block</td><td>Atenuación prom.</td><td>1,5,6</td></tr>
+<tr><td>DA 453</td><td>59168</td><td>5 – 300</td><td>16.1</td><td>2</td><td>-20 – +60</td><td>DA 231</td><td>ON-Block</td><td>Atenuación prom.</td><td>1,3,4</td></tr>
+<tr class="grupo"><th colspan="10" scope="colgroup">Para materiales con alta atenuación del ultrasonido</th></tr>
+<tr><td>DA 0.8G</td><td>66501</td><td>5 – 60</td><td>28.5</td><td>0.8</td><td>-10 – +60</td><td>DA 231</td><td>ON-Block</td><td>Alta atenuación</td><td>4</td></tr>
+<tr><td>DA 408</td><td>58644</td><td>5 – 60</td><td>28.5</td><td>0.8</td><td>-10 – +60</td><td>DA 231</td><td>OFF-Block</td><td>Alta atenuación</td><td>1,5,6</td></tr>
+<tr><td>DA 458</td><td>59169</td><td>5 – 60</td><td>28.5</td><td>0.8</td><td>-10 – +60</td><td>DA 231</td><td>ON-Block</td><td>Alta atenuación</td><td>1,3,4</td></tr>
+<tr class="grupo"><th colspan="10" scope="colgroup">Para aplicaciones con requisitos especiales</th></tr>
+<tr><td>DA 312</td><td>B1666934</td><td>0.7 – 12</td><td>3.0</td><td>10</td><td>-20 – +60</td><td>Fijo 1.5 m</td><td>ON-Block</td><td>Alta corrosión</td><td>2,4</td></tr>
+<tr><td>DA 312</td><td>B2968120</td><td>0.7 – 12</td><td>3.0</td><td>10</td><td>-10 – +55</td><td>Fijo 1.5 m</td><td>ON-Block</td><td>Alta corrosión</td><td>2,4</td></tr>
+<tr><td>KBA 525</td><td>100058</td><td>0.6 – 25</td><td>5.0</td><td>10</td><td>-10 – +55</td><td>Fijo 1.2 m</td><td>OFF-Block</td><td>Alta corrosión</td><td>6</td></tr>
+<tr><td>FH 2 ED</td><td>REM100059</td><td>0.75 – 50</td><td>9.6</td><td>7.5</td><td>-10 – +55</td><td>Fijo 1.2 m</td><td>OFF-Block</td><td>Integrado a SEND</td><td>1,3,6</td></tr>
+<tr><td>TC 560</td><td>100619</td><td>1.5 – 200</td><td>15.9</td><td>5</td><td>-10 – +55</td><td>KBA 531 A</td><td>OFF-Block</td><td>Auto-C y TopCOAT</td><td>5,6</td></tr>
+<tr class="grupo"><th colspan="10" scope="colgroup">Para componentes con alta temperatura</th></tr>
+<tr><td>DA 305</td><td>56911</td><td>4 – 60</td><td>16.0</td><td>5</td><td>+10 – +600</td><td>DA 235</td><td>ON-Block</td><td>Temp. extrema</td><td>4</td></tr>
+<tr><td>DA 315</td><td>57167</td><td>5 – 150</td><td>16.0</td><td>2</td><td>+25 – +300</td><td>DA 233</td><td>ON-Block</td><td>Temp. alta</td><td>4</td></tr>
+<tr><td>DA 317</td><td>57168</td><td>2 – 80</td><td>12.5</td><td>5</td><td>+25 – +300</td><td>DA 233</td><td>ON-Block</td><td>Temp. alta</td><td>4</td></tr>
+<tr><td>DA 319</td><td>57169</td><td>1.0 – 15</td><td>7.5</td><td>10</td><td>+25 – +300</td><td>DA 233</td><td>ON-Block</td><td>Temp. alta</td><td>4</td></tr>
+<tr><td>HT 400</td><td>14774</td><td>1.2 – 250</td><td>12.7</td><td>5</td><td>+10 – +530</td><td>KBA 535/536</td><td>OFF-Block</td><td>Rang. amp./Temp. ext.</td><td>6</td></tr>
+<tr><td>HT 400 A</td><td>14775</td><td>1.0 – 300</td><td>12.7</td><td>5</td><td>+10 – +530</td><td>KBA 535/536</td><td>OFF-Block</td><td>Rang. amp./Temp. ext.</td><td>6</td></tr>
+</tbody></table></div>
+<p><b>USO</b></p>
+<ol>
+<li>Aplicaciones incluyendo documentación (palpador identificado con número de serie individual y corrección de trayectoria en "V").</li>
+<li>Medición de espesores de pared a través de recubrimientos de pintura (medición con eco múltiple DUAL MULTI) con DM4</li>
+<li>Requisitos de exactitud en la medición a pesar del desgaste inclinado (ajuste del cero del palpador en ambos lados)</li>
+<li>Requisitos de medición y exactitud repetida (compensación de la linealidad y temperatura)</li>
+<li>Mediciones sobre plásticos (ajuste del cero con el palpador desacoplado)</li>
+<li>Superficies de acoplamiento rugosas o curvas (ajuste del cero con el palpador desacoplado)</li>
+</ol>
+
+<span class="pag" id="pag-63" data-pag="63"></span>
+<p>A continuación se describen otras características de los palpadores y condiciones de la inspección que deben considerarse para su selección:</p>
+<h4>a) Duplicando las lecturas de la medición</h4>
+<p>En la medición de espesores de pared por ultrasonido puede producirse un error peligroso si se realiza una medición del espesor de pared por debajo del rango de aplicación (rango de trabajo) indicado para el palpador utilizado.</p>
+<p>En este caso, el primer eco de pared posterior es demasiado pequeño para que sea registrado por el instrumento, pero el segundo, por el contrario, tiene una amplitud suficientemente alta, por lo que será registrado por el instrumento.</p>
+<p>De tal forma que resulta en la presentación de un valor de espesor de pared que corresponde al doble del espesor real. Para evitar este tipo de errores de medición, cuando el espesor que será medido se encuentre en el límite inferior del rango de aplicación de un palpador, el inspector debe realizar una medición adicional de prueba con otro palpador. En casos críticos, se recomienda efectuar las mediciones usando un instrumento que cuente con barrido A, ya que al observar la forma del eco se puede obtener información adicional importante.</p>
+<h4>b) Precisión en la medición</h4>
+<p>La precisión en la medición no es idéntica a la resolución de la pantalla del instrumento. La precisión en la medición depende de factores tales como:</p>
+<ul>
+<li>La temperatura</li>
+<li>La línea de retardo del transductor</li>
+<li>La velocidad en el material</li>
+<li>La continuidad superficial del objeto inspeccionado</li>
+</ul>
+<h4>c) Corrección de la trayectoria en "V" (recorrido del ultrasonido)</h4>
+<p>Los palpadores que tienen un solo elemento (transductor) emisor y receptor (palpador sencillo) no necesitan una corrección de la trayectoria en "V" (recorrido del ultrasonido).</p>
+<p>En cambio, todos los palpadores que cuentan con dos elementos, un transductor emisor y un transductor receptor (palpadores duales o dobles), debido a la inclinación de los transductores, necesitan una corrección de la trayectoria en "V" (recorrido del ultrasonido) para espesores de pared menores de 60 mm en acero. Para algunos palpadores, las correcciones de la trayectoria en "V" (recorrido del ultrasonido) son almacenadas en el instrumento ultrasónico medidor de espesores.</p>
+<p>En otros palpadores, durante su fabricación, la trayectoria en "V" (recorrido del ultrasonido) se corrige individualmente, y la corrección se almacena en el palpador. Para algunos de estos palpadores esta corrección también aplica para el método de medición con eco múltiple (DUAL-MULTI).</p>
+
+<span class="pag" id="pag-64" data-pag="64"></span>
+<h4>d) Ajuste del cero (retardo) del palpador</h4>
+<p>El ajuste del cero (ajuste del cero, retardo del cero o retardo del palpador, corresponde a la diferencia en tiempo entre el cero eléctrico y el cero acústico) del palpador es muy importante para la exactitud en la medición con palpadores duales o dobles.</p>
+<p>El ajuste del cero del palpador puede cambiar bajo ciertas condiciones:</p>
+<p><b>Cambios con altas temperaturas</b> – Si existen diferencias considerables en la temperatura ambiente entre el lugar donde se almacena el instrumento y el lugar donde se llevará a cabo la inspección, es necesario esperar aproximadamente 2 minutos después de conectar el transductor y antes de efectuar cualquier medición.</p>
+<p><b>Temperaturas por debajo de –10°C</b> – El ajuste del cero (retardo) del palpador con temperaturas ambiente por debajo de –10°C no siempre es correcto. Para asegurar una medición correcta se recomienda realizar la calibración con 2 puntos y repetirla en el caso que se presenten cambios considerables de temperatura.</p>
+<p><b>Rastros de acoplante</b> – Para asegurar un correcto ajuste del cero (retardo) del palpador, se debe remover de la superficie de acoplamiento del palpador cualquier cantidad remanente de acoplante antes de efectuar una medición adicional.</p>
+<p>Para efectuar el ajuste del cero del palpador existen dos métodos:</p>
+<ul>
+<li><p><b>Ajuste del cero antes de acoplar el palpador (OFF-Block-Zeroing)</b></p>
+<p>Después de encender el instrumento ultrasónico, la longitud de la línea de retardo, que le corresponde al transductor emisor, se determina a intervalos regulares cuando el palpador no está acoplado para medir espesores de pared. Para este método es importante que la superficie de acoplamiento del palpador se encuentre adecuadamente libre de acoplante con el fin de evitar mediciones incorrectas.</p>
+<p>Este método es ventajoso donde existen superficies rugosas o curvas que puedan dificultar el acoplamiento. Para medir espesores de pared en plásticos, debe recurrirse exclusivamente a palpadores con ajuste del cero antes del acoplamiento.</p></li>
+<li><p><b>Ajuste del cero durante el acoplamiento del palpador (ON-Block-Zeroing)</b></p>
+<p>Después de acoplar el palpador (pero antes de cada medición del espesor), en primer lugar, se determina la longitud de la línea de retardo que le corresponde al transductor o elemento emisor, y hasta después se efectúa la medición del espesor de pared.</p>
+<p>Este método es ventajoso cuando se requiere una gran estabilidad y reproducibilidad de los valores medidos. Por ejemplo, si la temperatura de la pieza inspeccionada difiere considerablemente de la temperatura del palpador, las líneas de retardo se pueden enfriar con lo que se reducen en tamaño o cuando se calientan se alargan.</p>
+<span class="pag" id="pag-65" data-pag="65"></span>
+<p>Por lo tanto, cuando se utiliza este método y tipo de palpadores se deriva en que cada punto del cero es compensado inmediatamente antes de cada medición del espesor de pared.</p>
+<p>Para ciertos palpadores, el ajuste del cero se determina como la media aritmética de ambas líneas de retardo del palpador. Así, por ejemplo, los palpadores que se desgastan oblicuamente pueden mantener su tolerancia original a un grado considerablemente alto en los valores medidos.</p></li>
+</ul>
+
+<h3 id="c2-ii-10">10. Información de aplicación</h3>
+<p>Los instrumentos ultrasónicos medidores de espesores son fáciles de usar y producen datos confiables y reproducibles de las mediciones cuando se manejan correctamente y cuando se cumplen ciertas condiciones que pueden influir en la exactitud de la medición. A continuación se describen algunos de los factores más comunes que tienen influencia en las mediciones.</p>
+<h4>Inclusiones extrañas en el interior del material</h4>
+<p>Si durante una serie de mediciones, el instrumento ultrasónico medidor de espesores repentinamente indica un valor que es considerablemente menor que el punto cercano previamente medido, la causa podría ser una falla dentro del material (por ejemplo una inclusión) desde la cual el pulso ultrasónico ha sido reflejado en lugar de ser reflejado por la pared posterior. Si este es el caso, esta zona debería ser verificada por medio de otro método adecuado de PND, o recurriendo a un detector de fallas ultrasónico, con el fin de determinar la causa de ese valor extraño que ha sido medido.</p>
+<h4>Calidad de la superficie</h4>
+<p>Las marcas paralelas de maquinado, sobre la superficie de acoplamiento, pueden producir errores de medición debido a la rugosidad excesiva de la superficie. Pero si la barrera acústica del palpador se orienta en ángulo recto con respecto a las marcas, no se produce este efecto.</p>
+<p>En algunos casos, los valores erróneos de las mediciones se obtienen de superficies demasiado rugosas, esto se debe al exceso de acoplante acumulado entre el palpador y la superficie del objeto inspeccionado. Las superficies muy rugosas pueden impedir el acoplamiento completo (no aparece en pantalla la indicación de acoplamiento). En tales casos, se requiere el maquinado o acondicionado de la superficie.</p>
+<h4>Superficies curvas</h4>
+<p>Cuando se realicen mediciones sobre superficies curvas convexas, por ejemplo en tubería o contenedores cilíndricos, es necesario acoplar el palpador dual al centro de la superficie para que el haz ultrasónico sea radial.</p>
+
+<span class="pag" id="pag-66" data-pag="66"></span>
+<p>La barrera acústica del palpador debe orientarse en ángulo recto con respecto al eje longitudinal del objeto inspeccionado, ver la figura No. 46. Los palpadores con superficies de contacto con diámetros muy pequeños generalmente permiten un mejor acoplamiento sobre superficies curvas convexas.</p>
+<figure id="fig-46"><img src="img/p066-fig46.png" alt="Orientación de un palpador dual sobre una superficie curva convexa: palpador, superficie de contacto, barrera acústica y eje longitudinal del tubo" loading="lazy">
+<figcaption><b>Figura No. 46:</b> Orientación de un palpador dual sobre una superficie curva convexa</figcaption></figure>
+<h4>Medición de espesores de pared en objetos calientes</h4>
+<p>El instrumento ultrasónico puede ser usado para la medición de espesores en materiales que se encuentren con alta temperatura superficial, cuando es utilizado junto con un palpador especial para alta temperatura (como el palpador modelo DA305, para temperaturas de hasta 600°C). También, se requiere un acoplante especialmente desarrollado para tales aplicaciones (por ejemplo el acoplante ZGM).</p>
+<p>Se recomienda proceder como se indica a continuación:</p>
+<ul>
+<li>Calibrar el instrumento ultrasónico medidor de espesores, como sea requerido y de acuerdo con las instrucciones del fabricante.</li>
+<li>Limpiar completamente la superficie del objeto que será inspeccionado con un cepillo de alambre, si es necesario, y remover cualquier capa oxidada.</li>
+<li>Antes de usarlo y encontrándose dentro del tubo, amasar el acoplante para alta temperatura. Aplicar una gota pequeña del acoplante (de aproximadamente 5 mm de diámetro) sobre la superficie de contacto del palpador, no sobre el objeto inspeccionado.</li>
+<li>Acoplar el palpador cuidadosamente sobre la superficie del objeto.</li>
+</ul>
+<p>Para evitar daños de la superficie de contacto del palpador, no se debe girar el palpador mientras se encuentre en contacto con la superficie del objeto inspeccionado.</p>
+<p>Con superficies curvas, debe asegurarse que la barrera acústica del palpador se encuentra alineada como se describe anteriormente. Para lograr un buen acoplamiento, permita que el acoplante se derrita de 2 a 3 segundos.</p>
+<p>Con temperaturas superiores a 550 °C, el acoplante puede encenderse repentinamente. Sin embargo, esto no influye en la calidad del acoplamiento en ninguna forma.</p>
+
+<span class="pag" id="pag-67" data-pag="67"></span>
+<ul>
+<li>No mantenga acoplado el palpador por más de 5 segundos. Si una lectura de espesor no aparece en pantalla dentro de esos 5 segundos, remueva el palpador y enfríelo. Sobre superficies curvas, un buen acoplamiento puede lograrse oscilando ligeramente el palpador.</li>
+<li>Remueva cuidadosamente cualquier acoplante remanente del palpador antes de llevar a cabo cualquier medición adicional.</li>
+<li>Para los palpadores diseñados para alta temperatura, deben tenerse en cuenta las recomendaciones del fabricante para los tiempos de acoplamiento y enfriamiento. Enfriar con agua el palpador podría causar su destrucción.</li>
+</ul>
+<p>Existen aplicaciones que van más allá de las posibilidades de aplicación del instrumento ultrasónico, por lo que si las mediciones a alta temperatura no son satisfactorias después de varios intentos usando este método, se recomienda que sea usado un palpador para alta temperatura conectado a un detector de fallas ultrasónico.</p>
+<p>Se debe utilizar un acoplante adecuado para la temperatura a la que se trabajará, esto se debe a que los acoplantes para altas temperaturas hierven a determinada temperatura dejando un residuo duro que no es capaz de transmitir la señal ultrasónica. Algunos acoplantes con sus rangos de temperaturas de General Electric Inspection Technologies, son los siguientes:</p>
+<div class="tabla"><table id="tab-acoplantes">
+<caption>Acoplantes de General Electric Inspection Technologies</caption>
+<thead><tr><th>Acoplante</th><th>Aplicaciones</th><th>Características</th></tr></thead>
+<tbody>
+<tr><td>ZG-F</td><td>Pasta para acoplamiento universal</td><td>No corrosiva, lavable, neutra, rango de temperatura: −20°C a +100°C</td></tr>
+<tr><td>ZGT</td><td>Pasta de acoplamiento multigrado</td><td>Viscosidad media, no corrosiva, resistente al agua, rango de temperatura: −30°C a +250°C</td></tr>
+<tr><td>ZGM</td><td>Pasta de acoplamiento para alta temperatura</td><td>Viscosidad alta, rango de temperatura: +200°C a +600°C</td></tr>
+</tbody></table></div>
+
+<h3 id="c2-ii-11">11. Descripción de controles y funciones de un instrumento ultrasónico medidor de espesores</h3>
+<p>A continuación se describen en forma general los controles y funciones del instrumento ultrasónico medidor de espesores modelo DMS 2 de General Electric Inspection Technologies.</p>
+<h4>a) Revisión del funcionamiento de un medidor de espesores ultrasónico</h4>
+<p>El instrumento ultrasónico DMS 2 es un medidor de espesores portátil con Registrador de Datos integrado. Este instrumento puede ser usado para medir el espesor de pared en una variedad de componentes diferentes, por ejemplo en tubos, tubería, recipientes a presión y otros componentes de equipos sujetos a una reducción gradual del espesor.</p>
+
+<span class="pag" id="pag-68" data-pag="68"></span>
+<p>Esto hace que el DMS 2 sea especialmente adecuado para trabajos de medición donde se requiere que la inspección de la corrosión sea documentada.</p>
+<h4>b) Características especiales del DMS 2</h4>
+<ul>
+<li>Pantalla LCD grande para visualizar el valor del espesor medido y del barrido A.</li>
+<li>Presentación en tamaño grande del valor del espesor medido.</li>
+<li>Rango de medición de 0.2 a 635 mm (en acero), dependiendo del palpador, el material y la superficie.</li>
+<li>Resolución digital de 0.01 mm ó 0.1 mm (que puede seleccionarse).</li>
+<li>Unidades de medición intercambiables entre pulgadas y mm.</li>
+<li>Puede funcionar utilizando cargador para el suministro de corriente o con baterías.</li>
+<li>Protección contra el polvo y la humedad (IP54).</li>
+<li>Registrador de datos integrado para almacenar valores de espesor, barridos A ó barridos B.</li>
+<li>Almacenamiento opcional de información adicional para cada punto de medición (como datos del palpador, velocidad del ultrasonido, fecha, hora y calibración).</li>
+<li>Almacenamiento de hasta 20 calibraciones.</li>
+<li>Inserción de textos de comentarios de hasta 64 caracteres.</li>
+<li>Reconocimiento automático del palpador con los palpadores con diálogo o identificados, ajuste y funcionamiento óptimos, especialmente con la más alta exactitud de las mediciones gracias a los datos almacenados de la corrección individual de la trayectoria en "V" almacenada en el palpador.</li>
+<li>Ajuste automático del cero del palpador para la calibración rápida.</li>
+<li>Corrección automática de la trayectoria en "V" para la linealidad de las mediciones a través del rango completo de las mediciones.</li>
+<li>Función Microgrid (micro-matrices) para la inspección del entorno del punto de medición.</li>
+<li>Método de medición dual con medición en el flanco del eco o en el pico del eco.</li>
+<li>Modo de medición de captura MINIMO con el incremento de la frecuencia de repetición de pulsos para detectar el valor de medición más pequeño dentro de una serie de mediciones.</li>
+<li>Método de medición con eco múltiple (DUAL-MULTI), para la medición a través de recubrimientos.</li>
+<li>Límites mínimo y máximo programables con señales de alarma mediante LED y bocina (que puede desconectarse).</li>
+<li>Interfase RS-232 para la transmisión de datos, de barridos A y B, a una impresora o una PC.</li>
+<li>Función de bloqueo para evitar modificaciones involuntarias de los valores de la calibración o ajuste.</li>
+</ul>
+<p>Algunas características de funcionamiento no están disponibles en el modelo DMS 2E. Entre estas funciones y opciones no disponibles se incluyen a:</p>
+<ul>
+<li>Presentación del barrido B</li>
+<li>Modos de operación con palpador de elemento sencillo (SIP, pico, flanco)</li>
+<li>Modo RF (radiofrecuencia)</li>
+<li>Descarga de mapas de bits ISO</li>
+<li>Estructuras de archivos con 3 y 4 niveles para Caldera (Boiler), punto del usuario (cliente), matriz del usuario (cliente) y archivos del usuario (cliente) con el programa UltraMATE<sup>TM</sup>.</li>
+</ul>
+
+<span class="pag" id="pag-69" data-pag="69"></span>
+<p>Algunas características de funcionamiento sólo están disponibles en el modelo DMS 2TC. Entre ellas se incluyen a:</p>
+<ul>
+<li>Mediciones utilizando el método TopCOAT</li>
+<li>Función Auto-V</li>
+</ul>
+<h4>c) Controles para la operación del DMS 2</h4>
+<figure id="fig-47"><img src="img/p069-fig47.png" alt="Instrumento ultrasónico medidor de espesores DMS 2 con los controles numerados del 1 al 11" loading="lazy">
+<figcaption><b>Figura No. 47:</b> Instrumento ultrasónico medidor de espesores DMS 2</figcaption></figure>
+<h4>Revisión general</h4>
+<ol class="num-literal">
+<li value="1">Interfase serial para la transferencia de datos o una PC o impresora</li>
+<li value="2">Conexión para el suministro externo de corriente (+5 V de DC)</li>
+<li value="3">Conexión del palpador para conectar palpadores de Krautkramer</li>
+<li value="4">Pantalla LCD para la presentación de valores medidos, barridos A, barridos B, funciones, parámetros de calibración o ajuste y datos</li>
+<li value="5"><span class="pag" id="pag-70" data-pag="70"></span>LED verde Señal de confirmación para las funciones de la tecla SEND (guardar los valores medidos)</li>
+<li value="6">Teclas con flecha para ajustar parámetros, seleccionar opciones y bloquear el teclado</li>
+<li value="7">Tecla SEND para guardar resultados de las mediciones y para iniciar el proceso de transferencia de datos a través de la interfase serial</li>
+<li value="8">Teclas especiales para cambiar entre diferentes presentaciones de la pantalla</li>
+<li value="9">Bloque de calibración para realizar la calibración del cero del palpador</li>
+<li value="10">Teclas con flechas para navegación</li>
+<li value="11">LED rojo Señal de alarma para cuando no se ha alcanzado el valor mínimo y cuando se ha excedido el valor máximo</li>
+</ol>
+<h4>Teclado</h4>
+<figure id="fig-48"><img src="img/p070-fig48.png" alt="Teclado del DMS 2: teclas con flecha, SEND, TEST, CLR/OBST, PRB ZERO, CAL/ON, ABC/123, NOTE, TG/DR, FILE" loading="lazy">
+<figcaption><b>Figura No. 48:</b> Teclado del instrumento ultrasónico medidor de espesores DMS 2</figcaption></figure>
+<h4>Teclas con flecha</h4>
+<p>Las teclas con flecha directamente debajo de la pantalla son las más utilizadas, entre todas, para el ajuste de las funciones.</p>
+<p>Estas teclas generalmente actúan sobre el parámetro mostrado arriba de ellas en la pantalla, en cada caso. Se modifica el valor correspondiente o se selecciona otra opción presionando una de las teclas con flecha. Las teclas con flecha en el centro del teclado, en primer lugar sirven para la navegación. Se puede cambiar a otra función diferente a la seleccionada en la pantalla, por ejemplo, para seleccionar otro grupo de funciones o un campo de entrada.</p>
+<h4>Teclas especiales</h4>
+<p>Las teclas etiquetadas como especiales tienen en parte varias funciones, que son independientes del estado actual del instrumento y de la presentación actual de la pantalla.</p>
+<p>A continuación se describen en forma y general las teclas especiales.</p>
+
+<span class="pag" id="pag-71" data-pag="71"></span>
+<div class="tabla"><table id="tab-teclas">
+<caption>Teclas especiales del DMS 2</caption>
+<thead><tr><th>Tecla</th><th>Función</th></tr></thead>
+<tbody>
+<tr><td>SEND</td><td>Guarda los valores de las mediciones realizadas, inicia la impresión y el proceso de transferencia de datos a la PC</td></tr>
+<tr><td>TEST</td><td>Cambia la operación del instrumento entre el modo de medición y el modo para la calibración o ajustes del instrumento</td></tr>
+<tr><td>CLR/OBST</td><td>Para interrumpir procesos, insertar la nota OBST. en archivos de mediciones</td></tr>
+<tr><td>PRB ZERO</td><td>Inicia la calibración o ajuste manual del cero del palpador</td></tr>
+<tr><td>CAL/ON</td><td>Para encender y apagar el instrumento, para iniciar la calibración</td></tr>
+<tr><td>ABC/123</td><td>Activa la pantalla para la entrada de textos</td></tr>
+<tr><td>NOTE</td><td>Edita la lista de comentarios</td></tr>
+<tr><td>TG/DR</td><td>Cambia entre la función para la calibración del instrumento, el registrador de datos y el administrador de datos</td></tr>
+<tr><td>FILE</td><td>Para crear archivos y matrices Microgrid para guardar los valores de las mediciones realizadas</td></tr>
+</tbody></table></div>
+<h4>Bloqueo del teclado</h4>
+<p>El teclado del DMS 2 puede bloquearse para evitar cualquier cambio o modificación accidental o involuntaria de la calibración o ajustes del instrumento.</p>
+<p>Después que el teclado ha sido bloqueado, la mayoría de las funciones o parámetros ya no pueden ser modificados al presionar una tecla. Si el teclado ha sido bloqueado, aparece un icono en forma de candado cerrado en el borde superior de la pantalla.</p>
+<p>El bloqueo y desbloqueo del teclado sólo son posibles en el modo de medición (tecla <b>TEST</b>), no durante las operaciones con el registrador de datos o con el administrador de datos.</p>
+<h4>Pantalla</h4>
+<p>El DMS 2 tiene una pantalla LCD de alta resolución para la presentación de los barridos A o B, para la presentación de los valores de las mediciones, de los parámetros de calibración o ajuste importantes y símbolos o iconos, así como para la presentación de los diferentes menús.</p>
+<p>A continuación se describen en forma general las presentaciones en pantalla más importantes.</p>
+
+<span class="pag" id="pag-72" data-pag="72"></span>
+<h4>Símbolos o iconos</h4>
+<p>Durante la operación normal, en el borde superior de la pantalla y a un lado de la velocidad actual del ultrasonido se encontrarán presentes diferentes símbolos o iconos relacionados con ciertas funciones o modos de operación activos, además del estado actual de funcionamiento del instrumento, ver la figura No. 49.</p>
+<figure id="fig-49"><img src="img/p072-fig49.png" alt="Pantalla del DMS 2 con símbolos o iconos y lectura 8.00 mm, velocidad 5920" loading="lazy">
+<figcaption><b>Figura No. 49:</b> Presentación de símbolos o iconos</figcaption></figure>
+<h4>Pantalla de la calibración o ajustes del instrumento</h4>
+<p>Después que el DMS 2 ha sido encendido, se tiene acceso inmediatamente a los parámetros para la calibración o ajuste del instrumento. Los nombres de los diferentes grupos de funciones son mostrados directamente debajo del barrido A, las funciones del grupo de funciones seleccionado actualmente (nombre mostrado en modo invertido) pueden verse en el borde inferior de la pantalla junto con el valor de ajuste actual. La figura No. 50 muestra la pantalla después de encender el instrumento.</p>
+<figure id="fig-50"><img src="img/p072-fig50.png" alt="Pantalla de parámetros de calibración del DMS 2 con tabla de ubicaciones y barrido A" loading="lazy">
+<figcaption><b>Figura No. 50:</b> Presentación de los parámetros de calibración</figcaption></figure>
+<p>Se debe presionar la tecla <b>TEST</b> para cambiar al modo de medición. Esta presentación de pantalla sólo permite ajustar directamente las funciones más importantes para efectuar las mediciones. Los nombres de las funciones pueden verse en el borde inferior de la pantalla junto con el valor de ajuste actual. La figura No. 51 muestra la pantalla al seleccionar el modo de medición, después de presionar la tecla <b>TEST</b>.</p>
+
+<span class="pag" id="pag-73" data-pag="73"></span>
+<figure id="fig-51"><img src="img/p073-fig51.png" alt="Pantalla del modo de medición del DMS 2 con barrido A, ganancia 56.0 dB y rango 25.00" loading="lazy">
+<figcaption><b>Figura No. 51:</b> Presentación en pantalla del modo de medición</figcaption></figure>
+<h4>Pantalla del registrador de datos</h4>
+<p>Al presionar la tecla <b>TG/DR</b> se cambia a la pantalla del registrador de datos. Con el registrador de datos se puede organizar mediciones, crear archivos para guardar los datos de las mediciones, administrar los datos de las mediciones y editar los valores guardados de las mediciones (por ejemplo, por medio de comentarios). En la figura No. 52 se muestra la pantalla del registrador de datos.</p>
+<figure id="fig-52"><img src="img/p073-fig52.png" alt="Pantalla del registrador de datos del DMS 2 con tabla de elevaciones y parámetros de registro" loading="lazy">
+<figcaption><b>Figura No. 52:</b> Presentación en pantalla del registrador de datos</figcaption></figure>
+<h4>Pantalla de la entrada de textos</h4>
+<p>Para facilitar la entrada de textos, se tiene una presentación en la pantalla con una tabla que contiene todos los caracteres disponibles. La selección de un carácter se realiza muy fácilmente con las teclas con flecha del teclado. El texto introducido puede verse directamente arriba de la tabla. En la figura No. 53 se muestra la pantalla de la entrada de textos.</p>
+
+<span class="pag" id="pag-74" data-pag="74"></span>
+<figure id="fig-53"><img src="img/p074-fig53.png" alt="Pantalla de entrada de textos del DMS 2 con tabla de caracteres" loading="lazy">
+<figcaption><b>Figura No. 53:</b> Pantalla de la entrada de textos</figcaption></figure>
+<h4>Presentación en tamaño grande del valor del espesor medido</h4>
+<p>Si no hay cargado ningún archivo para guardar los valores de las mediciones, el área por arriba del barrido A se utiliza para presentar en tamaño grande el valor del espesor medido actual y de la velocidad actual del ultrasonido, ver figura No. 54.</p>
+<figure id="fig-54"><img src="img/p074-fig54.png" alt="Presentación en tamaño grande del valor del espesor medido, 8.00 mm, velocidad 5922, con barrido A" loading="lazy">
+<figcaption><b>Figura No. 54:</b> Presentación en tamaño grande del valor del espesor medido</figcaption></figure>
+
+<h2 id="c2-iii">iii. Instrumentos ultrasónicos detectores de fallas</h2>
+<p>Son considerados más versátiles que los medidores de espesores ultrasónicos, ya que, entre otras aplicaciones, se puede estimar el tamaño de una discontinuidad. El instrumento es ajustado de tal forma que la altura de una señal representa la amplitud producida por un reflector de tamaño conocido en un bloque o estándar de referencia.</p>
+
+<span class="pag" id="pag-75" data-pag="75"></span>
+<p>Para determinar la diferencia en magnitud, entre la señal producida por la discontinuidad detectada y la señal producida por el estándar de referencia, el operador ajusta el pico de la señal de la discontinuidad usando el control de amplificación, para producir la misma amplitud que la señal de referencia. Se deben observar las señales producidas a diferentes distancias y con diferencias en condición superficial. Los instrumentos ultrasónicos tienen su control de amplificación calibrado en "<b>decibeles</b>", que es una unidad logarítmica, ya que las amplitudes de las señales cambian sobre un rango bastante grande. Los decibeles son usados para comprimir este rango y así medir convenientemente las diferencias en amplitud.</p>
+<p>Para convertir una relación de amplitudes a decibeles se utiliza la fórmula:</p>
+<div class="formula">\[ N_{dB} = 20 \log_{10} \left( \frac{A_2}{A_1} \right) \]</div>
+<p>La ecuación inversa resulta en otra expresión útil:</p>
+<div class="formula">\[ \frac{A_2}{A_1} = 10^{N/20} \]</div>
+
+<h3 id="c2-iii-1">1. Descripción de circuitos</h3>
+<p>Para entender la operación de un instrumento ultrasónico detector de fallas es necesario un diagrama de bloques de una unidad básica típica, figura No. 55.</p>
+<figure id="fig-55"><img src="img/p075-fig55.png" alt="Diagrama de bloques de un detector de fallas: circuito de reloj (timer), generador de barrido, pulsador transmisor, receptor amplificador y pantalla" loading="lazy">
+<figcaption><b>Figura No. 55:</b> Diagrama de bloques de un instrumento ultrasónico detector de fallas</figcaption></figure>
+<p>Como se observa en la figura No. 55, la unidad básica contiene: una fuente de alimentación, un circuito de reloj (también conocido como sincronizador), el tiempo base (llamado generador de barrido en instrumentos analógicos), el pulsador (llamado transmisor), el receptor (llamado receptor/amplificador) y finalmente la pantalla. A continuación se describen los circuitos del detector de fallas.</p>
+
+<span class="pag" id="pag-76" data-pag="76"></span>
+<h4>Circuito reloj o sincronizador (timer)</h4>
+<p>Este circuito inicia una cadena de eventos en un ciclo completo, dentro de la inspección ultrasónica, envía una señal a intervalos regulares, por un lado al circuito generador de barrido o tiempo base, y por otro lado al pulsador. Esta señal es repetida a una frecuencia dada y, en ciertos instrumentos, el control es llamado "<b>control de la frecuencia de repetición de pulsos</b>" (pulse repetition frecuency) por cierto, en algunos instrumentos esta función es controlada externamente y en algunos otros el instrumento lo hace automáticamente.</p>
+<p>El control de repetición de pulsos establece el número de pulsos generados por segundo. También se conoce como "<b>rep rate</b>" (por su nombre en inglés). Cuando el ultrasonido realiza recorridos considerables se requiere que los pulsos sean generados en menor cantidad durante la inspección, por lo tanto, un valor de repetición de pulsos menor que produzca un ciclo de prueba más grande.</p>
+<h4>Fuente de alimentación</h4>
+<p>La fuente de alimentación proporciona el voltaje necesario a otros circuitos dentro del instrumento. Convierte el voltaje común de C. A. (corriente alterna) a voltajes menores usados en la mayoría de los circuitos del instrumento. La fuente de poder debe incluir baterías y cargador/adaptador, en cuanto a las baterías deben tenerse ciertas precauciones:</p>
+<ol type="a">
+<li><p>Baterías de Níquel - Cadmio</p>
+<p>Este tipo de baterías cuenta con memoria, por lo cual, la primera carga es de suma importancia. Al cargarlas a su máxima capacidad, su carga siempre será igual. Como limitación podemos decir que dejan de funcionar aproximadamente 2 horas antes de perder totalmente su carga.</p></li>
+<li><p>Baterías de Ion de Litio</p>
+<p>Las baterías de Ion de litio tienen la más alta capacidad de carga y consecuentemente aseguran un tiempo más prolongado de operación del instrumento.</p></li>
+</ol>
+<h4>Tiempo base</h4>
+<p>La función del tiempo base, también llamado "<b>generador de barrido</b>", es la de establecer en la pantalla del instrumento el viaje del ultrasonido sobre la escala horizontal, y que este pueda ser "leído". El control de "<b>rango</b>" ajusta esta escala en función del espesor inspeccionado. El valor relativo de la escala horizontal es dado para el material calibrado, que es también solo para el modo de vibración en particular. Esta escala es ajustada para materiales con velocidades diferentes usando el control de "<b>velocidad</b>", también llamado "<b>control de rango fino</b>" (o longitud de barrido fino).</p>
+<p>Para instrumentos digitales no existe el generador de barrido en el sentido análogo. La escala horizontal se compone de una serie de puntos (llamados píxeles, aproximadamente 240), cada píxel representa un incremento en tiempo. La cantidad de tiempo representada por cada pixel es controlada por una combinación compleja de software y hardware.</p>
+<span class="pag" id="pag-77" data-pag="77"></span>
+<p>Con la finalidad de establecer un rango calibrado para una inspección en particular, la velocidad del ultrasonido, en el material bajo inspección, debe ser conocida, así, cuando el ajuste apropiado del "<b>cero del palpador</b>" se ha realizado en el instrumento, las unidades obtenidas dentro del instrumento son absolutas. Cuando el rango es incrementado, el intervalo de tiempo representado en cada píxel horizontal se vuelve más grande. En caso de rangos muy grandes, un píxel puede representar una onda completa, o en caso de rangos muy pequeños, la onda completa puede ser representada por varios píxeles, en cuyo caso la onda completa será más evidente.</p>
+<h4>Pulsador (pulser)</h4>
+<p>El pulsador emite la señal eléctrica que activa el palpador. La señal conocida como "<b>pulso inicial o disparo principal</b>" es corta en duración, generalmente de solo algunos nanosegundos (la millonésima parte de un segundo). El voltaje de salida del pulso inicial es del orden de varios cientos de voltios, y por su breve duración proporciona un tiempo de levantamiento rápido del pulso. El pulsador es controlado mediante los controles frontales del instrumento.</p>
+<p>Cuando el transductor es conectado, y por lo tanto, el pulso inicial aparece, el pulso inicial incluye la vibración del cristal y luego el reposo del mismo para analizar las señales de regreso. Este tiempo determina la longitud de la zona muerta. En la pantalla podemos determinar esta duración al terminar el pulso inicial.</p>
+<p>El pulsador puede incluir uno o más controles y funciones, típicamente identificados como "<b>damping</b>" (amortiguamiento) y "<b>power o intensity</b>" (poder o intensidad del pulso). Estas funciones son utilizadas para ajustar el pulso inicial e igualar el pulso de salida para cierto palpador. Además de proporcionar una amplitud mayor al pulso inicial y una duración de vibración para el análisis. Por lo tanto, mayor amplitud al pulso normalmente incrementa la sensibilidad y penetración, mientras que una duración más corta del pulso mejorará la resolución.</p>
+<h4>Receptor (receiver)</h4>
+<p>El circuito receptor procesa y amplifica la señal en ruta hacia la pantalla. El procesado de la señal lo hace mediante el detector y filtros.</p>
+<ol type="a">
+<li><p>Detector</p>
+<p>Dependiendo de la flexibilidad del instrumento, el detector puede proporcionar una selección de la señal para pasar a través del receptor, incluyendo: sin rectificación (de radio-frecuencia, RF), rectificación de onda completa, rectificación de media onda negativa y positiva. En RF, la señal del transductor es tal cual.</p></li>
+<li><p>Filtros</p>
+<p>El tipo y grado de filtración varía de un instrumento a otro. Por ejemplo, existen los filtros de video, los cuales, permiten observar la señal de forma más uniforme ya que, hasta donde sea posible, eliminan el ruido.</p></li>
+</ol>
+
+<span class="pag" id="pag-78" data-pag="78"></span>
+<h4>c. Filtros de frecuencia</h4>
+<p>Este tipo de filtros permite la selección de pantalla para bandas angostas o para bandas anchas en ciertas frecuencias.</p>
+<p>La banda angosta proporciona una mejora a la relación señal-ruido a una frecuencia dada, lo que evidentemente mejora la sensibilidad. En general, podemos decir que este tipo de filtros son preferidos en la detección de fallas.</p>
+<p>Los filtros en frecuencia de banda ancha son preferidos en inspecciones donde se requiera alta resolución, principalmente con el uso de transductores altamente amortiguados, de banda ancha, diseñados para este propósito.</p>
+
+<h4>Amplificador</h4>
+<p>El amplificador multiplica el voltaje de la señal que regresa a una amplitud adecuada para su análisis. La amplificación es controlada por el control de amplificación o ganancia, el cual está calibrado en <b>“decibeles”</b> (dB).</p>
+<p>El control de amplificación está diseñado, básicamente, para que puedan realizarse comparaciones de amplitud entre señales de referencia contra señales de regreso en el material que está siendo inspeccionado.</p>
+
+<h4>a. Control de rechazo</h4>
+<p>El control de rechazo o supresión ajusta la sensibilidad de entrada en el amplificador, esto quiere decir que coloca la señal a un umbral en el voltaje el cual debe aplicar el palpador al receptor, con la finalidad de eliminar señales no deseadas de baja amplitud, también llamadas <b>“pasto o ruido”</b>, principalmente causados por ecos producidos por la estructura de grano, microporosidad, rugosidad superficial, etc.</p>
+<p>Existen dos tipos de controles de rechazo: lineales y no lineales, de los cuales los primeros ofrecen ventajas en la inspección, puesto que no alteran la linealidad vertical de la pantalla.</p>
+
+<h4>Pantalla (pantalla de cristal líquido, LCD, pantalla de video, pantalla electroluminiscente, o tubo de rayos catódicos, TRC o CRT)</h4>
+<p>La pantalla proporciona el que pueda observarse la información de la inspección. Los tubos de rayos catódicos fueron los más usados hace algunos años, estos usaban un haz de electrones controlado por placas de deflexión sobre una pantalla fosforescente. Hoy en día se utilizan en forma generalizada las pantallas de cristal líquido (LCD), una de las razones por la que se ha permitido reducir el tamaño de los detectores de fallas ultrasónicos.</p>
+
+<h3 id="c2-iii-2">2. Revisión del funcionamiento y descripción de controles del detector de fallas ultrasónico modelo USM 35</h3>
+
+<span class="pag" id="pag-79" data-pag="79"></span>
+<h4 id="c2-iii-2-a">a. La familia del USM 35X</h4>
+<p>El instrumento ultrasónico USM 35X es un detector de fallas ligero y compacto especialmente adecuado para:</p>
+<ul>
+<li>localizar y evaluar discontinuidades o fallas de materiales,</li>
+<li>medir espesores de pared,</li>
+<li>guardar y documentar resultados de las inspecciones.</li>
+</ul>
+<p>Cuenta con un rango de frecuencias de 0.5 a 20 MHz y un rango máximo de calibración de 10 metros (en acero), el USM 35X puede ser usado en piezas o componentes grandes y en mediciones que requieren de alta resolución.</p>
+<p>El USM 35X se encuentra disponible en diferentes versiones, las cuales están diseñadas para diferentes aplicaciones:</p>
+<p><b>USM 35X</b> – Versión estándar para aplicaciones universales de inspección ultrasónica.</p>
+<p><b>USM 35X DAC</b> – Cuenta con la función de curvas DAC múltiples y de la ganancia corregida contra el tiempo (TCG, por su nombre en Inglés) lo que le permite cubrir un campo orientado a la evaluación de la amplitud de los ecos de acuerdo con casi todas las especificaciones internacionales de inspección</p>
+<p><b>USM 35X S</b> – Cuenta con el modo de evaluación DGS además de las curvas DAC múltiples y la TCG. Las curvas DGS están almacenadas para todos los transductores de elemento sencillo y de banda angosta; la evaluación de la amplitud se lleva a cabo en dB, arriba de la curva DAC, o en cuanto al tamaño equivalente del reflector.</p>
+<p><b>Opción del Almacenador de Datos</b> – Esta opción está disponible para todas las versiones del USM 35X y es usada para el registro y documentación de las lecturas de espesor.</p>
+
+<h4 id="c2-iii-2-b">b. Características especiales del USM 35</h4>
+<ul>
+<li>Peso bajo (2.2 kg incluyendo la batería de ión de litio) y tamaño compacto.</li>
+<li>Carcaza o cubierta del instrumento a prueba de agua (impermeable) con protección clase IP 66.</li>
+<li>Tiempo de operación prolongado (&gt;12 horas) por medio de la batería de ión de litio, con posibilidad de recarga interna o externa.</li>
+<li>Perillas giratorias para el ajuste directo de la ganancia y para cambiar las funciones actualmente seleccionadas.</li>
+<li>Calibración semiautomática con dos puntos de calibración.</li>
+<li>Dos compuertas independientes para la medición exacta de espesores de pared desde la superficie superior de la pieza hasta el primer eco, o entre dos ecos de pared posterior, incluyendo la medición sobre piezas con recubrimiento con una resolución de 0.01 mm (hasta 100 mm), relacionado con piezas de acero.</li>
+<li>Amplificación de la compuerta: ampliación del ancho de la compuerta hasta el ancho completo de la pantalla.</li>
+<span class="pag" id="pag-80" data-pag="80"></span>
+<li>Pantalla LCD de color de 5.7”, 1/4 de VGA-TFT para mostrar señales digitalizadas (320 x 240 píxeles, 115 x 86 mm).</li>
+<li>Interfase VGA para la conexión con un monitor externo.</li>
+<li>Compuertas con presentación en color para distinguirlas fácilmente.</li>
+<li>Fácil reconocimiento de la reflexión cuando se utilizan palpadores de haz angular por medio de la variación del barrido A o por medio del color de fondo en cada uno de los puntos de deflexión.</li>
+<li>Memoria de datos: 800 juegos de datos, incluyendo descripción alfanumérica, y la posibilidad de documentar por medio de una impresora.</li>
+<li>Rango de calibración incrementado: hasta 9999 mm (en acero), dependiendo del ancho de banda o rango de frecuencias utilizado.</li>
+<li>Frecuencia de repetición de pulsos variable en diez pasos, para evitar ecos fantasmas cuando se inspeccionan piezas grandes o largas.</li>
+<li>Selección del ancho de banda o rango de frecuencias para el palpador conectado.</li>
+<li>Modo de presentación de la señal: onda completa, media onda positiva, media onda negativa y radiofrecuencia.</li>
+<li>Presentación de 4 lecturas, más 1 lectura amplificada en el barrido A, que puede configurarse por el usuario.</li>
+</ul>
+
+<h4 id="c2-iii-2-c">c. Controles para la operación del USM 35</h4>
+<figure id="fig-56"><img src="img/p080-fig56.png" alt="Instrumento ultrasónico detector de fallas modelo USM 35, con sus controles señalados" loading="lazy">
+<figcaption><b>Figura No. 56:</b> Instrumento ultrasónico detector de fallas modelo USM 35</figcaption></figure>
+<p>El USM 35X cuenta con una pantalla digital para la presentación de</p>
+<ul>
+<li>El barrido A en el modo normal</li>
+<li>El barrido A en el modo de amplificación. En el modo de amplificación la pantalla siempre muestra la ganancia y el valor establecido para el paso de decibeles (dB), todas las otras funciones se encuentran bloqueados</li>
+</ul>
+
+<span class="pag" id="pag-81" data-pag="81"></span>
+<p>Los nombres de los cinco grupos de funciones son mostrados en la parte inferior de la pantalla y se resalta el grupo de funciones actualmente seleccionado, como ilustra la figura No. 57.</p>
+<figure id="fig-57"><img src="img/p081-fig57.png" alt="Presentación en pantalla, grupos de funciones" loading="lazy">
+<figcaption><b>Figura No. 57:</b> Presentación en pantalla, grupos de funciones</figcaption></figure>
+<p>A la derecha de la pantalla, después del barrido A, se encuentran las funciones correspondientes al grupo seleccionado, figura No. 58. Las funciones desaparecen de la pantalla al encontrarse en el modo de amplificación (zoom).</p>
+<figure id="fig-58"><img src="img/p081-fig58.png" alt="Presentación en pantalla de las funciones del grupo seleccionado" loading="lazy">
+<figcaption><b>Figura No. 58:</b> Presentación en pantalla de las funciones del grupo seleccionado</figcaption></figure>
+<p>La línea de medición, en la parte inferior de la pantalla, muestra valores de ajustes, valores medidos e indicaciones de estado, figura No 59. Como alternativa, en lugar de la línea de medición puede mostrarse una escala, para revisar la posición de los ecos.</p>
+<p>También puede mostrarse cada valor de medición en forma agrandada sobre la pantalla, en la esquina superior del lado derecho del barrido A.</p>
+
+<span class="pag" id="pag-82" data-pag="82"></span>
+<figure id="fig-59"><img src="img/p082-fig59.png" alt="Presentación en pantalla de la línea de medición" loading="lazy">
+<figcaption><b>Figura No. 59:</b> Presentación en pantalla de la línea de medición</figcaption></figure>
+<p>Se pueden configurar las 4 posiciones de la línea de medición para definir y mostrar las mediciones de valores como sean requeridos (del grupo de funciones MSEL).</p>
+
+<h4>Teclas de función (figura No. 60)</h4>
+<ul class="teclas">
+<li>[tecla con flechas arriba/abajo] Para seleccionar entre niveles de operación (parte inferior),</li>
+<li>[tecla con flecha vertical] Para seleccionar el grupo de funciones (parte inferior) y</li>
+<li>[tecla con flecha horizontal] Para seleccionar las funciones (parte derecha).</li>
+</ul>
+<figure id="fig-60"><img src="img/p082-fig60.png" alt="Teclas de función resaltadas en el panel del USM 35" loading="lazy">
+<figcaption><b>Figura No. 60:</b> Teclas de función</figcaption></figure>
+
+<h4>Tecla de encendido y apagado</h4>
+<p>[tecla de encendido] Para encender o apagar el instrumento ultrasónico</p>
+
+<h4>Teclas especiales (figura No. 61)</h4>
+<p>Para activar directamente las funciones individuales del instrumento ultrasónico:</p>
+<span class="pag" id="pag-83" data-pag="83"></span>
+<ul class="teclas">
+<li>[tecla 1] Para seleccionar el valor del incremento para el ajuste de la ganancia</li>
+<li>[tecla 2] Para congelar el barrido A</li>
+<li>[tecla 3] Para mostrar un barrido A amplificado</li>
+<li>[tecla 4] Para transferir los datos</li>
+<li>[tecla 5] Para grabar los valores medidos y salvar los datos</li>
+</ul>
+<figure id="fig-61"><img src="img/p083-fig61.png" alt="Teclas especiales resaltadas en el panel del USM 35" loading="lazy">
+<figcaption><b>Figura No. 61:</b> Teclas especiales</figcaption></figure>
+
+<h4>Perillas giratorias</h4>
+<p>El USM 35X se encuentra equipado con dos perillas giratorias</p>
+<p>La perilla del lado izquierdo permite ajustar directamente la ganancia y la perilla del lado derecho sirve para ajustar la función actualmente seleccionada.</p>
+<p>Las dos perillas giratorias permiten ajustar paso por paso o en forma acelerada el valor de una función. Para seleccionar un valor de la función en forma fina, se gira ligeramente la perilla, lo que instantáneamente coloca el siguiente valor.</p>
+<p>Para acelerar el ajuste se debe girar continuamente la perilla, por ejemplo a una velocidad constante, lo que permite modificar rápidamente diferencias grandes de valores en los ajustes de las funciones.</p>
+<p>El USM 35X es un instrumento ultrasónico fácil de usar. Cuenta con tres niveles de operación, que pueden intercambiarse presionando la tecla para seleccionar entre niveles de operación. Se puede reconocer el nivel de operación activo por el número que se encuentra en la línea que separa el primero y el segundo grupo de funciones.</p>
+<p>Si el instrumento está equipado con la opción del Almacenador de Datos, se agrega un cuarto nivel de operación.</p>
+<p>Cada uno de los niveles de operación contiene cinco grupos de funciones.</p>
+
+<span class="pag" id="pag-84" data-pag="84"></span>
+<h4>Primer nivel de operación</h4>
+<figure id="figs-1"><img src="img/p084-a.png" alt="Primer nivel de operación: BASE, PULS, RECV, aGAT, bGAT" loading="lazy"></figure>
+<h4>Segundo nivel de operación</h4>
+<figure id="figs-2"><img src="img/p084-b.png" alt="Segundo nivel de operación: CAL, REF, TRIG, MEM, DATA" loading="lazy"></figure>
+<h4>Tercer nivel de operación</h4>
+<figure id="figs-3"><img src="img/p084-c.png" alt="Tercer nivel de operación: MEAS, MSEL, LCD, CFG1, CFG2" loading="lazy"></figure>
+
+<h4>Ajustando las funciones</h4>
+<p>Por debajo del barrido A se muestran los cinco grupos de funciones que pueden ser directamente seleccionados con la tecla con flecha vertical correspondiente. El grupo de funciones seleccionado es resaltado y las cuatro funciones correspondientes son presentadas a la derecha del barrido A. De la misma forma, se pueden seleccionar directamente las funciones en forma individual usando la tecla con flecha horizontal correspondiente.</p>
+
+<h4>Funciones con doble asignación</h4>
+<p>Algunas funciones tienen doble asignación, las cuales se pueden reconocer porque cuentan con una flecha que se encuentra después del nombre de la función. Para intercambiar entre las dos funciones se debe presionar repetidamente la tecla con flecha horizontal correspondiente.</p>
+
+<h4>Ajuste burdo y fino de las funciones</h4>
+<p>Para algunas funciones se puede seleccionar entre un ajuste burdo y un ajuste fino. Para intercambiar entre los dos modos de ajuste se debe presionar la tecla con flecha horizontal correspondiente varias veces. El ajuste fino es identificado por un asterisco que precede al valor de la función.</p>
+<p>Las siguientes funciones cuentan con la selección entre el ajuste burdo y el ajuste fino:</p>
+<div class="tabla">
+<table id="c2-tab-burdo-1">
+<caption>Funciones con ajuste burdo y fino (1 de 2)</caption>
+<thead><tr><th>Función</th><th>Grupo de funciones</th></tr></thead>
+<tbody>
+<tr><td>RANGE</td><td>BASE</td></tr>
+<tr><td>MTLVEL</td><td>BASE</td></tr>
+<tr><td>D-DELAY</td><td>BASE</td></tr>
+<tr><td>aSTART</td><td>aGAT</td></tr>
+<tr><td>aWIDTH</td><td>aGAT</td></tr>
+</tbody>
+</table>
+</div>
+<div class="tabla">
+<table id="c2-tab-burdo-2">
+<caption>Funciones con ajuste burdo y fino (2 de 2)</caption>
+<thead><tr><th>Función</th><th>Grupo de funciones</th></tr></thead>
+<tbody>
+<tr><td>bWIDTH</td><td>bGAT</td></tr>
+<tr><td>S-REF1</td><td>CAL</td></tr>
+<tr><td>S-REF2</td><td>CAL</td></tr>
+<tr><td>ANGLE</td><td>TRIG</td></tr>
+<tr><td>THICKNE</td><td>TRIG</td></tr>
+<tr><td>DIAMET</td><td>TRIG</td></tr>
+</tbody>
+</table>
+</div>
+
+<span class="pag" id="pag-85" data-pag="85"></span>
+<h4>Grupos de funciones del primer nivel de operación</h4>
+<dl>
+<dt>BASE</dt><dd>Las funciones que se encuentran en este grupo son las requeridos para realizar los ajustes básicos de la presentación en pantalla.</dd>
+<dt>PULS</dt><dd>Combinadas en este grupo se encuentran las funciones que sirven para el ajuste del pulsador.</dd>
+<dt>RECV</dt><dd>Combinadas en este grupo se encuentran las funciones que sirven para el ajuste del receptor.</dd>
+<dt>aGAT</dt><dd>Todas las funciones utilizadas para el ajuste de la compuerta A se encuentran en este grupo.</dd>
+<dt>bGAT</dt><dd>Todas las funciones utilizadas para el ajuste de la compuerta B se encuentran en este grupo.</dd>
+</dl>
+
+<h4>Grupos de funciones del segundo nivel de operación</h4>
+<dl>
+<dt>CAL</dt><dd>Este grupo de funciones permite efectuar la calibración semiautomática.</dd>
+<dt>REF</dt><dd>Este grupo de funciones sirve para medir la diferencia en decibeles entre un eco de referencia y el eco del reflector.</dd>
+</dl>
+<p>ó</p>
+<dl>
+<dt>AWS</dt><dd>En este grupo se encuentran todas las funciones para la clasificación de fallas en soldadura de acuerdo con el Código AWS D1.1.</dd>
+</dl>
+<p>ó</p>
+<dl>
+<dt>DAC</dt><dd>En este grupo de funciones se pueden ajustar las funciones para la curva DAC (únicamente para el USM 35X DAC y el USM 35X S).</dd>
+</dl>
+<p>ó</p>
+<dl>
+<dt>JDAC</dt><dd>En este grupo las funciones de la curva DAC se modifican para permitir la evaluación de fallas de acuerdo con el estándar JIS (Estándares Industriales Japoneses) Z3060-2002 (sólo para el USM 35X DAC y el USM 35X S).</dd>
+</dl>
+<p>ó</p>
+<dl>
+<dt>DGS</dt><dd>Este grupo de funciones sirve para evaluar la amplitud de los ecos de acuerdo con el método DGS (únicamente para el USM 35X S).</dd>
+<dt>TRIG</dt><dd>Combinadas en este grupo se encuentran las funciones requeridas para presentar en la pantalla la proyección de la distancia recorrida (reducida) por el haz y la posición de la profundidad (para componentes inspeccionados ya sean planos con superficies paralelas y curvos circulares) cuando se utiliza transductor de haz angular.</dd>
+<dt>MEM</dt><dd>Estas funciones sirven para almacenar, cargar y borrar juegos de datos.</dd>
+<dt>DATA</dt><dd>Las funciones de este grupo sirven para la administración y documentación de los juegos de datos.</dd>
+</dl>
+
+<span class="pag" id="pag-86" data-pag="86"></span>
+<h4>Grupos de funciones del tercer nivel de operación</h4>
+<dl>
+<dt>MEAS</dt><dd>En este grupo de funciones, se pueden definir los puntos medidos, seleccionar un parámetro que está siendo mostrado en el barrido A para que el valor medido sea amplificado, así como también para el ajuste de las funciones de amplificación, y además se pueden seleccionar diferentes ajustes para el barrido A.</dd>
+<dt>MSEL</dt><dd>Este grupo de funciones es donde se puede configurar la línea de medición.</dd>
+<dt>LCD</dt><dd>Este es el grupo de funciones donde se puede ajustar el contraste y la luz de fondo de la pantalla LCD, así como también el modo de presentación del eco sobre la pantalla.</dd>
+<dt>CFG1</dt><dd>Este grupo contiene las funciones para la configuración de: unidades, dialogo, idioma, impresora y asignación de la tecla (copy).</dd>
+<dt>CFG2</dt><dd>En este grupo se encuentran otras funciones para la configuración de: hora y fecha, bocina de la alarma; más los cambios entre los modos de evaluación.</dd>
+</dl>
+
+<h4>Funciones de los grupos del primer nivel de operación</h4>
+<h5>Grupo BASE:</h5>
+<p>Función <b>RANGE</b> – Usado para ajustar el tiempo base en unidades de distancia de viaje del ultrasonido dentro del material. El ajuste del rango de la pantalla depende del ajuste del rango de frecuencia (de la función FREQU en el grupo de funciones RECV). Para una velocidad de 5920 m/s el rango que puede seleccionarse es de 0.5 a 9999 mm (0.02” a 390”).</p>
+<p>Función <b>MTLVEL</b> (Velocidad del ultrasonido) – Usada para ajustar la velocidad del ultrasonido dentro del objeto inspeccionado. Se pueden utilizar valores de velocidades del ultrasonido de entre 1000 y 15000 m/s. El USM 35X realiza todos los cálculos del rango y la distancia con base en el valor establecido de la velocidad.</p>
+<p>Función <b>D-DELAY</b> (Punto inicial de la pantalla) – Con esta función se puede seleccionar si en la pantalla el ajuste del rango (por ejemplo 250 mm) inicia desde la superficie del objeto inspeccionado, o en una sección del objeto inspeccionado iniciando en un punto posterior.<br>
+Esta función permite cambiar la presentación completa de la pantalla y consecuentemente también el cero de la pantalla. Por ejemplo, si la pantalla inicia desde la superficie del objeto inspeccionado, el valor en <b>D-DELAY</b> debe ajustarse a 0.</p>
+<p>Función <b>P-DELAY</b> (Retardo del palpador) – Cada palpador contiene una línea de retardo entre el elemento transductor (cero eléctrico) y la cara de acoplamiento (cero acústico). Esto significa que el pulso inicial primero debe pasar a través de esta línea de retardo antes que el ultrasonido pueda entrar al objeto inspeccionado. Se puede compensar esta influencia de la línea de retardo con la función <b>P-DELAY</b>.</p>
+
+<span class="pag" id="pag-87" data-pag="87"></span>
+<h5>Grupo PULS:</h5>
+<p>Función <b>DAMPING</b> (Amortiguamiento coincidiendo con el palpador) – Esta función sirve para hacer coincidir el palpador. Se usa para ajustar el amortiguamiento del circuito de oscilación del transductor y consecuentemente cambiar la altura, ancho y resolución del eco presentado en la pantalla.</p>
+<ul>
+<li>Bajo (low) – Este ajuste tiene un efecto bajo en el amortiguamiento y produce ecos más altos y anchos.</li>
+<li>Alto (high) – Este ajuste reduce la altura del eco pero principalmente produce ecos angostos con alta resolución.</li>
+</ul>
+<p>Función <b>POWER</b> (Poder o intensidad) – Se utiliza esta función para ajustar el voltaje del pulsador. Se puede seleccionar entre dos opciones de ajuste:</p>
+<ul>
+<li>High (voltaje alto)</li>
+<li>Low (voltaje bajo)</li>
+</ul>
+<p>La opción <b>HIGH</b> (Alto) se recomienda para todas las inspecciones en las cuales es importante contar con la máximo sensibilidad, por ejemplo para la detección de fallas pequeñas. Seleccione la opción <b>Low</b> (Bajo) para palpadores de banda ancha o sí se requiere que los ecos sean angostos (mejor resolución lateral).</p>
+<p>Función <b>DUAL</b> (Separación del pulsador y el receptor) – Se puede usar esta función para activar la separación del pulsador y el receptor.</p>
+<ul>
+<li><b>off</b> (Apagada) – Operación con elemento sencillo; el palpador se conecta en paralelo.</li>
+<li><b>on</b> (Encendida) – Activa el modo dual para el uso con palpadores de doble elemento (TR); la conexión izquierda (roja) se conecta con el amplificador de entrada, mientras que el pulso inicial está disponible en la conexión derecha (negra). Si se activa la función <b>DUAL</b>, el LED D (dual) se enciende.</li>
+<li><b>through</b> (A través) – Activa el modo de transmisión a través para el uso con dos palpadores por separado; el receptor se conecta en la conexión izquierda (roja) y el pulsador o transmisor se conecta en la conexión derecha (negra).</li>
+</ul>
+<p>Función <b>PRF MOD</b> (Frecuencia de repetición de pulsos) – La frecuencia de repetición de pulsos indica el número de veces que es generado un pulso por segundo. Cuenta con 10 pasos disponibles para el ajuste; el paso 1 corresponde al valor más bajo en la PRF.</p>
+<p>Para piezas más grandes o largas, son necesarios valores más pequeños en la PRF con el fin de evitar ecos fantasma. Sin embargo, en el caso de valores más bajos en la PRF, la frecuencia de actualización de la información en el barrido A es más baja; por esta razón, si la pieza inspeccionada debe ser barrida rápidamente se requieren valores altos. La mejor forma para determinar el valor adecuado en la PRF es por experimentación: inicie desde el paso más alto y vaya reduciendo el valor hasta que no se produzcan más ecos fantasmas sobre la pantalla.</p>
+
+<span class="pag" id="pag-88" data-pag="88"></span>
+<h5>Grupo RECV:</h5>
+<p>Función <b>FINE G / dBSTEP</b> – Esta función tiene doble asignación. Para intercambiar entre las dos funciones se debe presionar repetidamente la tecla con flecha horizontal correspondiente.</p>
+<p>Función <b>FINE G</b> (Ajuste fino de la ganancia) – Esta función sirve para realizar un ajuste fino de la ganancia. El ajuste fino es posible sobre un rango de 40 pasos dentro del rango de aproximadamente 4 dB. El valor de ganancia mostrado no cambiará.</p>
+<p>Función <b>dBSTEP</b> (Pasos de decibeles) – Esta función se usa para establecer el valor de un paso utilizado para variar la ganancia por medio de la tecla especial con una escalera. El valor establecido se encontrará subsecuentemente disponible como el sexto valor de paso discreto para variar la ganancia. Se tiene la libertad para seleccionar el valor dentro del rango de ajuste.</p>
+<p>Función <b>REJECT</b> (Rechazo) – Esta función permite suprimir o remover ecos no deseados, por ejemplo ruido producido por la estructura interna del objeto inspeccionado. El valor establecido de % de altura de la pantalla indica la altura mínima que deben alcanzar los ecos con el fin que puedan ser mostrados en la pantalla. El valor que sea establecido para el <b>REJECT</b> no puede ser mayor que el umbral más bajo (menos 1%) ajustado para cualquier compuerta.</p>
+<p>Se debe manejar esta función con gran precaución, ya que también se pueden suprimir ecos producidos por fallas. Muchas especificaciones de inspección prohíben expresamente el uso de la función de rechazo. El LED R se enciende al activar la función <b>REJECT</b>.</p>
+<p>Función <b>FREQU</b> (Rango de frecuencias) – Con esta función se ajusta la frecuencia de operación del instrumento, de acuerdo con la frecuencia de operación del palpador.</p>
+<p>Se tiene la posibilidad de seleccionar entre cuatro rangos de frecuencia:</p>
+<ul>
+<li>0.2 … 1 MHz</li>
+<li>0.5 … 4 MHz</li>
+<li>0.8 … 8 MHz</li>
+<li>2 … 20 MHz</li>
+</ul>
+<p>Función <b>RECTIFY</b> (Rectificación) – Se puede seleccionar el modo de rectificación del eco, de acuerdo con la aplicación específica utilizando la función <b>RECTIFY</b>. Se cuenta con las siguientes opciones de selección:</p>
+<ul>
+<li><b>full-w</b> (=full-wave) (Onda completa) – Todas las medias ondas son presentadas hacia arriba de la línea base.</li>
+<li><b>pos hw</b> (=positive half-wave)(Media onda positiva) – Se presenta únicamente la media onda positiva.</li>
+<li><b>neg hw</b> (=negative half-wave)(Media onda negativa) – Se presenta únicamente la media onda negativa.</li>
+<li><b>rf</b> (=radio frecuency) (Radio frecuencia) – Aplica únicamente para un rango de pantalla de hasta 50 mm (en acero).</li>
+</ul>
+
+<span class="pag" id="pag-89" data-pag="89"></span>
+<h5>Grupo aGAT y bGAT:</h5>
+<p>Todas las funciones para el ajuste de las dos compuertas se encuentran localizadas en los grupos de funciones <b>aGAT</b> y <b>bGAT</b>. Si el instrumento está equipado con la opción del Almacenador de Datos, tendrá la capacidad adicional de utilizar una <b>cGAT</b> (compuerta C) incluyendo todas las funciones correspondientes.</p>
+<p>Funciones de las compuertas son:</p>
+<ul>
+<li>Cubrir el rango de profundidades o distancias dentro del objeto inspeccionado donde se espera detectar una falla. Si un eco excede o cae por debajo de la compuerta, una señal de alarma se activa provocando que se encienda el LED A.</li>
+<li>Las compuertas A y B son independientes una de la otra. La compuerta A también puede tener la función de una compuerta de eco inicial.</li>
+<li>Con la compuerta se selecciona el eco para que el instrumento muestre la medición del tiempo de vuelo o su amplitud. El valor medido es indicado en la línea de medición.</li>
+</ul>
+<p>Las alarmas pueden dispararse o activarse por condiciones repentinas durante la operación del instrumento, por ejemplo cuando se cambian parámetros de funcionamiento, cuando así sucede la alarma se debe ignorar.</p>
+
+<h4>Presentación de las compuertas</h4>
+<p>Las compuertas aparecen de diferentes colores como sigue:</p>
+<ul>
+<li>Compuerta A – roja</li>
+<li>Compuerta B – verde</li>
+<li>Compuerta C – azul</li>
+</ul>
+<p>Función <b>aLOGIC/bLOGIC</b> (Lógica de evaluación de la compuerta a/b) – Esta función permite seleccionar el método para que se active o dispare la alarma de la compuerta. La alarma enciende el LED A sobre el panel frontal del USM 35X. Existen cuatro opciones disponibles para el ajuste de la alarma:</p>
+<ul>
+<li><b>off</b> (apagada) – Lógica de evaluación apagada. La alarma y la capacidad de medición se encuentran apagadas, la compuerta no está visible.</li>
+<li><b>pos</b> – Coincidencia. La alarma (el LED A) se enciende si una respuesta o eco excede el umbral de la compuerta dentro de su rango de presentación.</li>
+<li><b>neg</b> – Anticoincidencia. La alarma (el LED A) se enciende si una respuesta o eco no alcanza el umbral de la compuerta dentro de su rango de presentación.</li>
+<li><b>a trig</b> – Activación por el eco de interfase. Cuando se utiliza la compuerta A como compuerta de eco inicial (ajustando la lógica de evaluación para la compuerta B).</li>
+</ul>
+<p>Las funciones de alarma y medición de las compuertas únicamente están activas encontrándose la compuerta dentro del rango de presentación de la pantalla.<br>
+Función <b>aSTART/bSTART</b> (Puntos de inicio de las compuertas) – Esta función permite fijar el punto de inicio (su extremo izquierdo) de las compuertas A o B dentro del rango ajustado.</p>
+
+<span class="pag" id="pag-90" data-pag="90"></span>
+<p>Función <b>aWIDTH/bWIDTH</b> (Ancho de las compuertas) – Esta función permite elegir el ancho de las compuertas (su extremo derecho) dentro del rango presentado.</p>
+<p>Función <b>aTHRSH/bTHRSH</b> (Respuesta y umbral de medición de las compuertas) – Esta función permite definir el valor del umbral de las compuertas dentro del rango de 10 al 90% de la altura de pantalla, para que se active el LED de la alarma si este valor es excedido o no es alcanzado, dependiendo de los ajustes de la función aLOGIC/bLOGIC.</p>
+<p>En el modo de rectificación <b>RF</b>, el umbral puede ser adicionalmente ajustado desde −90% hasta −10%.</p>
+
+<h3 id="c2-iii-3">3. Revisión del funcionamiento y descripción de controles del detector de fallas ultrasónico modelo USN 60</h3>
+<h4 id="c2-iii-3-a">a. La familia del USN 60</h4>
+<p>La serie de instrumentos USN 60 proporciona la capacidad de medición de espesores y de detección de fallas. Son capaces de almacenar imágenes de barrido A, parámetros de operación y una gran variedad de información de la medición de espesores de pared en su memoria interna.</p>
+
+<h4 id="c2-iii-3-b">b. Características especiales del USN 60</h4>
+<ul>
+<li>Pantalla LCD a color de alta resolución (640 x 480 píxeles) con ecos dinámicos de visualización análoga.</li>
+<li>Operación simple al realizar los ajustes con una perilla giratoria.</li>
+<li>4 opciones de color para la pantalla y control de brillo, para una mejor visualización bajo cualquier condición de iluminación.</li>
+<li>Presentación simultánea de 4 lecturas que pueden ser seleccionadas.</li>
+<li>Dos compuertas con salida análoga y TTL en tiempo real (más una tercera Compuerta de Interfase opcional).</li>
+<li>Almacenador de Datos alfanumérico integrado (que incluye formato en archivo de tipo matriz) para guardar en forma conveniente y flexible juegos de datos y lecturas de espesores.</li>
+<li>Rango de frecuencia de operación de 0.25 a 25 MHz, con 8 rangos de frecuencias que pueden seleccionarse para que coincida con el palpador para obtener un desempeño óptimo.</li>
+<li>Función de “Vista Inteligente” (SMART VIEW), que muestra la información más importante de la inspección como sea seleccionada por el usuario.</li>
+<li>Se pueden comparar formas de onda de referencia congeladas con barridos A activos en diferentes colores, para facilitar la interpretación de los resultados de la inspección.</li>
+<li>Calibración automática de la velocidad del ultrasonido y el retardo del palpador, de acuerdo con los datos de dos ecos de calibración.</li>
+<li>Frecuencia de repetición de pulsos que se puede ajustar libremente para evitar ecos fantasmas.</li>
+<li>Indicación de la amplitud y recorrido del ultrasonido en la inspección para la detección de fallas y para la medición de espesores.</li>
+<li>Curva DAC/TCG múltiple, la cual corrige las variaciones de distancia/amplitud debido a la atenuación.</li>
+<li>Rango mínimo de 0.040” (en acero) para aplicaciones de medición en espesores delgados.</li>
+<span class="pag" id="pag-91" data-pag="91"></span>
+<li>Selección de 8 colores para el barrido A.</li>
+<li>Revisión de todos los barridos A y lecturas almacenadas.</li>
+</ul>
+
+<h4 id="c2-iii-3-c">c. Controles para la operación del USN 60</h4>
+<p>El USN 60 está diseñado para proporcionar un acceso rápido a todas las funciones del instrumento, figura No. 62. Su sistema de menús de uso fácil, permite el acceso a cualquier función presionando no más de tres teclas. Para tener acceso a una función:</p>
+<ul>
+<li>Se debe presionar una de las 7 teclas de menú (con flecha vertical) para seleccionar uno de los menús. Los menús localizados a través de la parte inferior de la pantalla serán inmediatamente reemplazados por los submenús contenidos en el menú seleccionado.</li>
+<li>Se debe presionar la tecla con flecha del menú nuevamente para seleccionar el submenú conteniendo en la función deseada.</li>
+<li>Serán mostradas hasta 4 funciones en la barra de funciones ubicada a la derecha de la pantalla. Seleccione la función deseada presionando una de las cuatro teclas con flecha horizontal.</li>
+<li>El valor de la función seleccionada se cambia con la perilla de funciones. Algunos valores también pueden ser ajustados presionando repetidamente la tecla de la función correspondiente.</li>
+</ul>
+<figure id="fig-62"><img src="img/p091-fig62.png" alt="Instrumento ultrasónico detector de fallas modelo USN 60, con teclas, perillas y barras señaladas" loading="lazy">
+<figcaption><b>Figura No. 62:</b> Instrumento ultrasónico detector de fallas modelo USN 60</figcaption></figure>
+<p>El USN 60 cuenta también con las siguientes teclas y perillas, figura No. 62:</p>
+<dl class="teclas">
+<dt>[Tecla del Menú de Inspección]</dt><dd>La Tecla del Menú de Inspección o Prueba cambia del menú Home o principal al menú de inspección o prueba. Al presionar por segunda ocasión la tecla se muestran marcadores de la cuadrícula en el lugar de la barra de menús, al presionar la tecla por tercera ocasión se activa una barra de identificación del retardo de la pantalla y del rango, y al presionar la tecla por cuarta ocasión se regresa a la posición del menú original.</dd>
+<span class="pag" id="pag-92" data-pag="92"></span>
+<dt>[Tecla Home]</dt><dd>La Tecla Home o Principal regresa inmediatamente el instrumento a la lista del menú Home o Principal.</dd>
+<dt>[Tecla de Ayuda]</dt><dd>La Tecla de Ayuda (Help) muestra en la pantalla textos de ayuda describiendo las funciones mostradas en la barra de función.</dd>
+<dt>[Tecla para Congelar]</dt><dd>La Tecla para Congelar (freeze), congela el barrido A mostrado en la pantalla en uno de los 4 modos definidos por el usuario.</dd>
+<dt>[Tecla COPY]</dt><dd>La Tecla para Copiar (COPY) realiza la función de guardar o almacenar datos, o información, o la de enviarlos, dependiendo del modo definido por el usuario. Por ejemplo, envía un valor de espesor medido a la siguiente posición disponible en un archivo activo del almacenador de datos o memoria interna.</dd>
+<dt>[Tecla de Encendido]</dt><dd>Tecla de Encendido (Power), enciende o apaga el instrumento.</dd>
+</dl>
+<p>Perilla Giratoria de las Funciones – Se debe girar para cambiar el valor de la función seleccionada.</p>
+<p>Perilla Giratoria de la Ganancia – Se debe girar para cambiar la ganancia del instrumento.</p>
+
+<h4>Menús y funciones del USN 60</h4>
+<p>El sistema de menús del USN 60, que es el mismo para todos los modelos USN 60, permite al usuario seleccionar y ajustar varias características y ajustes del instrumento, incluyendo:</p>
+<p><b>Menú Home o Principal</b> – Contiene varios menús usados para configurar y calibrar el instrumento antes de la inspección. También contiene los menús usados para seleccionar las características del pulsador y el receptor, la posición de las compuertas, el ajuste de las alarmas, para especificar el modo de operación y la apariencia de la pantalla, para ajustar la pantalla del barrido A y para controlar otras características de medición significativas.</p>
+<p><b>Menú de Inspección o Prueba (Test)</b> – Permite al usuario llevar a cabo los ajustes que son los más frecuentemente requeridos durante el proceso de inspección.</p>
+
+<h4>Sistema del Menú Home o Principal</h4>
+<p>El sistema del Menú Home o Principal del USN 60 consiste de varios menús, submenús y funciones.</p>
+
+<span class="pag" id="pag-93" data-pag="93"></span>
+<ul>
+<li>Por medio del Menú Home o Principal (Home) se tiene acceso a los menús disponibles, ver figura No. 63. Nótese que los menús visibles en el instrumento en particular dependen de las opciones que se encuentran instaladas.</li>
+<li>Cada menú contiene varios submenús</li>
+<li>Los menús y submenús son seleccionados presionando la tecla con flecha vertical que se encuentra debajo del menú deseado.</li>
+<li>Cuando es seleccionado un submenú, las funciones contenidas en ese submenú son enlistadas en la Barra de Funciones ubicada a la derecha de la pantalla.</li>
+<li>Las funciones son entonces seleccionadas presionando la tecla de función adyacente a la derecha (con flecha horizontal).</li>
+<li>Girando la perilla de funciones, y en algunos casos dejando presionada la tecla de función correspondiente, cambia el valor en el espacio de la función seleccionada.</li>
+</ul>
+<p>Se había mencionado que algunas funciones, como el Rango, tienen ambos modos de ajuste, tanto fino como burdo. Los ajustes finos o burdos son seleccionados presionando la tecla de función correspondiente más de una vez.</p>
+<p>Cuando el nombre de la función, tal como el rango, aparece en letras mayúsculas, al girar la perilla de funciones se producirán cambios grandes en el valor de la función seleccionada. Cuando el nombre de la función aparece en letras minúsculas, al girar la perilla de funciones cambiará el valor por cantidades más pequeñas.</p>
+<p>Las funciones con capacidad de ajuste fino y burdo son identificadas con un * en la figura No. 63.</p>
+<figure id="fig-63"><img src="img/p093-fig63.png" alt="Menús, submenús y funciones del USN 60 a las que se tiene acceso a través del Menú Home: BASIC, PLSRCVR, GATES, TRIG, AUTOCAL y FILES" loading="lazy">
+<figcaption><b>Figura No. 63:</b> Menús, submenús y funciones a las que se tiene acceso a través del Menú Home</figcaption></figure>
+
+<span class="pag" id="pag-94" data-pag="94"></span>
+<h4 id="c2-usn-basic">Menú BASIC (BÁSICO)</h4>
+<h5>Submenú RANGE</h5>
+<ul>
+<li><b>RANGE (CAMPO/RANGO)</b> – Ajusta el rango de la pantalla de 0.040” a 1100” en acero.</li>
+<li><b>PROBE DELAY (RETARDO DEL PALPADOR)</b> – Representa el tiempo de retardo causado por el viaje de la onda ultrasónica a través de la placa protectora, membrana, línea de retardo o la zapata.</li>
+<li><b>VELOCITY (VELOCIDAD)</b> – Muestra la velocidad para el material seleccionado y permite introducir un valor de velocidad.</li>
+<li><b>DISPLAY DELAY (RETARDO DE LA PANTALLA)</b> – Desplaza el barrido A hacia la derecha o hacia la izquierda.</li>
+</ul>
+<h5>Submenú CONFIG</h5>
+<ul>
+<li><b>MATERIAL</b> – Selecciona el material que está siendo inspeccionado. Elige designaciones con “S” (shear) para palpadores de haz angular. Ajusta la velocidad al valor para el material inspeccionado.</li>
+<li><b>DISPLAY START (INICIO DE PANTALLA)</b> – Ajusta el punto de referencia desde el cual son ajustadas todas las características de la pantalla.</li>
+<li><b>A SCAN MODE (MODO A SCAN)</b> – Cambia la apariencia del barrido A y activa la “vista inteligente” (SMART VIEW).</li>
+<li><b>A SCAN ENHANCE (REALCE DEL BARRIDO A)</b> – Permite mostrar las características de realce de la pantalla.</li>
+</ul>
+<h5>Submenú DISPLAY</h5>
+<ul>
+<li><b>COLOR</b> – Cambia los colores de la pantalla</li>
+<li><b>GRID (CUADRICULADO, RETÍCULA)</b> – Selecciona el tipo de retícula de la pantalla.</li>
+<li><b>A SCAN COLOR (COLOR DEL A SCAN)</b> – Ajusta el color del barrido A.</li>
+<li><b>BRIGTHNESS (BRILLO)</b> – Ajusta el brillo de la pantalla.</li>
+</ul>
+<h5>Submenú REGIONAL</h5>
+<ul>
+<li><b>LANGUAGE (IDIOMA)</b> – Ajusta el idioma utilizado en la pantalla del instrumento.</li>
+<li><b>UNITS (UNIDADES)</b> – Ajusta las unidades mostradas en pulgadas, milímetros o microsegundos.</li>
+<li><b>DATE (FECHA)</b> – Ajusta la fecha mostrada.</li>
+<li><b>TIME (HORA)</b> – Ajusta la hora mostrada.</li>
+</ul>
+<h5>Submenú OPTIONS (OPCIONES)</h5>
+<span class="pag" id="pag-95" data-pag="95"></span>
+<ul>
+<li><b>INSTALLED OPTION (OPCIÓN INSTALADA)</b> – Usado para identificar las opciones instaladas.</li>
+<li><b>FREEZE MODE (MODO DE CONGELAR)</b> – Determina lo que será congelado en la pantalla cuando sea presionada la tecla FREEZE (congelar).</li>
+<li><b>BATTERY TYPE (TIPO DE BATERÍA)</b> – Especifica el tipo de batería instalada.</li>
+<li><b>MASTER LOCK (BLOQUEO PRINCIPAL)</b> – Al activar el bloqueo principal se deshabilitan todas las funciones excepto la ganancia.</li>
+</ul>
+<h5>Submenú RESULTS (RESULTADOS)</h5>
+<ul>
+<li><b>READING 1 – READING 4 (LECTURA 1 A LECTURA 4)</b> – Selecciona la medición mostrada en cada uno de los 4 cuadros o cajas de registro de lectura.</li>
+</ul>
+
+<h4 id="c2-usn-plsrcvr">Menú PLSRCVR</h4>
+<h5>Submenú PULSER (PULSADOR)</h5>
+<ul>
+<li><b>PULSER TYPE (TIPO DE PULSADOR)</b> – Selecciona el tipo de pulso ya sea cuadrado o pico.</li>
+<li><b>ENERGY (ENERGÍA)</b> – Ajusta el nivel de energía del pulso pico.</li>
+<li><b>VOLTAGE (VOLTAJE)</b> – Ajusta (solo para el cuadrado) el nivel de voltaje del pulsador.</li>
+<li><b>WIDTH (ANCHO)</b> – Ajusta el ancho del pulso cuadrado</li>
+<li><b>DAMPING (AMORTIGUAMIENTO)</b> – Ajusta el nivel de amortiguamiento para que coincida con el palpador instalado.</li>
+</ul>
+<h5>Submenú RECEIVER (RECEPTOR)</h5>
+<ul>
+<li><b>FRECUENCY (FRECUENCIA)</b> – Selecciona el ancho de banda del instrumento.</li>
+<li><b>RECTIFY (RECTIFICACIÓN)</b> – Selecciona el modo de rectificación con el cual se presenta el barrido A en la pantalla.</li>
+<li><b>DUAL</b> – Identifica sí se encuentra instalado un palpador de elemento sencillo o un palpador de doble elemento.</li>
+<li><b>REJECT (RECHAZO)</b> – Determina que porcentaje de altura del barrido A es mostrado al 0% de altura total de la pantalla.</li>
+</ul>
+<h5>Submenú GAIN (GANANCIA)</h5>
+<ul>
+<li><b>USER GAIN STEP (PASO DE GANANCIA)</b> – Específica un valor de ganancia para que aparezca donde se seleccionan los pasos en dB en el Menú de Inspección o Prueba.</li>
+<li><b>dB REF (dB de REFERENCIA)</b> – Almacena valores de ganancia de referencia y de la altura de los ecos.</li>
+<li><b>AMPLITUDE (AMPLITUD)</b> – Ajusta las unidades de medición de amplitud al porcentaje de altura de la pantalla o diferencia de dB, en altura desde la compuerta hasta el pico del eco.</li>
+<span class="pag" id="pag-96" data-pag="96"></span>
+<li><b>dB STEP (PASOS DE dB)</b> – Define el incremento para cambiar el valor de ganancia cuando se gira la perilla.</li>
+</ul>
+<h5>Submenú PRF</h5>
+<ul>
+<li><b>PRF MODE (MODO PRF)</b> – Selecciona el modo por medio del cual se determina la frecuencia de repetición de pulsos.</li>
+<li><b>PRF VALUE (VALOR DE PFR)</b> – Muestra y/o permite el ajuste de la frecuencia de repetición de pulsos.</li>
+</ul>
+
+<h4 id="c2-usn-gates">Menú GATES (COMPUERTAS)</h4>
+<h5>Submenú POSITION (POSICIÓN)</h5>
+<ul>
+<li><b>GATE SELECT (SELECCIÓN DE COMPUERTA)</b> – Para seleccionar de entre 2 o más compuertas (dependiendo de las opciones instaladas).</li>
+<li><b>GATE START (INICIO DE LA COMPUERTA)</b> – Ajusta la posición del inicio de la compuerta seleccionada en el barrido A.</li>
+<li><b>GATE WIDTH (ANCHO DE LA COMPUERTA)</b> – Ajusta el ancho de la compuerta seleccionada en el barrido A.</li>
+<li><b>GATE THRESHOLD (NIVEL DE COMPUERTA)</b> – Ajusta el nivel (altura en la que se coloca) de la compuerta seleccionada en el barrido A.</li>
+</ul>
+<h5>Submenú GATE MODE (MODO DE LA COMPUERTA)</h5>
+<ul>
+<li><b>GATE SELECT (SELECCIÓN DE COMPUERTA)</b> – Para seleccionar de entre 2 o más compuertas (dependiendo de las opciones instaladas).</li>
+<li><b>DETECTION (DETECCIÓN)</b> – Indica si un eco en el barrido A localizado dentro de la compuerta se evalúa con respecto al borde o al pico.</li>
+<li><b>START MODE (MODO DE INICIO)</b> – Ajusta el IP (Pulso inicial) en el modelo básico USN 60.</li>
+<li><b>MAGNIFY GATE (AMPLIFICACIÓN DE LA COMPUERTA)</b> – Permite seleccionar la compuerta que será amplificada a todo el ancho de la pantalla cuando sea presionada la tecla <b>MAGNIFY</b> (depende de las opciones instaladas).</li>
+</ul>
+<h5>Submenú ALARMAS</h5>
+<ul>
+<li><b>GATE SELECT (SELECCIÓN DE LA COMPUERTA)</b> – Para seleccionar de entre 2 o más compuertas (dependiendo de las opciones instaladas).</li>
+<li><b>LOGIC (LÓGICO DE DETECCIÓN)</b> – Determina si la alarma de la compuerta es activada cuando una señal cruza la compuerta o cuando no la cruza.</li>
+<li><b>OUTPUT DELAY (RETARDO DE LA SALIDA DE DATOS)</b> – Retarda las salidas TTL y análoga.</li>
+<li><b>HORN (BOCINA)</b> – Permite activar la alarma audible de advertencia.</li>
+</ul>
+
+<span class="pag" id="pag-97" data-pag="97"></span>
+<h5>Submenú TTL OUT (SALIDA TTL)</h5>
+<ul>
+<li><b>TTL # 1</b> – Identifica cuál evento activa la salida TTL 1 / Enciende la luz de aviso 1.</li>
+<li><b>TTL # 2</b> – Identifica cuál evento activa la salida TTL 2 / Enciende la luz de aviso 2.</li>
+<li><b>TTL # 3</b> – Identifica cuál evento activa la salida TTL 3 / Enciende la luz de aviso 3.</li>
+<li><b>MODE (MODO)</b> – Especifica cómo son restablecidas las alarmas TTL.</li>
+</ul>
+<h5>Submenú LIMITS (LÍMITES)</h5>
+<ul>
+<li><b>LOW LIMIT (LÍMITE MÍNIMO)</b> – Usado para establecer el espesor mínimo al cual se debe activar la alarma.</li>
+<li><b>HIGH LIMIT (LÍMITE MÁXIMO)</b> – Usado para establecer el espesor máximo al cual se debe activar la alarma.</li>
+</ul>
+<h5>Submenú NOISE IMMN (RUIDO IMMN)</h5>
+<ul>
+<li><b>ALARM SELECT (SELECCIÓN DE LA ALARMA)</b> – Para seleccionar de entre 2 o más compuertas (dependiendo de las opciones instaladas).</li>
+<li><b>COUNT (CANTIDAD)</b> – Especifica el número de veces o eventos en los que se debe rebasar el límite de la alarma, los cuales deben ocurrir en un período de duración de la VENTANA (WINDOW) antes que una alarma sea activada.</li>
+<li><b>WINDOW (VENTANA)</b> – Especifica la cantidad de eventos en un período de examen.</li>
+</ul>
+
+<h4 id="c2-usn-trig">Menú TRIG</h4>
+<h5>Submenú SETUP (Ajustes)</h5>
+<ul>
+<li><b>PROBE ANGLE (PALPADOR ANGULAR)</b> – Para introducir el valor del ángulo de un palpador de haz angular conectado.</li>
+<li><b>THICKNESS (ESPESOR)</b> – Para introducir el espesor de la pieza en inspecciones con haz angular.</li>
+<li><b>VALUE X (VALOR X)</b> – Para introducir el valor específico de la distancia entre el punto índice de salida del haz del palpador de haz angular y su borde frontal.</li>
+<li><b>o-DIAMETER (DIAMETER EXTERIOR)</b> – Para introducir el valor del diámetro exterior de la pieza inspeccionada.</li>
+</ul>
+<h5>Submenú AWS D1.1</h5>
+<ul>
+<li><b>A INDICATION (INDICACIÓN A)</b> – Representación del valor de la ganancia del reflector detectado en la pieza inspeccionada.</li>
+<li><b>B REFERENCE (REFERENCIA B)</b> – Representación del valor de la ganancia del reflector de referencia.</li>
+<span class="pag" id="pag-98" data-pag="98"></span>
+<li><b>C ATTENUATION (ATENUACIÓN C)</b> – Representación del valor de la ganancia calculada debido a la variación de profundidad entre el reflector de referencia y el reflector detectado en la pieza inspeccionada.</li>
+<li><b>D D1.1 RATING (EVALUACIÓN O GRADO-D DE ACUERDO CON D1.1)</b> – Evaluación o grado calculado de la soldadura para la pieza inspeccionada.</li>
+</ul>
+<h5>Submenú A POS</h5>
+<ul>
+<li><b>GATE A START (INICIO DE LA COMPUERTA A)</b> – Ajusta el punto de inicio de la compuerta A.</li>
+<li><b>GATE WIDTH (ANCHO DE LA COMPUERTA A)</b> – Ajusta el ancho de la compuerta A.</li>
+<li><b>A THRESHOLD (NIVEL O UMBRAL DE LA COMPUERTA A)</b> – Ajusta el nivel o altura de la compuerta A.</li>
+<li><b>AWS MODE (MODO AWS)</b> – Para encender el modo AWS manual o automáticamente con una referencia almacenada en memoria.</li>
+</ul>
+<h5>Submenú COLORING (COLOREAR)</h5>
+<ul>
+<li><b>COLOR LEG (COLOR DE PIERNA)</b> – Para indicar con qué pierna se está localizando un reflector (usado con palpadores de haz angular).</li>
+</ul>
+
+<h4 id="c2-usn-autocal">Menú AUTOCAL</h4>
+<h5>Submenú SETUP (AJUSTE)</h5>
+<ul>
+<li><b>GATE A START (INICIO DE LA COMPUERTA A)</b> – Para mover el punto de inicio de la compuerta A hacia la derecha o hacia la izquierda de la pantalla.</li>
+<li><b>S-REF 1</b> – Permite introducir el valor del espesor del estándar de calibración más delgado.</li>
+<li><b>S-REF 2</b> – Permite introducir el valor del espesor del estándar de calibración más grueso.</li>
+<li><b>RECORD (REGISTRO)</b> – Permite identificar y darle progreso a cada una de las etapas a través del procedimiento de calibración.</li>
+</ul>
+<h5>Submenú READING (LECTURAS)</h5>
+<ul>
+<li><b>VELOCITY (VELOCIDAD)</b> – Muestra la velocidad estándar para el tipo de material especificado así como la velocidad calculada después de la calibración.</li>
+<li><b>PROBE DELAY (RETARDO DEL PALPADOR)</b> – Este dato da como resultado del procedimiento del ajuste de cero del palpador. Representa el tiempo de retardo provocado por el viaje de la onda ultrasónica a través de la placa protectora del palpador, la línea de retardo, la membrana o la zapata.</li>
+</ul>
+
+<h4 id="c2-usn-files">Menú FILES (ARCHIVOS)</h4>
+<h5>Submenú FILENAME (NOMBRE DEL ARCHIVO)</h5>
+<span class="pag" id="pag-99" data-pag="99"></span>
+<ul>
+<li><b>FILENAME (NOMBRE DEL ARCHIVO)</b> – Para seleccionar archivos almacenados.</li>
+<li><b>PREVIEW (VISTA PREVIA)</b> – Usado para ver el encabezado y la información relacionada con los archivos almacenados sin que deba llamarse el archivo.</li>
+<li><b>ACTION (ACCIÓN)</b> – Para renombrar o eliminar archivos seleccionados y para guardar los ajustes de los parámetros editados.</li>
+<li><b>CREATE NEW (CREAR)</b> – Inicia el proceso para crear un nuevo archivo presionando 2 veces.</li>
+</ul>
+<h5>Submenú REP HEAD</h5>
+<ul>
+<li><b>HEADER NUMBER (NÚMERO DEL ENCABEZADO)</b> – Selecciona una línea de encabezado para editarla.</li>
+<li><b>EDIT (EDITAR)</b> – Permite editar el contenido de la línea de encabezado seleccionada.</li>
+<li><b>PRINT ? (¿IMPRIMIR?)</b> – Determina si el encabezado será incluido en el reporte impreso.</li>
+</ul>
+<h5>Submenú NOTES (NOTAS)</h5>
+<ul>
+<li><b>NOTE SELECT (SELECCIONAR NOTA)</b> – Selecciona una línea de notas para editarla.</li>
+<li><b>EDIT (EDITAR)</b> – Permite editar el contenido de la línea de notas seleccionada.</li>
+<li><b>NOTE PRINT ? (¿IMPRIMIR NOTA?)</b> – Determina si las notas serán incluidas en el reporte impreso.</li>
+<li><b>DL PRINT ? (¿IMPRIMIR DL?)</b> – Determina si las mediciones de espesores en el almacenador de datos serán incluidas en el reporte impreso.</li>
+</ul>
+<h5>Submenú MEMO</h5>
+<ul>
+<li><b>EDIT (EDITAR)</b> – Permite la edición y creación de información adicional.</li>
+<li><b>PRINT ? (¿IMPRIMIR?)</b> – Determina si la información adicional será incluida en el reporte impreso.</li>
+</ul>
+<h5>Submenú PRINT (IMPRIMIR)</h5>
+<ul>
+<li><b>PRINTER (IMPRESORA)</b> – Usado para seleccionar el tipo de impresora conectada.</li>
+<li><b>COPY MODE (MODO COPIAR)</b> – Especifica la acción que debe realizarse al presionar la tecla <b>COPY</b> (copiar).</li>
+<li><b>PARAM PRINT ? (¿IMPRIMIR PARAM?)</b> – Determina si los ajustes del instrumento serán incluidos en el reporte impreso.</li>
+<li><b>A-SCAN PRINT? (¿IMPRIMIR EL BARRIDO A?)</b> – Determina si el barrido A será incluido en el reporte impreso.</li>
+</ul>
+
+<span class="pag" id="pag-100" data-pag="100"></span>
+<h5>Submenú SERIAL COMM</h5>
+<ul>
+<li><b>BAUD RATE (VELOCIDAD DE BAUDIOS)</b> – Ajusta la velocidad del puerto serial.</li>
+<li><b>LOSS OF SIGNAL (PERDIDA DE SEÑAL)</b> – Controla el valor del espesor y la señal análoga de salida cuando existe la condición del palpador desacoplado.</li>
+</ul>
+
+
+</article>
+<nav class="paginacion" aria-label="Navegación entre capítulos"><a class="ant" href="capitulo-1.html">&larr; Capítulo 1: Principios de Ultrasonido</a><a class="sig" href="capitulo-3.html">Capítulo 3: Técnicas de Inspección &rarr;</a></nav>
+</main>
+<button id="arriba" class="arriba" aria-label="Volver arriba" hidden>&uarr;</button>
+</body>
+</html>

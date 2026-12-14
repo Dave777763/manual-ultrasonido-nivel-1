@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capítulo 5: Procedimientos de Calibración · Manual de Ultrasonido Nivel I</title>
+<link rel="stylesheet" href="css/estilo.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script src="js/busqueda.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/lector.js" defer></script>
+</head>
+<body data-archivo="capitulo-5.html">
+<header class="barra">
+<button class="btn-menu" id="btn-menu" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+<a class="marca" href="index.html">Manual de Ultrasonido Nivel I</a>
+<button class="btn-escuchar" id="btn-escuchar" type="button" aria-pressed="false" title="Escuchar el contenido">&#128264; <span>Escuchar</span></button>
+<div class="buscador">
+<input type="search" id="q" placeholder="Buscar en el manual…" autocomplete="off" aria-label="Buscar">
+<div id="resultados" class="resultados" hidden></div>
+</div>
+</header>
+<aside class="lateral" id="lateral">
+<details class="caps" open><summary>Capítulos</summary><ul>
+<li><a href="index.html">Portada e índice</a></li>
+<li><a href="introduccion.html">Introducción</a></li>
+<li><a href="capitulo-1.html">Capítulo 1: Principios de Ultrasonido</a></li>
+<li><a href="capitulo-2.html">Capítulo 2: Introducción al Equipo Ultrasónico</a></li>
+<li><a href="capitulo-3.html">Capítulo 3: Técnicas de Inspección</a></li>
+<li><a href="capitulo-4.html">Capítulo 4: Consideraciones Prácticas</a></li>
+<li><a class="actual" href="capitulo-5.html">Capítulo 5: Procedimientos de Calibración</a></li>
+<li><a href="capitulo-6.html">Capítulo 6: Ejercicios Prácticos usando el USM 35</a></li>
+<li><a href="capitulo-7.html">Capítulo 7: Códigos y Especificaciones</a></li>
+<li><a href="capitulo-8.html">Capítulo 8: Tablas y Fórmulas</a></li>
+</ul></details>
+<div class="esquema-t">En esta página</div>
+<ul class="esquema" id="esquema">
+<li class="n1"><a href="#cap-5">Capítulo 5: Procedimientos de Calibración</a></li>
+<li class="n2"><a href="#c5-i">i. USM 35X Ajuste inicial</a></li>
+<li class="n3"><a href="#c5-i-1">1. Calibrando el rango de la pantalla</a></li>
+<li class="n3"><a href="#c5-i-2">2. Seleccionando el punto de medición</a></li>
+<li class="n2"><a href="#c5-ii">ii. Calibración con transductores de haz recto y de haz angular</a></li>
+<li class="n2"><a href="#c5-iii">iii. Calibración con transductor de doble elemento, dual (TR)</a></li>
+<li class="n3"><a href="#c5-iii-1">1. Error en la trayectoria en V</a></li>
+<li class="n3"><a href="#c5-iii-2">2. Velocidad del material más alta</a></li>
+<li class="n2"><a href="#c5-iv">iv. USN 60 Ajuste inicial</a></li>
+<li class="n2"><a href="#c5-v">v. Calibrando el equipo para transductores de haz recto y haz angular</a></li>
+<li class="n3"><a href="#c5-v-1">1. Uso del AUTOCAL para calibrar el equipo</a></li>
+<li class="n3"><a href="#c5-v-2">2. Comprobación de los resultados de la calibración</a></li>
+</ul>
+</aside>
+<div class="velo" id="velo"></div>
+<main><article>
+<span class="pag" id="pag-132" data-pag="132"></span>
+<h1 id="cap-5">Capítulo 5: Procedimientos de Calibración</h1>
+<h2 id="c5-i">i. USM 35X Ajuste inicial</h2>
+<p>Solo hasta que el técnico se sienta completamente cómodo y capaz con la operación del USM 35X, se recomienda revisar los conceptos básicos y procedimientos de calibración antes de utilizar el instrumento para la detección de fallas en campo, el uso de la pantalla compartida con los parámetros de uso y el barrido “A” le será de gran utilidad.</p>
+<p>Para calibrar el USM 35X proceda como sigue:</p>
+<h4>Lista de verificación de la Pre- calibración</h4>
+<p>Para mejorar la exactitud y calidad de la calibración, asegúrese que las condiciones siguientes sean realizadas antes de llevar a cabo la calibración:</p>
+<ol>
+<li>Transductor instalado</li>
+<li>El ajuste dual (receptor) debe reconocer el transductor</li>
+<li>Ajuste del tipo de material</li>
+<li>Es recomendado que el retardo del transductor y de la pantalla deba ser a cero</li>
+<li>Ajustar el PRF a AUTOHIGH o AUTOLOW</li>
+<li>TCG - Girar al modo de apagado</li>
+<li>Bloqueo principal (Master Lock) - Girar al modo de apagado</li>
+<li>Es recomendado que el rechazo sea ajustado a cero</li>
+</ol>
+<p>Una vez que se ha completado el ajuste inicial, la pantalla del USM 35X será como en la figura No. 73 a continuación:</p>
+<figure id="fig-73"><img src="img/p132-fig73.png" alt="Pantalla de ajuste inicial del USM 35X" loading="lazy">
+<figcaption><b>Figura No. 73:</b> Pantalla de ajuste inicial</figcaption></figure>
+
+<span class="pag" id="pag-133" data-pag="133"></span>
+<h3 id="c5-i-1">1. Calibrando el rango de la pantalla</h3>
+<p>Antes de trabajar con el USM 35X, usted debe calibrar el instrumento: debe ajustar la velocidad del material y el rango de la pantalla, y el retardo del palpador dependiendo del material y las dimensiones del objeto que será inspeccionado. Para asegurar que la operación del USM 35X sea apropiada y sin riesgo, es necesario que el operador sea adecuadamente entrenado en el campo de tecnología de la inspección ultrasónica.</p>
+<p>Más adelante encontrará algunos ejemplos de los métodos de calibración comunes para ciertas tareas de inspección. Además, el USM 35X tiene una función de calibración semiautomática, la cual se describe como Caso B: Material con velocidad desconocida.</p>
+<h3 id="c5-i-2">2. Seleccionando el punto de medición</h3>
+<p>El recorrido del ultrasonido puede medirse durante el proceso de calibración o en los procesos subsecuentes de la evaluación de los ecos, dependiendo de la selección del punto de medición, la cual puede ser ajustada en el USM 35X en la opción de flanco (flank), jflanco (jflank) o pico (peak).<br>
+En principio, debe preferirse la medición en pico porque en este caso la medición de la distancia no depende de la altura del eco. Sin embargo, existen casos de aplicación en los cuales es específica la medición en el flanco, o debe ser aplicada por razones técnicas, por ejemplo en muchas inspecciones utilizando transductor de doble elemento (dual).</p>
+<aside class="nota"><b>NOTA:</b> En cualquier caso, el ajuste del punto de medición debe ser siempre idéntico tanto para la calibración como para las aplicaciones de inspección subsecuentes. De otra forma pueden ocurrir errores de medición.</aside>
+
+<h2 id="c5-ii">ii. Calibración con transductores de haz recto y de haz angular</h2>
+<h4>Caso A: Material con velocidad conocida</h4>
+<p><i>Proceso de calibración:</i></p>
+<ul class="pasos">
+<li>Ajuste el valor conocido de la velocidad del material en MTLVEL (del grupo de funciones BASE).</li>
+<li>Acople el transductor al bloque de calibración.</li>
+<li>Ajuste el rango de pantalla requerido en RANGO (RANGE) (del grupo de funciones BASE). El eco de calibración debe aparecer en la pantalla.</li>
+<li>Coloque la compuerta sobre uno de los ecos de calibración hasta que el valor del recorrido del ultrasonido es mostrado en la línea de medición.</li>
+<span class="pag" id="pag-134" data-pag="134"></span>
+<li>Después, cambie el ajuste de la función P-DELAY (del grupo de funciones BASE) hasta que aparezca en la línea de medición el valor correcto del recorrido del ultrasonido para el eco de calibración seleccionado.</li>
+</ul>
+<p>Ejemplo:</p>
+<p>Usted está realizando la calibración para un rango de pantalla de 100 mm/5” por medio del grupo de funciones BASE utilizando el bloque de calibración IIW tipo 1 (con espesor de 25 mm/1”) el cual se coloca a lo ancho.</p>
+<ul class="pasos">
+<li>Ajuste el RANGO (RANGE) a 100 mm/5”.</li>
+<li>Ajuste el valor conocido de la velocidad del material que corresponde a 5920 m/s (233”/ms) en la función MTLVEL.</li>
+<li>Ajuste la compuerta para que quede colocada sobre el primer eco de calibración (que corresponde a 25 mm/1”).</li>
+<li>Lea el valor del recorrido del ultrasonido en la línea de medición. Si el valor no es igual a 25 mm/1”, cambie el valor ajustando la función P-DELAY hasta que corresponda a 25 mm/1”.</li>
+</ul>
+<p>Esto completa la calibración del USM 35X a la velocidad del material correspondiente a 5920 m/s (233 2/ms) con el rango de calibración de la pantalla de 100 mm/5” para el transductor utilizado.</p>
+<h4>Caso B: Material con velocidad desconocida</h4>
+<p>Para este caso de la calibración, use la función para la calibración semiautomática del USM 35X por medio del grupo de funciones CAL, en la siguiente figura se muestra el grupo de funciones CAL.</p>
+<figure id="figs-1"><img src="img/p134-a.png" alt="Grupo de funciones CAL: S-REF1 50.00 mm, S-REF2 100.0 mm, aSTART 35.00 mm, CAL 0" loading="lazy"></figure>
+<p>Las distancias entre los dos ecos de calibración deben ser introducidas como datos básicos. El USM 35X realizará la función para calcular la velocidad del material y el retardo del transductor, y automáticamente ajustará los parámetros.</p>
+<p><i>Proceso de calibración</i></p>
+
+<span class="pag" id="pag-135" data-pag="135"></span>
+<ul class="pasos">
+<li>Ajuste el rango de pantalla requerido en RANGO (RANGE) (del grupo de funciones BASE). Los dos ecos de calibración requeridos deben aparecer en la pantalla. Ajuste el rango para que el segundo eco de calibración quede localizado sobre la parte derecha de la pantalla.</li>
+<li>Introduzca el valor de las distancias de los dos ecos dREF1 y S-REF2.</li>
+<li>Coloque la compuerta (con la función aSTART) sobre el primer eco de calibración</li>
+<li>Presione la tecla <kbd>[ícono de tecla]</kbd> para registrar el primer eco de calibración.</li>
+<li>El registro del primer eco de calibración se confirma mostrando el mensaje “Echo is recorded” (El eco es registrado), y la función CAL muestra el valor de 1.</li>
+<li>Mueva la compuerta al segundo eco de calibración.</li>
+<li>Presione la tecla <kbd>[ícono de tecla]</kbd> para registrar el segundo eco de calibración.</li>
+</ul>
+<p>La calibración correcta es confirmada mostrando el mensaje “Calibration is done” (Esta hecha la calibración)</p>
+<p>A partir de este momento el USM 35X determinará automáticamente la velocidad del ultrasonido y el retardo del transductor y ajustará adecuadamente las funciones correspondientes. El valor de la función CAL regresa a 0.</p>
+<aside class="nota"><b>NOTA:</b> Si el instrumento no es capaz de completar cualquier calibración válida con base en los valores que sean introducidos y los ecos registrados, entonces será mostrado un mensaje correspondiente de error. En tal caso, por favor verifique los valores de sus líneas de calibración y repita el proceso de registro de los ecos de calibración.</aside>
+<p>Ejemplo:</p>
+<ul class="pasos">
+<li>Introduzca los valores de las distancias (espesores) de las dos líneas de calibración S-REF1 (20 mm) y S-REF2 (40 mm).</li>
+</ul>
+<figure id="figs-2"><img src="img/p135-a.png" alt="Pantalla del USM 35X con S-REF1 = 20.00, S-REF2 = 40.00, aSTART = 80.00, CAL = 0" loading="lazy"></figure>
+<ul class="pasos">
+<li>Coloque la compuerta sobre el primer eco de calibración.</li>
+<span class="pag" id="pag-136" data-pag="136"></span>
+<li>Presione la tecla <kbd>[ícono de tecla]</kbd> para registrar el primer eco de calibración.</li>
+</ul>
+<figure id="figs-3"><img src="img/p136-a.png" alt="Pantalla del USM 35X con aSTART = 20.00 sobre el primer eco; CAL = 1" loading="lazy"></figure>
+<ul class="pasos">
+<li>Coloque la compuerta sobre el segundo eco de calibración.</li>
+</ul>
+<figure id="figs-4"><img src="img/p136-b.png" alt="Pantalla del USM 35X con aSTART = 40.00 sobre el segundo eco; CAL = 1" loading="lazy"></figure>
+<ul class="pasos">
+<li>Presione la tecla <kbd>[ícono de tecla]</kbd>.</li>
+</ul>
+<p>El segundo eco de calibración es almacenado, con lo que se completa la calibración, y la función CAL se restablece en 0. La calibración válida es brevemente confirmada y completada.</p>
+<p>Si usted selecciona el grupo de funciones BASE, podrá leer la velocidad del material y el retardo del transductor.</p>
+
+<h2 id="c5-iii">iii. Calibración con transductor de doble elemento, dual (TR)</h2>
+<p>Los transductores con doble elemento, duales (TR), son especialmente utilizados para la medición del espesor de pared. Las siguientes peculiaridades deben tomarse en cuenta cuando estos transductores sean utilizados.</p>
+<p>Flanco del eco &nbsp; La mayoría de transductores con elemento doble, dual (TR), tienen un ángulo de inclinación (los elementos transductores con una inclinación orientada hacia la superficie del objeto inspeccionado).</p>
+<p>Lo anterior provoca conversiones de modo tanto en el índice del haz (la entrada del ultrasonido en el material) y en la reflexión desde la pared posterior, lo cual puede resultar en ecos muy irregulares en la forma (dentados).</p>
+
+<span class="pag" id="pag-137" data-pag="137"></span>
+<h3 id="c5-iii-1">1. Error en la trayectoria en V</h3>
+<p>Los transductores de doble elemento, dual (TR), producen un recorrido del ultrasonido en forma de V desde el transmisor (pulsador) y hasta el elemento receptor, a través de la reflexión producida por la pared posterior. A esto se le conoce como “error de la trayectoria en V” que afecta la exactitud de la medición. Por lo tanto, para realizar la calibración usted debería seleccionar dos espesores de pared que cubran el rango de espesores que se espera medir. De esta forma, el error en la trayectoria en V puede ser corregido al máximo posible.</p>
+<h3 id="c5-iii-2">2. Velocidad del material más alta</h3>
+<p>Debido al error en la trayectoria en V, durante la calibración se obtiene una velocidad del material más alta que la del material inspeccionado, especialmente con espesores pequeños. Esta es una situación típica de los transductores con doble elemento, y sirve para la compensación del error de la trayectoria en V. Con espesores de pared pequeños, el efecto descrito anteriormente provoca que caiga la amplitud de un eco, lo cual debe tenerse especialmente en cuenta con espesores menores a 2 mm / 0.08 ”.</p>
+<p>Para realizar la calibración se requiere un bloque de referencia de pasos que tenga diferentes espesores de pared. Los espesores de pared deben ser seleccionados para que cubran las lecturas esperadas.</p>
+<p><i>Proceso de calibración:</i></p>
+<ul class="pasos">
+<li>Para la calibración con transductores duales (T/R) recomendamos utilizar la función de la calibración semiautomática.</li>
+<li>Ajuste el valor requerido del rango de pantalla.</li>
+<li>Incremente el retardo del transductor (P-DELAY) hasta que las dos líneas de calibración aparezcan dentro del rango.</li>
+<li>Ajuste las funciones del pulsador y el receptor de acuerdo con el transductor utilizado y la aplicación.</li>
+<li>Ajuste la función TOF (del grupo de funciones MEAS) en la opción de flanco.</li>
+<li>Varíe la ganancia para que el eco más alto alcance aproximadamente la altura total de la pantalla.</li>
+<li>Ajuste el umbral de la compuerta a la altura requerida para que se pueda medir el recorrido del ultrasonido en los flancos de los ecos.</li>
+<li>Seleccione el grupo de funciones CAL</li>
+<li>Introduzca los valores de las distancias de los dos ecos de calibración en las funciones S-REF1 y S-REF2.</li>
+<span class="pag" id="pag-138" data-pag="138"></span>
+<li>Coloque la compuerta (con la función aSTART) sobre el primer eco de calibración.</li>
+<li>Presione la tecla <kbd>[ícono de tecla]</kbd> para registrar el primer eco de calibración.</li>
+<li>Acople el transductor al bloque de calibración que contenga la segunda línea de calibración, y ajuste la altura para que sea tan alta como la del primer eco de calibración.</li>
+<li>Mueva la compuerta hacia el primer eco de calibración.</li>
+<li>Presione la tecla <kbd>[ícono de tecla]</kbd> para registrar el segundo eco de calibración.</li>
+<li>La calibración correcta es confirmada mostrando el mensaje “Calibration is done” (Esta hecha la calibración). La velocidad del ultrasonido y el retardo del transductor son ajustados. El valor de la función CAL regresa a 0.</li>
+</ul>
+<p>Si lo considero necesario, verifique la calibración sobre una o varias líneas de calibración conocidas, por ejemplo utilizando el bloque de referencia de pasos.</p>
+<aside class="nota"><b>NOTA:</b> Siempre debe mantener presente en la mente que los valores medidos son determinados en el punto de intersección de la compuerta y el flanco del eco cuando ha sido seleccionada la opción flanco de la función TOF. ¡El ajuste correcto de la altura del eco y el umbral de la compuerta es decisivo para una calibración y mediciones exactas!</aside>
+<p>Las calibraciones o mediciones en el modo pico son menos posibles cuando se utiliza transductor de doble elemento, dual (T/R). Como los ecos son muy anchos y dentados, no siempre puede encontrarse un pico claro del eco en estos casos.</p>
+
+<h2 id="c5-iv">iv. USN 60 Ajuste inicial</h2>
+<p>Solo hasta que el técnico se sienta completamente cómodo y capaz con la operación del USN 60, se recomienda revisar los conceptos básicos y procedimientos de calibración antes de utilizar el instrumento para la detección de fallas en campo, el uso de la pantalla compartida con los parámetros de uso y el barrido “A” le será de gran utilidad.</p>
+<p>Para calibrar el USN 60 proceda como sigue:</p>
+<h4>Lista de verificación de la Pre- calibración</h4>
+<p>Para mejorar la exactitud y calidad de la calibración, asegúrese que las condiciones siguientes sean realizadas antes de llevar a cabo la calibración:</p>
+<ul>
+<li>Transductor instalado</li>
+<li>El ajuste dual (receptor) debe reconocer el transductor</li>
+<li>Ajuste del tipo de material</li>
+<span class="pag" id="pag-139" data-pag="139"></span>
+<li>Es recomendado que el retardo del transductor y de la pantalla deba ser a cero</li>
+<li>Ajustar el PRF a AUTOHIGH o AUTOLOW</li>
+<li>TCG - Girar al modo de apagado</li>
+<li>Bloqueo principal (Master Lock) - Girar al modo de apagado</li>
+<li>Es recomendado que el rechazo sea ajustado a cero</li>
+</ul>
+<p>Una vez que se ha completado el ajuste inicial, la pantalla del USN 60 será como en la figura No. 74 a continuación:</p>
+<figure id="fig-74"><img src="img/p139-fig74.png" alt="Pantalla de ajuste inicial del USN 60" loading="lazy">
+<figcaption><b>Figura No. 74:</b> Pantalla de ajuste inicial del USN 60</figcaption></figure>
+
+<h2 id="c5-v">v. Calibrando el equipo para transductores de haz recto y haz angular</h2>
+<h3 id="c5-v-1">1. Uso del AUTOCAL para calibrar el equipo</h3>
+<dl class="pasos">
+<dt>Paso 1:</dt><dd>Desde el menú principal HOME, activar el menú Autocal presionando. El submenú SETUP se iluminará y cuatro funciones aparecerán en la parte inferior derecha de la pantalla.</dd>
+</dl>
+<figure id="figs-5"><img src="img/p139-a.png" alt="Pantalla del USN 60 con el submenú SETUP: GATE A START 0.400 in, S-REF1 0.500 in, S-REF2 1.000 in, RECORD OFF" loading="lazy"></figure>
+<dl class="pasos">
+<dt>Paso 2:</dt><dd>Presionar seguida de la selección titulada S - REF 1 y girar la perilla hasta que el valor de S - REF 1 identifique los espesores estándares más delgados de la calibración.</dd>
+<span class="pag" id="pag-140" data-pag="140"></span>
+<dt>Paso 3:</dt><dd>Presionar seguida de la selección titulada S - REF 2 y girar la perilla hasta que el valor de S - REF 2 identifique los espesores estándares más gruesos de la calibración.</dd>
+<dt>Paso 4:</dt><dd>Aplicar acoplante y acoplar el transductor al estándar más delgado de la calibración. Presionar seguido de la selección titulada A START. Gire la perilla (esto modificará el punto de inicio de la compuerta A) hasta que la compuerta A desaparezca el eco correspondiente a los espesores de los estándares más delgados. (Figura 2-6).</dd>
+<dt>Paso 5:</dt><dd>Presionar seguida de la selección titulada RECORD. Este valor en la función cambiará de OFF a A REF1?. Mientras se mantiene la señal en la compuerta A presione <kbd>[ícono de tecla]</kbd> seguido de RECORD nuevamente. El valor en la función leerá ahora S REF 2?.</dd>
+</dl>
+<figure id="figs-6"><img src="img/p140-a.png" alt="Pantalla del USN 60: lectura 0.501 in, GATE A START 0.300 in, RECORD S-REF1?" loading="lazy"></figure>
+<dl class="pasos">
+<dt>Paso 6:</dt><dd>Aplicar acoplante y acoplar el transductor al estándar más grueso de la calibración. Presionar seguido de la selección titulada A START. Gire la perilla (esto modificará el punto de inicio de la compuerta A) hasta que la compuerta A desaparezca el eco correspondiente a los espesores del estándar más grueso. (Figura 2-6).</dd>
+</dl>
+<figure id="figs-7"><img src="img/p140-b.png" alt="Pantalla del USN 60: lectura 0.996 in, GATE A START 0.800 in, RECORD S-REF2?" loading="lazy"></figure>
+<dl class="pasos">
+<dt>Paso 7:</dt><dd>Presionar seguido de la selección titulada RECORD. El valor en la función cambiará de S REF2? a OFF. El USN 60 calculará automáticamente la velocidad del material y el retardo del transductor.</dd>
+</dl>
+
+<span class="pag" id="pag-141" data-pag="141"></span>
+<figure id="figs-8"><img src="img/p141-a.png" alt="Pantalla del USN 60 tras la calibración: velocity 0.2349 in/uS, PROBE DELAY 0.7850 uS" loading="lazy"></figure>
+<h3 id="c5-v-2">2. Comprobación de los resultados de la calibración</h3>
+<p>El siguiente procedimiento de calibración, la velocidad acústica calculada y el retardo del transductor son mostrados. Para visualizar estos valores calculados:</p>
+<dl class="pasos">
+<dt>Paso 1:</dt><dd>Acceder al menú Autocal (localizado en el menú principal HOME) o submenú RANGE (localizado en el menú Básico).</dd>
+<dt>Paso 2:</dt><dd>El usuario podrá encontrar estas selecciones:
+<ul>
+<li>VELOCIDAD - Muestra la velocidad calculada después de la calibración.</li>
+<li>RETARDO DEL TRANSDUCTOR - Ajusta lo ya realizado como un resultado del procedimiento AUTOCAL. Esto representa el tiempo de retardo debido al viaje de onda de sonido a través de la membrana, o línea de retardo del transductor.</li>
+</ul></dd>
+</dl>
+
+
+</article>
+<nav class="paginacion" aria-label="Navegación entre capítulos"><a class="ant" href="capitulo-4.html">&larr; Capítulo 4: Consideraciones Prácticas</a><a class="sig" href="capitulo-6.html">Capítulo 6: Ejercicios Prácticos usando el USM 35 &rarr;</a></nav>
+</main>
+<button id="arriba" class="arriba" aria-label="Volver arriba" hidden>&uarr;</button>
+</body>
+</html>

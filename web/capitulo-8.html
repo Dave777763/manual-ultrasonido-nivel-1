@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capítulo 8: Tablas y Fórmulas · Manual de Ultrasonido Nivel I</title>
+<link rel="stylesheet" href="css/estilo.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script src="js/busqueda.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/lector.js" defer></script>
+</head>
+<body data-archivo="capitulo-8.html">
+<header class="barra">
+<button class="btn-menu" id="btn-menu" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+<a class="marca" href="index.html">Manual de Ultrasonido Nivel I</a>
+<button class="btn-escuchar" id="btn-escuchar" type="button" aria-pressed="false" title="Escuchar el contenido">&#128264; <span>Escuchar</span></button>
+<div class="buscador">
+<input type="search" id="q" placeholder="Buscar en el manual…" autocomplete="off" aria-label="Buscar">
+<div id="resultados" class="resultados" hidden></div>
+</div>
+</header>
+<aside class="lateral" id="lateral">
+<details class="caps" open><summary>Capítulos</summary><ul>
+<li><a href="index.html">Portada e índice</a></li>
+<li><a href="introduccion.html">Introducción</a></li>
+<li><a href="capitulo-1.html">Capítulo 1: Principios de Ultrasonido</a></li>
+<li><a href="capitulo-2.html">Capítulo 2: Introducción al Equipo Ultrasónico</a></li>
+<li><a href="capitulo-3.html">Capítulo 3: Técnicas de Inspección</a></li>
+<li><a href="capitulo-4.html">Capítulo 4: Consideraciones Prácticas</a></li>
+<li><a href="capitulo-5.html">Capítulo 5: Procedimientos de Calibración</a></li>
+<li><a href="capitulo-6.html">Capítulo 6: Ejercicios Prácticos usando el USM 35</a></li>
+<li><a href="capitulo-7.html">Capítulo 7: Códigos y Especificaciones</a></li>
+<li><a class="actual" href="capitulo-8.html">Capítulo 8: Tablas y Fórmulas</a></li>
+</ul></details>
+<div class="esquema-t">En esta página</div>
+<ul class="esquema" id="esquema">
+<li class="n1"><a href="#cap-8">Capítulo 8: Tablas y Fórmulas</a></li>
+<li class="n2"><a href="#c8-formulas">Fórmulas</a></li>
+<li class="n2"><a href="#c8-focalizacion">Focalización del haz ultrasónico</a></li>
+<li class="n2"><a href="#c8-haz-angular">Haz angular</a></li>
+<li class="n2"><a href="#c8-tuberia">Inspección en tubería</a></li>
+<li class="n2"><a href="#c8-propiedades">Propiedades Acústicas</a></li>
+</ul>
+</aside>
+<div class="velo" id="velo"></div>
+<main><article>
+<span class="pag" id="pag-183" data-pag="183"></span>
+<h1 id="cap-8">Capítulo 8: Tablas y Fórmulas</h1>
+<h2 id="c8-formulas">Fórmulas</h2>
+<ol class="formulas">
+<li><div class="formula">\[ \text{Longitud de onda (mm)} = \dfrac{\text{Velocidad (km/seg)}}{\text{Frecuencia (MHz)}} \]</div></li>
+<li><div class="formula">\[ \%\ \text{Energía reflejada} = \dfrac{(Z_2 - Z_1)^2}{(Z_2 + Z_1)^2} \times 100 \]</div></li>
+<li><div class="formula">\[ \%\ \text{Presión reflejada} = \dfrac{(Z_2 - Z_1)}{(Z_2 + Z_1)} \times 100 \]</div></li>
+<li><div class="formula">\[ \%\ \text{Presión transmitida} = \dfrac{4\, Z_2 Z_1}{(Z_2 + Z_1)} \times 100 \]</div>
+<p>Donde:</p>
+<ul class="donde"><li>\(Z_1\) = Impedancia acústica en el primer medio</li><li>\(Z_2\) = Impedancia acústica en el segundo medio</li></ul></li>
+<li><div class="formula">\[ \mathrm{dB} = 20 \log_{10} \dfrac{A_2}{A_1} \]</div>
+<p>Donde:</p>
+<ul class="donde"><li>\(A_2 / A_1\) = Relación de amplitudes</li><li>dB = Relación de amplitudes expresada en decibeles</li></ul></li>
+<span class="pag" id="pag-184" data-pag="184"></span>
+<li><div class="formula">\[ \text{Relación de amplitudes } (A_2 / A_1) = \text{antilog} \dfrac{\mathrm{dB}}{20} \]</div></li>
+<li><div class="formula">\[ \text{Ley de Snell:}\quad \dfrac{\operatorname{sen} \alpha}{\operatorname{sen} \theta} = \dfrac{V_1\ \text{(km/seg)}}{V_2\ \text{(km/seg)}} \]</div>
+<p>Donde:</p>
+<ul class="donde"><li>\(\alpha\) = Ángulo de incidencia</li><li>\(\theta\) = Ángulo de refracción</li></ul></li>
+<li><div class="formula">\[ \text{Campo cercano (mm)} = \dfrac{D^2\text{(mm)} \times f\text{(MHz)}}{4\,V\text{(km/seg)}} \]</div></li>
+<li><div class="formula">\[ \text{Divergencia del haz} = \operatorname{arcsen} \dfrac{1.22\, V\text{(km/seg)}}{D\text{(mm)} \times f\text{(MHz)}} \]</div></li>
+</ol>
+<h2 id="c8-focalizacion">Focalización del haz ultrasónico</h2>
+<ol class="formulas" start="10">
+<li><div class="formula">\[ F = R \left( \dfrac{n}{n-1} \right) \]</div></li>
+<li><div class="formula">\[ R = F \left( \dfrac{n-1}{n} \right) \]</div>
+<p>Donde:</p>
+<ul class="donde"><li>\(R\) = Radio de curvatura del lente</li><li>\(F\) = Longitud focal</li><li>\(n\) = Índice de refracción (relación) de velocidades</li></ul></li>
+</ol>
+<span class="pag" id="pag-185" data-pag="185"></span>
+<h2 id="c8-haz-angular">Haz angular</h2>
+<ol class="formulas" start="12">
+<li><div class="formula">\[ \text{Distancia de brinco (SD)} = 2e \times \tan \theta \]</div></li>
+<li><div class="formula">\[ \text{Longitud de pierna} = \dfrac{e}{\cos \theta} \]</div></li>
+<li><div class="formula">\[ \text{Trayectoria en "V"} = \dfrac{2e}{\cos \theta} \]</div></li>
+<li><div class="formula">\[ \text{Distancia superficial} = \text{Distancia angular} \times \operatorname{sen} \theta \]</div></li>
+<li><div class="formula">\[ \text{Profundidad en primera pierna} = \text{Distancia angular} \times \cos \theta \]</div></li>
+<li><div class="formula">\[ \text{Profundidad en segunda pierna} = 2e - (\text{Distancia angular} \times \cos \theta) \]</div></li>
+<li><div class="formula">\[ \text{Profundidad en tercera pierna} = (\text{Distancia angular} \times \cos \theta) - 2e \]</div></li>
+<li><div class="formula">\[ \text{Profundidad en cuarta pierna} = 4e - (\text{Distancia angular} \times \cos \theta) \]</div>
+<p>Donde:</p>
+<ul class="donde"><li>\(e\) = Espesor</li><li>\(\theta\) = Ángulo de refracción</li><li>Distancia angular = Distancia de recorrido del haz</li></ul></li>
+</ol>
+<span class="pag" id="pag-186" data-pag="186"></span>
+<h2 id="c8-tuberia">Inspección en tubería</h2>
+<ol class="formulas" start="20">
+<li><div class="formula">\[ e = \dfrac{D \times (1 - \operatorname{sen} \theta)}{2} \]</div></li>
+<li><div class="formula">\[ \operatorname{sen} \theta = 1 - \left[ \dfrac{2e}{D} \right] \]</div>
+<p>Donde:</p>
+<ul class="donde"><li>\(e\) = Espesor máximo de pared</li><li>\(\theta\) = Ángulo de refracción</li><li>\(D\) = Diámetro exterior del tubo</li></ul></li>
+</ol>
+<span class="pag" id="pag-187" data-pag="187"></span>
+<h2 id="c8-propiedades">Propiedades Acústicas</h2>
+<div class="tabla"><table id="tab-propiedades-acusticas">
+<caption>Propiedades Acústicas</caption>
+<thead>
+<tr><th rowspan="2">Material</th><th colspan="2">Velocidad Longitudinal</th><th colspan="2">Velocidad de Corte</th><th>Impedancia Acústica</th></tr>
+<tr><th>pulg/µseg</th><th>cm/µseg</th><th>pulg/µseg</th><th>cm/µseg</th><th>gr/cm²µseg</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Aceite de motor</th><td>0.069</td><td>0.174</td><td>—</td><td>—</td><td>0.151</td></tr>
+<tr><th scope="row">Acero 1020</th><td>0.232</td><td>0.589</td><td>0.128</td><td>0.324</td><td>4.541</td></tr>
+<tr><th scope="row">Acero 4340</th><td>0.280</td><td>0.585</td><td>0.128</td><td>0.324</td><td>4.563</td></tr>
+<tr><th scope="row">Acero 316</th><td>0.23</td><td>0.58</td><td>0.12</td><td>0.31</td><td>4.6</td></tr>
+<tr><th scope="row">Agua</th><td>0.058</td><td>0.148</td><td>—</td><td>—</td><td>0.148</td></tr>
+<tr><th scope="row">Aire</th><td>0.013</td><td>0.033</td><td>—</td><td>—</td><td>0.00003</td></tr>
+<tr><th scope="row">Aluminio</th><td>0.249</td><td>0.632</td><td>0.123</td><td>0.313</td><td>1.706</td></tr>
+<tr><th scope="row">Babbit</th><td>0.091</td><td>0.23</td><td>—</td><td>—</td><td>2.32</td></tr>
+<tr><th scope="row">Berilio</th><td>0.508</td><td>1.290</td><td>0.350</td><td>0.888</td><td>2.35</td></tr>
+<tr><th scope="row">Bronce</th><td>0.14</td><td>0.35</td><td>0.088</td><td>0.22</td><td>3.13</td></tr>
+<tr><th scope="row">Cobre</th><td>0.183</td><td>0.466</td><td>0.089</td><td>0.226</td><td>4.161</td></tr>
+<tr><th scope="row">Estaño</th><td>0.131</td><td>0.332</td><td>0.066</td><td>0.167</td><td>2.420</td></tr>
+<tr><th scope="row">Gasolina</th><td>0.049</td><td>0.13</td><td>—</td><td>—</td><td>0.10</td></tr>
+<tr><th scope="row">Glicerina</th><td>0.076</td><td>0.192</td><td>—</td><td>—</td><td>0.242</td></tr>
+<tr><th scope="row">Hierro</th><td>0.232</td><td>0.590</td><td>0.127</td><td>0.323</td><td>4.543</td></tr>
+<tr><th scope="row">Hierro (Gris)</th><td>0.19</td><td>0.48</td><td>0.095</td><td>0.24</td><td>3.74</td></tr>
+<tr><th scope="row">Hierro (Nodular)</th><td>0.22</td><td>0.56</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><th scope="row">Inconel</th><td>0.229</td><td>0.582</td><td>0.119</td><td>0.302</td><td>4.947</td></tr>
+<tr><th scope="row">Latón</th><td>0.174</td><td>0.443</td><td>0.083</td><td>0.212</td><td>3.730</td></tr>
+<tr><th scope="row">Lucita</th><td>0.106</td><td>0.268</td><td>0.050</td><td>0.126</td><td>0.316</td></tr>
+<tr><th scope="row">Magnesio</th><td>0.23</td><td>0.58</td><td>0.12</td><td>0.30</td><td>1.06</td></tr>
+<tr><th scope="row">Mercurio</th><td>0.057</td><td>0.145</td><td>—</td><td>—</td><td>1.966</td></tr>
+<tr><th scope="row">Molibdeno</th><td>0.246</td><td>0.625</td><td>0.132</td><td>0.335</td><td>6.375</td></tr>
+<tr><th scope="row">Monel</th><td>0.21</td><td>0.54</td><td>0.11</td><td>0.27</td><td>4.76</td></tr>
+<tr><th scope="row">Níquel</th><td>0.222</td><td>0.563</td><td>0.117</td><td>0.296</td><td>4.999</td></tr>
+<tr><th scope="row">Oro</th><td>0.128</td><td>0.324</td><td>0.047</td><td>0.120</td><td>6.260</td></tr>
+<tr><th scope="row">Perspex</th><td>0.107</td><td>0.273</td><td>0.056</td><td>0.143</td><td>0.322</td></tr>
+<tr><th scope="row">Plata</th><td>0.142</td><td>0.360</td><td>0.063</td><td>0.159</td><td>3.776</td></tr>
+<tr><th scope="row">Platino</th><td>0.156</td><td>0.396</td><td>0.066</td><td>0.167</td><td>8.474</td></tr>
+<tr><th scope="row">Plexiglass</th><td>0.11</td><td>0.28</td><td>0.043</td><td>0.11</td><td>0.35</td></tr>
+<tr><th scope="row">Plomo</th><td>0.085</td><td>0.216</td><td>0.028</td><td>0.07</td><td>2.449</td></tr>
+<tr><th scope="row">Poliamida (Nylon)</th><td>0.102</td><td>0.260</td><td>0.047</td><td>0.120</td><td>0.310</td></tr>
+<tr><th scope="row">Poliestireno</th><td>0.092</td><td>0.234</td><td>—</td><td>—</td><td>0.247</td></tr>
+<tr><th scope="row">Polietileno</th><td>0.11</td><td>0.27</td><td>—</td><td>—</td><td>0.23</td></tr>
+<tr><th scope="row">PVC</th><td>0.094</td><td>0.2395</td><td>0.042</td><td>0.106</td><td>0.335</td></tr>
+<tr><th scope="row">Titanio</th><td>0.240</td><td>0.610</td><td>0.123</td><td>0.312</td><td>2.769</td></tr>
+<tr><th scope="row">Tungsteno</th><td>0.204</td><td>0.518</td><td>0.113</td><td>0.287</td><td>9.972</td></tr>
+<tr><th scope="row">Uranio</th><td>0.133</td><td>0.337</td><td>0.078</td><td>0.198</td><td>6.302</td></tr>
+<tr><th scope="row">Vidrio</th><td>0.22</td><td>0.57</td><td>0.14</td><td>0.35</td><td>1.45</td></tr>
+<tr><th scope="row">Zinc</th><td>0.164</td><td>0.417</td><td>0.095</td><td>0.241</td><td>2.961</td></tr>
+<tr><th scope="row">Zirconio</th><td>0.183</td><td>0.465</td><td>0.089</td><td>0.225</td><td>3.01</td></tr>
+</tbody>
+</table></div>
+
+</article>
+<nav class="paginacion" aria-label="Navegación entre capítulos"><a class="ant" href="capitulo-7.html">&larr; Capítulo 7: Códigos y Especificaciones</a><span></span></nav>
+</main>
+<button id="arriba" class="arriba" aria-label="Volver arriba" hidden>&uarr;</button>
+</body>
+</html>

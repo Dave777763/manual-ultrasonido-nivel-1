@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de Ultrasonido Nivel I · Manual de Ultrasonido Nivel I</title>
+<link rel="stylesheet" href="css/estilo.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script src="js/busqueda.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/lector.js" defer></script>
+</head>
+<body data-archivo="index.html">
+<header class="barra">
+<button class="btn-menu" id="btn-menu" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+<a class="marca" href="index.html">Manual de Ultrasonido Nivel I</a>
+<button class="btn-escuchar" id="btn-escuchar" type="button" aria-pressed="false" title="Escuchar el contenido">&#128264; <span>Escuchar</span></button>
+<div class="buscador">
+<input type="search" id="q" placeholder="Buscar en el manual…" autocomplete="off" aria-label="Buscar">
+<div id="resultados" class="resultados" hidden></div>
+</div>
+</header>
+<aside class="lateral" id="lateral">
+<details class="caps" open><summary>Capítulos</summary><ul>
+<li><a class="actual" href="index.html">Portada e índice</a></li>
+<li><a href="introduccion.html">Introducción</a></li>
+<li><a href="capitulo-1.html">Capítulo 1: Principios de Ultrasonido</a></li>
+<li><a href="capitulo-2.html">Capítulo 2: Introducción al Equipo Ultrasónico</a></li>
+<li><a href="capitulo-3.html">Capítulo 3: Técnicas de Inspección</a></li>
+<li><a href="capitulo-4.html">Capítulo 4: Consideraciones Prácticas</a></li>
+<li><a href="capitulo-5.html">Capítulo 5: Procedimientos de Calibración</a></li>
+<li><a href="capitulo-6.html">Capítulo 6: Ejercicios Prácticos usando el USM 35</a></li>
+<li><a href="capitulo-7.html">Capítulo 7: Códigos y Especificaciones</a></li>
+<li><a href="capitulo-8.html">Capítulo 8: Tablas y Fórmulas</a></li>
+</ul></details>
+<div class="esquema-t">En esta página</div>
+<ul class="esquema" id="esquema">
+<li class="n1"><a href="#indice">Índice</a></li>
+<li class="n1"><a href="#lista-figuras">Lista de figuras</a></li>
+<li class="n2"><a href="#lista-figuras-capitulo-1">Capítulo 1: Principios de Ultrasonido</a></li>
+<li class="n2"><a href="#lista-figuras-capitulo-2">Capítulo 2: Introducción al Equipo Ultrasónico</a></li>
+<li class="n2"><a href="#lista-figuras-capitulo-3">Capítulo 3: Técnicas de Inspección</a></li>
+<li class="n2"><a href="#lista-figuras-capitulo-4">Capítulo 4: Consideraciones Prácticas</a></li>
+<li class="n2"><a href="#lista-figuras-capitulo-5">Capítulo 5: Procedimientos de Calibración</a></li>
+<li class="n2"><a href="#lista-figuras-capitulo-6">Capítulo 6: Ejercicios Prácticos usando el USM 35</a></li>
+<li class="n1"><a href="#lista-tablas">Lista de tablas</a></li>
+<li class="n2"><a href="#lista-tablas-introduccion">Introducción</a></li>
+<li class="n2"><a href="#lista-tablas-capitulo-1">Capítulo 1: Principios de Ultrasonido</a></li>
+<li class="n2"><a href="#lista-tablas-capitulo-2">Capítulo 2: Introducción al Equipo Ultrasónico</a></li>
+<li class="n2"><a href="#lista-tablas-capitulo-3">Capítulo 3: Técnicas de Inspección</a></li>
+<li class="n2"><a href="#lista-tablas-capitulo-4">Capítulo 4: Consideraciones Prácticas</a></li>
+<li class="n2"><a href="#lista-tablas-capitulo-8">Capítulo 8: Tablas y Fórmulas</a></li>
+</ul>
+</aside>
+<div class="velo" id="velo"></div>
+<main><article>
+<span class="pag" id="pag-1" data-pag="1"></span>
+<figure class="portada" id="portada"><img src="img/p001-portada.png" alt="Portada: Ultrasonido Industrial Nivel I. Fórmulas, Gráficas, Códigos y Ejemplos. Manual de Instrucción. Parte No. 123-456-300, Rev. 18.06.2014">
+<figcaption>Portada del manual</figcaption></figure>
+<p class="portada-texto"><b>Ultrasonido Industrial Nivel I</b><br>Fórmulas, Gráficas, Códigos y Ejemplos<br>Manual de Instrucción<br>Parte No. 123-456-300<br>Rev. 18.06.2014</p>
+<h1 id="indice">Índice</h1>
+<nav id="indice-original">
+<span class="pag" id="pag-2" data-pag="2"></span>
+<p class="ind-cap"><span class="ind-n"></span> <a href="introduccion.html#pag-6">Introducción</a> <a class="ind-pag" href="introduccion.html#pag-6">6</a></p>
+<p class="ind-sec"><span class="ind-n">i.</span> <a href="introduccion.html#pag-6">¿Qué son las pruebas no destructivas?</a> <a class="ind-pag" href="introduccion.html#pag-6">6</a></p>
+<p class="ind-sec"><span class="ind-n">ii.</span> <a href="introduccion.html#pag-6">Antecedentes históricos</a> <a class="ind-pag" href="introduccion.html#pag-6">6</a></p>
+<p class="ind-sec"><span class="ind-n">iii.</span> <a href="introduccion.html#pag-6">Falla de materiales</a> <a class="ind-pag" href="introduccion.html#pag-6">6</a></p>
+<p class="ind-sec"><span class="ind-n">iv.</span> <a href="introduccion.html#pag-9">Clasificación de las Pruebas no-destructivas</a> <a class="ind-pag" href="introduccion.html#pag-9">9</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="introduccion.html#pag-9">Pruebas no-destructivas superficiales</a> <a class="ind-pag" href="introduccion.html#pag-9">9</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="introduccion.html#pag-10">Pruebas no-destructivas volumétricas</a> <a class="ind-pag" href="introduccion.html#pag-10">10</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="introduccion.html#pag-10">Pruebas no-destructivas de hermeticidad</a> <a class="ind-pag" href="introduccion.html#pag-10">10</a></p>
+<p class="ind-sec"><span class="ind-n">v.</span> <a href="introduccion.html#pag-10">Razones para el uso de PND</a> <a class="ind-pag" href="introduccion.html#pag-10">10</a></p>
+<p class="ind-sec"><span class="ind-n">vi.</span> <a href="introduccion.html#pag-11">Factores para la selección de PND</a> <a class="ind-pag" href="introduccion.html#pag-11">11</a></p>
+<p class="ind-sec"><span class="ind-n">vii.</span> <a href="introduccion.html#pag-11">Calificación y certificación del personal de PND</a> <a class="ind-pag" href="introduccion.html#pag-11">11</a></p>
+<p class="ind-cap"><span class="ind-n"></span> <a href="capitulo-1.html#pag-16">Capítulo Uno: Principios de Ultrasonido</a> <a class="ind-pag" href="capitulo-1.html#pag-16">16</a></p>
+<p class="ind-sec"><span class="ind-n">i.</span> <a href="capitulo-1.html#pag-16">Principios de Ultrasonido</a> <a class="ind-pag" href="capitulo-1.html#pag-16">16</a></p>
+<p class="ind-sec"><span class="ind-n">ii.</span> <a href="capitulo-1.html#pag-17">Inspección por Ultrasonido</a> <a class="ind-pag" href="capitulo-1.html#pag-17">17</a></p>
+<p class="ind-sec"><span class="ind-n">iii.</span> <a href="capitulo-1.html#pag-20">Onda Ultrasónica</a> <a class="ind-pag" href="capitulo-1.html#pag-20">20</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-1.html#pag-21">Ciclo</a> <a class="ind-pag" href="capitulo-1.html#pag-21">21</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-1.html#pag-21">Longitud de Onda</a> <a class="ind-pag" href="capitulo-1.html#pag-21">21</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="capitulo-1.html#pag-21">Frecuencia</a> <a class="ind-pag" href="capitulo-1.html#pag-21">21</a></p>
+<p class="ind-sub"><span class="ind-n">4.</span> <a href="capitulo-1.html#pag-22">Velocidad acústica</a> <a class="ind-pag" href="capitulo-1.html#pag-22">22</a></p>
+<p class="ind-sec"><span class="ind-n">iv.</span> <a href="capitulo-1.html#pag-23">Modos de onda</a> <a class="ind-pag" href="capitulo-1.html#pag-23">23</a></p>
+<p class="ind-sec"><span class="ind-n">v.</span> <a href="capitulo-1.html#pag-27">Generación de Vibraciones Ultrasónicas</a> <a class="ind-pag" href="capitulo-1.html#pag-27">27</a></p>
+<p class="ind-sec"><span class="ind-n">vi.</span> <a href="capitulo-1.html#pag-38">Características de Propagación de la Onda Ultrasónica</a> <a class="ind-pag" href="capitulo-1.html#pag-38">38</a></p>
+<p class="ind-cap"><span class="ind-n"></span> <a href="capitulo-2.html#pag-54">Capítulo dos: Introducción al Equipo Ultrasónico</a> <a class="ind-pag" href="capitulo-2.html#pag-54">54</a></p>
+<p class="ind-sec"><span class="ind-n">i.</span> <a href="capitulo-2.html#pag-54">Instrumentos ultrasónicos</a> <a class="ind-pag" href="capitulo-2.html#pag-54">54</a></p>
+<p class="ind-sec"><span class="ind-n">ii.</span> <a href="capitulo-2.html#pag-54">Instrumentos ultrasónicos medidores de espesores</a> <a class="ind-pag" href="capitulo-2.html#pag-54">54</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-2.html#pag-54">Principios de la medición de espesores de pared por ultrasonido</a> <a class="ind-pag" href="capitulo-2.html#pag-54">54</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-2.html#pag-55">Métodos para la medición de espesores de pared por ultrasonido</a> <a class="ind-pag" href="capitulo-2.html#pag-55">55</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="capitulo-2.html#pag-59">Límites de la medición de espesores por ultrasonido</a> <a class="ind-pag" href="capitulo-2.html#pag-59">59</a></p>
+<p class="ind-sub"><span class="ind-n">4.</span> <a href="capitulo-2.html#pag-60">Medición de espesores de pared por ultrasonido</a> <a class="ind-pag" href="capitulo-2.html#pag-60">60</a></p>
+<p class="ind-sub"><span class="ind-n">5.</span> <a href="capitulo-2.html#pag-60">Influencia del material inspeccionado</a> <a class="ind-pag" href="capitulo-2.html#pag-60">60</a></p>
+<p class="ind-sub"><span class="ind-n">6.</span> <a href="capitulo-2.html#pag-61">Influencia de las modificaciones en la temperatura</a> <a class="ind-pag" href="capitulo-2.html#pag-61">61</a></p>
+<p class="ind-sub"><span class="ind-n">7.</span> <a href="capitulo-2.html#pag-61">Medición del espesor de pared residual o remanente</a> <a class="ind-pag" href="capitulo-2.html#pag-61">61</a></p>
+<p class="ind-sub"><span class="ind-n">8.</span> <a href="capitulo-2.html#pag-61">Aplicación del acoplante</a> <a class="ind-pag" href="capitulo-2.html#pag-61">61</a></p>
+<p class="ind-sub"><span class="ind-n">9.</span> <a href="capitulo-2.html#pag-61">Selección del palpador</a> <a class="ind-pag" href="capitulo-2.html#pag-61">61</a></p>
+<span class="pag" id="pag-3" data-pag="3"></span>
+<p class="ind-subsub"><span class="ind-n">a)</span> <a href="capitulo-2.html#pag-63">Duplicando las lecturas de la medición</a> <a class="ind-pag" href="capitulo-2.html#pag-63">63</a></p>
+<p class="ind-subsub"><span class="ind-n">b)</span> <a href="capitulo-2.html#pag-63">Precisión de la medición</a> <a class="ind-pag" href="capitulo-2.html#pag-63">63</a></p>
+<p class="ind-subsub"><span class="ind-n">c)</span> <a href="capitulo-2.html#pag-63">Corrección de la trayectoria en “V”</a> <a class="ind-pag" href="capitulo-2.html#pag-63">63</a></p>
+<p class="ind-subsub"><span class="ind-n">d)</span> <a href="capitulo-2.html#pag-64">Ajuste del cero (retardo) del palpador</a> <a class="ind-pag" href="capitulo-2.html#pag-64">64</a></p>
+<p class="ind-sub"><span class="ind-n">10.</span> <a href="capitulo-2.html#pag-65">Información de aplicación</a> <a class="ind-pag" href="capitulo-2.html#pag-65">65</a></p>
+<p class="ind-sub"><span class="ind-n">11.</span> <a href="capitulo-2.html#pag-67">Descripción de controles y funciones de un instrumento ultrasónico medidor de espesores</a> <a class="ind-pag" href="capitulo-2.html#pag-67">67</a></p>
+<p class="ind-subsub"><span class="ind-n">a)</span> <a href="capitulo-2.html#pag-67">Revisión del funcionamiento de un medidor de espesores ultrasónico</a> <a class="ind-pag" href="capitulo-2.html#pag-67">67</a></p>
+<p class="ind-subsub"><span class="ind-n">b)</span> <a href="capitulo-2.html#pag-68">Características especiales del DMS 2</a> <a class="ind-pag" href="capitulo-2.html#pag-68">68</a></p>
+<p class="ind-subsub"><span class="ind-n">c)</span> <a href="capitulo-2.html#pag-69">Controles para la operación del DMS 2</a> <a class="ind-pag" href="capitulo-2.html#pag-69">69</a></p>
+<p class="ind-sec"><span class="ind-n">iii.</span> <a href="capitulo-2.html#pag-74">Instrumentos ultrasónicos detectores de fallas</a> <a class="ind-pag" href="capitulo-2.html#pag-74">74</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-2.html#pag-75">Descripción de circuitos</a> <a class="ind-pag" href="capitulo-2.html#pag-75">75</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-2.html#pag-78">Revisión del funcionamiento y descripción de controles del detector de fallas ultrasónico modelo USM 35</a> <a class="ind-pag" href="capitulo-2.html#pag-78">78</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="capitulo-2.html#pag-90">Revisión del funcionamiento y descripción de controles del detector de fallas ultrasónico modelo USN 60</a> <a class="ind-pag" href="capitulo-2.html#pag-90">90</a></p>
+<p class="ind-cap"><span class="ind-n"></span> <a href="capitulo-3.html#pag-101">Capítulo tres: Técnicas de Inspección</a> <a class="ind-pag" href="capitulo-3.html#pag-101">101</a></p>
+<p class="ind-sec"><span class="ind-n">i.</span> <a href="capitulo-3.html#pag-101">Acoplante</a> <a class="ind-pag" href="capitulo-3.html#pag-101">101</a></p>
+<p class="ind-sec"><span class="ind-n">ii.</span> <a href="capitulo-3.html#pag-102">Métodos y técnicas de inspección</a> <a class="ind-pag" href="capitulo-3.html#pag-102">102</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> Métodos de acoplamiento <span class="ind-pag"></span></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-3.html#pag-104">Técnicas de inspección</a> <a class="ind-pag" href="capitulo-3.html#pag-104">104</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="capitulo-3.html#pag-106">Métodos de presentación de información</a> <a class="ind-pag" href="capitulo-3.html#pag-106">106</a></p>
+<p class="ind-sec"><span class="ind-n">iii.</span> <a href="capitulo-3.html#pag-109">Detección de discontinuidades</a> <a class="ind-pag" href="capitulo-3.html#pag-109">109</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-3.html#pag-109">Detectabilidad</a> <a class="ind-pag" href="capitulo-3.html#pag-109">109</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-3.html#pag-112">Sensibilidad</a> <a class="ind-pag" href="capitulo-3.html#pag-112">112</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="capitulo-3.html#pag-113">Resolución</a> <a class="ind-pag" href="capitulo-3.html#pag-113">113</a></p>
+<p class="ind-sec"><span class="ind-n">iv.</span> <a href="capitulo-3.html#pag-113">Calibración del instrumento ultrasónico</a> <a class="ind-pag" href="capitulo-3.html#pag-113">113</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-3.html#pag-114">Ajuste de la distancia de barrido y del rango</a> <a class="ind-pag" href="capitulo-3.html#pag-114">114</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-3.html#pag-114">Ajuste de ganancia</a> <a class="ind-pag" href="capitulo-3.html#pag-114">114</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="capitulo-3.html#pag-114">Influencia de disturbios</a> <a class="ind-pag" href="capitulo-3.html#pag-114">114</a></p>
+<p class="ind-sub"><span class="ind-n">4.</span> <a href="capitulo-3.html#pag-115">Reflectores de referencia</a> <a class="ind-pag" href="capitulo-3.html#pag-115">115</a></p>
+<p class="ind-sub"><span class="ind-n">5.</span> <a href="capitulo-3.html#pag-116">Bloques de patrón</a> <a class="ind-pag" href="capitulo-3.html#pag-116">116</a></p>
+<p class="ind-cap"><span class="ind-n"></span> <a href="capitulo-4.html#pag-119">Capítulo cuatro: Consideraciones Prácticas.</a> <a class="ind-pag" href="capitulo-4.html#pag-119">119</a></p>
+<p class="ind-sec"><span class="ind-n">i.</span> <a href="capitulo-4.html#pag-120">Métodos de inspección</a> <a class="ind-pag" href="capitulo-4.html#pag-120">120</a></p>
+<span class="pag" id="pag-4" data-pag="4"></span>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-4.html#pag-120">Contacto</a> <a class="ind-pag" href="capitulo-4.html#pag-120">120</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-4.html#pag-120">Inmersión</a> <a class="ind-pag" href="capitulo-4.html#pag-120">120</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="capitulo-4.html#pag-120">Ventajas y desventajas de los métodos de inspección</a> <a class="ind-pag" href="capitulo-4.html#pag-120">120</a></p>
+<p class="ind-sec"><span class="ind-n">ii.</span> <a href="capitulo-4.html#pag-121">Ensayos con incidencia normal</a> <a class="ind-pag" href="capitulo-4.html#pag-121">121</a></p>
+<p class="ind-sec"><span class="ind-n">iii.</span> <a href="capitulo-4.html#pag-121">Técnicos de inspección por contacto</a> <a class="ind-pag" href="capitulo-4.html#pag-121">121</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-4.html#pag-121">Técnica con haz recto</a> <a class="ind-pag" href="capitulo-4.html#pag-121">121</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-4.html#pag-121">Técnica con haz angular</a> <a class="ind-pag" href="capitulo-4.html#pag-121">121</a></p>
+<p class="ind-subsub"><span class="ind-n">a)</span> <a href="capitulo-4.html#pag-122">Inspección de soldadura por ultrasonido</a> <a class="ind-pag" href="capitulo-4.html#pag-122">122</a></p>
+<p class="ind-subsub"><span class="ind-n">b)</span> <a href="capitulo-4.html#pag-124">Determinando la posición de una discontinuidad detectada con haz angular</a> <a class="ind-pag" href="capitulo-4.html#pag-124">124</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="capitulo-4.html#pag-125">Técnica con onda superficial</a> <a class="ind-pag" href="capitulo-4.html#pag-125">125</a></p>
+<p class="ind-sub"><span class="ind-n">4.</span> <a href="capitulo-4.html#pag-126">Técnica con transductores duales</a> <a class="ind-pag" href="capitulo-4.html#pag-126">126</a></p>
+<p class="ind-sub"><span class="ind-n">5.</span> <a href="capitulo-4.html#pag-126">Técnica con transductores con línea de retardo</a> <a class="ind-pag" href="capitulo-4.html#pag-126">126</a></p>
+<p class="ind-sec"><span class="ind-n">iv.</span> <a href="capitulo-4.html#pag-126">Interpretación de la señal</a> <a class="ind-pag" href="capitulo-4.html#pag-126">126</a></p>
+<p class="ind-sec"><span class="ind-n">v.</span> <a href="capitulo-4.html#pag-127">Evaluación de discontinuidades</a> <a class="ind-pag" href="capitulo-4.html#pag-127">127</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-4.html#pag-128">Métodos de evaluación</a> <a class="ind-pag" href="capitulo-4.html#pag-128">128</a></p>
+<p class="ind-subsub"><span class="ind-n">a)</span> <a href="capitulo-4.html#pag-128">Método de evaluación por comparación con reflectores de referencia o de discontinuidades menores</a> <a class="ind-pag" href="capitulo-4.html#pag-128">128</a></p>
+<p class="ind-subsub"><span class="ind-n">b)</span> <a href="capitulo-4.html#pag-131">Método de evaluación por caída de amplitud o de discontinuidades Mayores</a> <a class="ind-pag" href="capitulo-4.html#pag-131">131</a></p>
+<p class="ind-cap"><span class="ind-n"></span> <a href="capitulo-5.html#pag-132">Capítulo cinco: Procedimientos de Calibración</a> <a class="ind-pag" href="capitulo-5.html#pag-132">132</a></p>
+<p class="ind-sec"><span class="ind-n">i.</span> <a href="capitulo-5.html#pag-132">USM 35X Ajuste Inicial</a> <a class="ind-pag" href="capitulo-5.html#pag-132">132</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-5.html#pag-133">Calibrando el rango de la pantalla</a> <a class="ind-pag" href="capitulo-5.html#pag-133">133</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-5.html#pag-133">Seleccionando el punto de medición</a> <a class="ind-pag" href="capitulo-5.html#pag-133">133</a></p>
+<p class="ind-sec"><span class="ind-n">ii.</span> <a href="capitulo-5.html#pag-133">Calibración con transductores de haz recto y de haz angular</a> <a class="ind-pag" href="capitulo-5.html#pag-133">133</a></p>
+<p class="ind-sec"><span class="ind-n">iii.</span> <a href="capitulo-5.html#pag-136">Calibración con transductor de doble elemento, dual (TR)</a> <a class="ind-pag" href="capitulo-5.html#pag-136">136</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-5.html#pag-137">Error en la trayectoria en V</a> <a class="ind-pag" href="capitulo-5.html#pag-137">137</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-5.html#pag-137">Velocidad del material más alta</a> <a class="ind-pag" href="capitulo-5.html#pag-137">137</a></p>
+<p class="ind-sec"><span class="ind-n">iv.</span> <a href="capitulo-5.html#pag-138">USN 60 Ajuste Inicial</a> <a class="ind-pag" href="capitulo-5.html#pag-138">138</a></p>
+<p class="ind-sec"><span class="ind-n">v.</span> <a href="capitulo-5.html#pag-139">Calibrando el equipo para transductores de haz recto y de haz angular</a> <a class="ind-pag" href="capitulo-5.html#pag-139">139</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-5.html#pag-139">Uso de AUTOCAL para calibrar el equipo</a> <a class="ind-pag" href="capitulo-5.html#pag-139">139</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-5.html#pag-141">Comprobación de los resultados de la calibración</a> <a class="ind-pag" href="capitulo-5.html#pag-141">141</a></p>
+<span class="pag" id="pag-5" data-pag="5"></span>
+<p class="ind-cap"><span class="ind-n"></span> <a href="capitulo-6.html#pag-142">Capítulo seis: Ejercicios prácticos usando el USM 35</a> <a class="ind-pag" href="capitulo-6.html#pag-142">142</a></p>
+<p class="ind-sec"><span class="ind-n">i.</span> <a href="capitulo-6.html#pag-142">Práctica No. 1</a> <a class="ind-pag" href="capitulo-6.html#pag-142">142</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-6.html#pag-142">Objetivo</a> <a class="ind-pag" href="capitulo-6.html#pag-142">142</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-6.html#pag-142">Introducción</a> <a class="ind-pag" href="capitulo-6.html#pag-142">142</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="capitulo-6.html#pag-142">Alcance</a> <a class="ind-pag" href="capitulo-6.html#pag-142">142</a></p>
+<p class="ind-sub"><span class="ind-n">4.</span> <a href="capitulo-6.html#pag-142">Documentos de referencia</a> <a class="ind-pag" href="capitulo-6.html#pag-142">142</a></p>
+<p class="ind-sub"><span class="ind-n">5.</span> <a href="capitulo-6.html#pag-142">Equipo</a> <a class="ind-pag" href="capitulo-6.html#pag-142">142</a></p>
+<p class="ind-sub"><span class="ind-n">6.</span> <a href="capitulo-6.html#pag-143">Ajustes previos</a> <a class="ind-pag" href="capitulo-6.html#pag-143">143</a></p>
+<p class="ind-sub"><span class="ind-n">7.</span> <a href="capitulo-6.html#pag-145">Calibración en distancia (de la escala horizontal) en forma manual</a> <a class="ind-pag" href="capitulo-6.html#pag-145">145</a></p>
+<p class="ind-sub"><span class="ind-n">8.</span> <a href="capitulo-6.html#pag-147">Calibración en distancia (de la escala horizontal) en forma automática</a> <a class="ind-pag" href="capitulo-6.html#pag-147">147</a></p>
+<p class="ind-sub"><span class="ind-n">9.</span> <a href="capitulo-6.html#pag-149">Ajuste de sensibilidad</a> <a class="ind-pag" href="capitulo-6.html#pag-149">149</a></p>
+<p class="ind-sub"><span class="ind-n">10.</span> <a href="capitulo-6.html#pag-150">Verificación del poder de resolución</a> <a class="ind-pag" href="capitulo-6.html#pag-150">150</a></p>
+<p class="ind-sub"><span class="ind-n">11.</span> <a href="capitulo-6.html#pag-151">Práctica de inspección</a> <a class="ind-pag" href="capitulo-6.html#pag-151">151</a></p>
+<p class="ind-sec"><span class="ind-n">ii.</span> <a href="capitulo-6.html#pag-151">Práctica No. 2</a> <a class="ind-pag" href="capitulo-6.html#pag-151">151</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-6.html#pag-151">Objetivo</a> <a class="ind-pag" href="capitulo-6.html#pag-151">151</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-6.html#pag-151">Introducción</a> <a class="ind-pag" href="capitulo-6.html#pag-151">151</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="capitulo-6.html#pag-151">Alcance</a> <a class="ind-pag" href="capitulo-6.html#pag-151">151</a></p>
+<p class="ind-sub"><span class="ind-n">4.</span> <a href="capitulo-6.html#pag-151">Documentos de referencia</a> <a class="ind-pag" href="capitulo-6.html#pag-151">151</a></p>
+<p class="ind-sub"><span class="ind-n">5.</span> <a href="capitulo-6.html#pag-151">Equipo</a> <a class="ind-pag" href="capitulo-6.html#pag-151">151</a></p>
+<p class="ind-sub"><span class="ind-n">6.</span> <a href="capitulo-6.html#pag-152">Ajustes previos</a> <a class="ind-pag" href="capitulo-6.html#pag-152">152</a></p>
+<p class="ind-sub"><span class="ind-n">7.</span> <a href="capitulo-6.html#pag-154">Calibración en distancia (de la escala horizontal) en forma manual</a> <a class="ind-pag" href="capitulo-6.html#pag-154">154</a></p>
+<p class="ind-sub"><span class="ind-n">8.</span> <a href="capitulo-6.html#pag-156">Calibración en distancia (de la escala horizontal) en forma automática</a> <a class="ind-pag" href="capitulo-6.html#pag-156">156</a></p>
+<p class="ind-sub"><span class="ind-n">9.</span> <a href="capitulo-6.html#pag-158">Práctica de inspección</a> <a class="ind-pag" href="capitulo-6.html#pag-158">158</a></p>
+<p class="ind-sec"><span class="ind-n">iii.</span> <a href="capitulo-6.html#pag-158">Práctica No. 3</a> <a class="ind-pag" href="capitulo-6.html#pag-158">158</a></p>
+<p class="ind-sub"><span class="ind-n">1.</span> <a href="capitulo-6.html#pag-158">Objetivo</a> <a class="ind-pag" href="capitulo-6.html#pag-158">158</a></p>
+<p class="ind-sub"><span class="ind-n">2.</span> <a href="capitulo-6.html#pag-159">Introducción</a> <a class="ind-pag" href="capitulo-6.html#pag-159">159</a></p>
+<p class="ind-sub"><span class="ind-n">3.</span> <a href="capitulo-6.html#pag-159">Alcance</a> <a class="ind-pag" href="capitulo-6.html#pag-159">159</a></p>
+<p class="ind-sub"><span class="ind-n">4.</span> <a href="capitulo-6.html#pag-159">Documentos de referencia</a> <a class="ind-pag" href="capitulo-6.html#pag-159">159</a></p>
+<p class="ind-sub"><span class="ind-n">5.</span> <a href="capitulo-6.html#pag-159">Equipo</a> <a class="ind-pag" href="capitulo-6.html#pag-159">159</a></p>
+<p class="ind-sub"><span class="ind-n">6.</span> <a href="capitulo-6.html#pag-160">Ajustes previos</a> <a class="ind-pag" href="capitulo-6.html#pag-160">160</a></p>
+<p class="ind-sub"><span class="ind-n">7.</span> <a href="capitulo-6.html#pag-162">Calibración empleando el bloque IIW tipo 1</a> <a class="ind-pag" href="capitulo-6.html#pag-162">162</a></p>
+<p class="ind-sub"><span class="ind-n">8.</span> <a href="capitulo-6.html#pag-168">Calibración empleando el bloque IIW tipo 2 modificado</a> <a class="ind-pag" href="capitulo-6.html#pag-168">168</a></p>
+<p class="ind-sub"><span class="ind-n">9.</span> <a href="capitulo-6.html#pag-169">Calibración empleando el bloque AWS tipo DSC</a> <a class="ind-pag" href="capitulo-6.html#pag-169">169</a></p>
+<p class="ind-sub"><span class="ind-n">10.</span> <a href="capitulo-6.html#pag-175">Calibración empleando un bloque de prueba 2 y similar</a> <a class="ind-pag" href="capitulo-6.html#pag-175">175</a></p>
+<p class="ind-cap"><span class="ind-n"></span> <a href="capitulo-7.html#pag-182">Capítulo siete: Códigos y especificaciones</a> <a class="ind-pag" href="capitulo-7.html#pag-182">182</a></p>
+<p class="ind-cap"><span class="ind-n"></span> <a href="capitulo-8.html#pag-183">Capítulo ocho: Tablas y Fórmulas</a> <a class="ind-pag" href="capitulo-8.html#pag-183">183</a></p>
+</nav>
+
+<h1 id="lista-figuras">Lista de figuras</h1>
+<h2 id="lista-figuras-capitulo-1">Capítulo 1: Principios de Ultrasonido</h2>
+<ul class="lista-ref">
+<li><a href="capitulo-1.html#fig-1">Figura No. 1: Modelo de Cuerpo Elástico</a></li>
+<li><a href="capitulo-1.html#fig-2">Figura No. 2: Ondas Acústicas</a></li>
+<li><a href="capitulo-1.html#fig-3">Figura No. 3: Sistema de Inspección Ultrasónica</a></li>
+<li><a href="capitulo-1.html#fig-4">Figura No. 4: Ciclo de Vibración</a></li>
+<li><a href="capitulo-1.html#fig-5">Figura No. 5: Diferentes frecuencias</a></li>
+<li><a href="capitulo-1.html#fig-6">Figura No. 6: Partículas en los estados de la materia</a></li>
+<li><a href="capitulo-1.html#fig-7">Figura No. 7: Onda Longitudinal</a></li>
+<li><a href="capitulo-1.html#fig-8">Figura No. 8: Haz Recto</a></li>
+<li><a href="capitulo-1.html#fig-9">Figura No. 9: Onda de Corte</a></li>
+<li><a href="capitulo-1.html#fig-10">Figura No. 10: Haz Angular</a></li>
+<li><a href="capitulo-1.html#fig-11">Figura No. 11: Onda Superficial</a></li>
+<li><a href="capitulo-1.html#fig-12">Figura No. 12: Onda Superficial</a></li>
+<li><a href="capitulo-1.html#fig-13">Figura No. 13: (a) Onda de Lamb Simétrica; (b) Onda de Lamb Asimétrica</a></li>
+<li><a href="capitulo-1.html#fig-14">Figura No. 14: Transductor Ultrasónico</a></li>
+<li><a href="capitulo-1.html#fig-15">Figura No. 15: Efecto Piezoeléctrico</a></li>
+<li><a href="capitulo-1.html#fig-16">Figura No. 16: Transductores de haz recto de contacto</a></li>
+<li><a href="capitulo-1.html#fig-17">Figura No. 17: Transductores de haz angular de contacto</a></li>
+<li><a href="capitulo-1.html#fig-18">Figura No. 18: Transductor de doble cristal</a></li>
+<li><a href="capitulo-1.html#fig-19">Figura No. 19: Transductor dual</a></li>
+<li><a href="capitulo-1.html#fig-20">Figura No. 20: Transductores de inmersión</a></li>
+<li><a href="capitulo-1.html#fig-21">Figura No. 21: Ancho de banda de transductores</a></li>
+<li><a href="capitulo-1.html#fig-22-23">Figuras Nos. 22 y 23: Reflexión</a></li>
+<li><a href="capitulo-1.html#fig-24">Figura No. 24: Refracción</a></li>
+<li><a href="capitulo-1.html#fig-25">Figura No. 25: Conversión de modo</a></li>
+<li><a href="capitulo-1.html#fig-26">Figura No. 26: Conversión de modo</a></li>
+<li><a href="capitulo-1.html#fig-27">Figura No. 27: Amplitud relativa</a></li>
+<li><a href="capitulo-1.html#fig-28">Figura No. 28: Ángulos críticos</a></li>
+<li><a href="capitulo-1.html#fig-29">Figura No. 29: Interfase Plexiglás-Acero</a></li>
+<li><a href="capitulo-1.html#fig-30">Figura No. 30: Transductor de haz angular</a></li>
+<li><a href="capitulo-1.html#fig-31">Figura No. 31: Atenuación</a></li>
+<li><a href="capitulo-1.html#fig-32">Figura No. 32: Divergencia del haz</a></li>
+<li><a href="capitulo-1.html#fig-33">Figura No. 33: Dispersión del medio</a></li>
+<li><a href="capitulo-1.html#fig-34">Figura No. 34: Dispersión del medio</a></li>
+<li><a href="capitulo-1.html#fig-35">Figura No. 35: El haz ultrasónico</a></li>
+<li><a href="capitulo-1.html#fig-36">Figura No. 36: Principio de Huygens</a></li>
+<li><a href="capitulo-1.html#fig-37">Figura No. 37: Efectos del campo cercano</a></li>
+<li><a href="capitulo-1.html#fig-38">Figura No. 38: Curva de respuesta de amplitud de un transductor típico</a></li>
+<li><a href="capitulo-1.html#fig-39">Figura No. 39: Divergencia del haz ultrasónico</a></li>
+<li><a href="capitulo-1.html#fig-40">Figura No. 40: Haz ultrasónico principal y lóbulos laterales</a></li>
+</ul>
+<h2 id="lista-figuras-capitulo-2">Capítulo 2: Introducción al Equipo Ultrasónico</h2>
+<ul class="lista-ref">
+<li><a href="capitulo-2.html#fig-41">Figura No. 41: Principio de funcionamiento de un palpador dual</a></li>
+<li><a href="capitulo-2.html#fig-42">Figura No. 42: Principio de funcionamiento del método de medición con eco múltiple</a></li>
+<li><a href="capitulo-2.html#fig-43">Figura No. 43: Principio de funcionamiento del método de medición TopCOAT</a></li>
+<li><a href="capitulo-2.html#fig-44">Figura No. 44: Método de medición Auto-V</a></li>
+<li><a href="capitulo-2.html#fig-45">Figura No. 45: Barrido &quot;B&quot; típico</a></li>
+<li><a href="capitulo-2.html#fig-46">Figura No. 46: Orientación de un palpador dual sobre una superficie curva convexa</a></li>
+<li><a href="capitulo-2.html#fig-47">Figura No. 47: Instrumento ultrasónico medidor de espesores DMS 2</a></li>
+<li><a href="capitulo-2.html#fig-48">Figura No. 48: Teclado del instrumento ultrasónico medidor de espesores DMS 2</a></li>
+<li><a href="capitulo-2.html#fig-49">Figura No. 49: Presentación de símbolos o iconos</a></li>
+<li><a href="capitulo-2.html#fig-50">Figura No. 50: Presentación de los parámetros de calibración</a></li>
+<li><a href="capitulo-2.html#fig-51">Figura No. 51: Presentación en pantalla del modo de medición</a></li>
+<li><a href="capitulo-2.html#fig-52">Figura No. 52: Presentación en pantalla del registrador de datos</a></li>
+<li><a href="capitulo-2.html#fig-53">Figura No. 53: Pantalla de la entrada de textos</a></li>
+<li><a href="capitulo-2.html#fig-54">Figura No. 54: Presentación en tamaño grande del valor del espesor medido</a></li>
+<li><a href="capitulo-2.html#fig-55">Figura No. 55: Diagrama de bloques de un instrumento ultrasónico detector de fallas</a></li>
+<li><a href="capitulo-2.html#fig-56">Figura No. 56: Instrumento ultrasónico detector de fallas modelo USM 35</a></li>
+<li><a href="capitulo-2.html#fig-57">Figura No. 57: Presentación en pantalla, grupos de funciones</a></li>
+<li><a href="capitulo-2.html#fig-58">Figura No. 58: Presentación en pantalla de las funciones del grupo seleccionado</a></li>
+<li><a href="capitulo-2.html#fig-59">Figura No. 59: Presentación en pantalla de la línea de medición</a></li>
+<li><a href="capitulo-2.html#fig-60">Figura No. 60: Teclas de función</a></li>
+<li><a href="capitulo-2.html#fig-61">Figura No. 61: Teclas especiales</a></li>
+<li><a href="capitulo-2.html#fig-62">Figura No. 62: Instrumento ultrasónico detector de fallas modelo USN 60</a></li>
+<li><a href="capitulo-2.html#fig-63">Figura No. 63: Menús, submenús y funciones a las que se tiene acceso a través del Menú Home</a></li>
+</ul>
+<h2 id="lista-figuras-capitulo-3">Capítulo 3: Técnicas de Inspección</h2>
+<ul class="lista-ref">
+<li><a href="capitulo-3.html#fig-50">Figura No. 50: Método de contacto</a></li>
+<li><a href="capitulo-3.html#fig-51">Figura No. 51: Método de inmersión</a></li>
+<li><a href="capitulo-3.html#fig-52">Figura No. 52: Modos de inspección (Técnica Pulso-Eco)</a></li>
+<li><a href="capitulo-3.html#fig-53">Figura No. 53: Instrumento ultrasónico con presentación tipo &quot;A&quot;</a></li>
+<li><a href="capitulo-3.html#fig-54">Figura No. 54: Escalas de la presentación tipo &quot;A&quot;</a></li>
+<li><a href="capitulo-3.html#fig-55">Figura No. 55: Instrumento ultrasónico con presentación tipo &quot;B&quot;</a></li>
+<li><a href="capitulo-3.html#fig-56">Figura No. 56: Presentación tipo &quot;B&quot;</a></li>
+<li><a href="capitulo-3.html#fig-57">Figura No. 57: Presentación tipo &quot;C&quot;</a></li>
+<li><a href="capitulo-3.html#fig-58">Figura No. 58: Relación señal-ruido</a></li>
+<li><a href="capitulo-3.html#fig-59">Figura No. 59: Tamaño de la discontinuidad</a></li>
+<li><a href="capitulo-3.html#fig-60">Figura No. 60: Orientación de la discontinuidad</a></li>
+<li><a href="capitulo-3.html#fig-61">Figura No. 61: Resolución Cercana</a></li>
+<li><a href="capitulo-3.html#fig-62">Figura No. 62: Resolución Lejana</a></li>
+<li><a href="capitulo-3.html#fig-63">Figura No. 63: Bloques patrón</a></li>
+<li><a href="capitulo-3.html#fig-64">Figura No. 64: Bloques patrón</a></li>
+</ul>
+<h2 id="lista-figuras-capitulo-4">Capítulo 4: Consideraciones Prácticas</h2>
+<ul class="lista-ref">
+<li><a href="capitulo-4.html#fig-65">Figura No. 65: Propagación del haz de ondas de corte</a></li>
+<li><a href="capitulo-4.html#fig-66">Figura No. 66: Distancia de salto y de medio salto (SD y SD/2)</a></li>
+<li><a href="capitulo-4.html#fig-67">Figura No. 67: Inspección de un cordón de soldadura con transductor de haz angular</a></li>
+<li><a href="capitulo-4.html#fig-68">Figura No. 68: Posición de una discontinuidad</a></li>
+<li><a href="capitulo-4.html#fig-69">Figura No. 69: Detección de una discontinuidad con “segunda pierna”</a></li>
+<li><a href="capitulo-4.html#fig-70">Figura No. 70: Juego de bloques ASTM tipo “B”</a></li>
+<li><a href="capitulo-4.html#fig-71">Figura No. 71: Trazado de la curva DAC</a></li>
+<li><a href="capitulo-4.html#fig-72">Figura No. 72: Técnica de caída de 6 dB</a></li>
+</ul>
+<h2 id="lista-figuras-capitulo-5">Capítulo 5: Procedimientos de Calibración</h2>
+<ul class="lista-ref">
+<li><a href="capitulo-5.html#fig-73">Figura No. 73: Pantalla de ajuste inicial</a></li>
+<li><a href="capitulo-5.html#fig-74">Figura No. 74: Pantalla de ajuste inicial del USN 60</a></li>
+</ul>
+<h2 id="lista-figuras-capitulo-6">Capítulo 6: Ejercicios Prácticos usando el USM 35</h2>
+<ul class="lista-ref">
+<li><a href="capitulo-6.html#fig-97">Figura No. 97: Palpador acoplado sobre el bloque con el espesor menor seleccionado</a></li>
+<li><a href="capitulo-6.html#fig-98">Figura No. 98: Ajuste del valor del espesor menor con la función P-DELAY</a></li>
+<li><a href="capitulo-6.html#fig-99">Figura No. 99: Palpador acoplado sobre el bloque con el espesor mayor seleccionado</a></li>
+<li><a href="capitulo-6.html#fig-100">Figura No. 100: Ajuste del valor del espesor mayor con la función MTLVEL</a></li>
+<li><a href="capitulo-6.html#fig-101">Figura No. 101: Palpador acoplado sobre el bloque con el espesor menor seleccionado</a></li>
+<li><a href="capitulo-6.html#fig-102">Figura No. 102: Palpador acoplado sobre el bloque con el espesor mayor seleccionado</a></li>
+<li><a href="capitulo-6.html#fig-103">Figura No. 103: Ajuste de sensibilidad</a></li>
+<li><a href="capitulo-6.html#fig-104">Figura No. 104: Verificación del poder de resolución</a></li>
+<li><a href="capitulo-6.html#fig-105">Figura No. 105: Palpador acoplado sobre el bloque con el espesor menor seleccionado</a></li>
+<li><a href="capitulo-6.html#fig-106">Figura No. 106: Ajuste del valor del espesor menor con la función P-DELAY</a></li>
+<li><a href="capitulo-6.html#fig-107">Figura No. 107: Palpador acoplado sobre el bloque con el espesor mayor seleccionado</a></li>
+<li><a href="capitulo-6.html#fig-108">Figura No. 108: Ajuste del valor del espesor mayor con la función MTLVEL</a></li>
+<li><a href="capitulo-6.html#fig-109">Figura No. 109: Palpador acoplado sobre el bloque con el espesor menor seleccionado</a></li>
+<li><a href="capitulo-6.html#fig-110">Figura No. 110: Palpador acoplado sobre el bloque con el espesor mayor seleccionado</a></li>
+<li><a href="capitulo-6.html#fig-111">Figura No. 111: Palpador acoplado sobre el bloque IIW y dirigido a la superficie curva</a></li>
+<li><a href="capitulo-6.html#fig-112">Figura No. 112: Palpador de 45° dirigido hacia el inserto de plexiglás</a></li>
+<li><a href="capitulo-6.html#fig-113">Figura No. 113: Palpador de 60° dirigido hacia el inserto de plexiglás</a></li>
+<li><a href="capitulo-6.html#fig-114">Figura No. 114: Posición del palpador dirigido a la superficie curva con radio de 4&quot;</a></li>
+<li><a href="capitulo-6.html#fig-115">Figura No. 115: Ajuste del valor de la distancia menor con la función P-DELAY</a></li>
+<li><a href="capitulo-6.html#fig-116">Figura No. 116: Ajuste del valor de la distancia mayor con la función MTLVEL</a></li>
+<li><a href="capitulo-6.html#fig-117">Figura No. 117: Posición del palpador dirigido a la superficie curva con radio de 4&quot;</a></li>
+<li><a href="capitulo-6.html#fig-118">Figura No. 118: Palpador dirigido hacia el barreno para el ajuste de sensibilidad</a></li>
+<li><a href="capitulo-6.html#fig-119">Figura No. 119: Palpador acoplado sobre el bloque IIW tipo 2</a></li>
+<li><a href="capitulo-6.html#fig-120">Figura No. 120: Palpador acoplado sobre el bloque AWS tipo DSC dirigido a la superficie curva con radio de 3&quot;</a></li>
+<li><a href="capitulo-6.html#fig-121">Figura No. 121: Palpador acoplado sobre el bloque AWS tipo DSC dirigido a la superficie curva con radio de 3&quot;</a></li>
+<li><a href="capitulo-6.html#fig-122">Figura No. 122: Posición del palpador dirigido a la superficie curva con radio de 3&quot;</a></li>
+<li><a href="capitulo-6.html#fig-123">Figura No. 123: Ajuste del valor de la distancia menor con la función P-DELAY</a></li>
+<li><a href="capitulo-6.html#fig-124">Figura No. 124: Ajuste del valor de la distancia mayor con la función MTLVEL</a></li>
+<li><a href="capitulo-6.html#fig-125">Figura No. 125: Posición del palpador dirigido a la superficie curva con radio de 3&quot;</a></li>
+<li><a href="capitulo-6.html#fig-126">Figura No. 126: Palpador dirigido hacia la ranura para el ajuste de sensibilidad</a></li>
+<li><a href="capitulo-6.html#fig-127">Figura No. 127: Palpador acoplado sobre el bloque y dirigido a la superficie curva</a></li>
+<li><a href="capitulo-6.html#fig-128">Figura No. 128: Palpador acoplado sobre el bloque y dirigido hacia el barreno</a></li>
+<li><a href="capitulo-6.html#fig-129">Figura No. 129: Palpador acoplado sobre el bloque y dirigido a la superficie curva</a></li>
+<li><a href="capitulo-6.html#fig-130">Figura No. 130: Ajuste del valor de la distancia menor con la función P-DELAY</a></li>
+<li><a href="capitulo-6.html#fig-131">Figura No. 131: Ajuste del valor de la distancia mayor con la función MTLVEL</a></li>
+<li><a href="capitulo-6.html#fig-132">Figura No. 132: Palpador acoplado sobre el bloque y dirigido a la superficie curva</a></li>
+<li><a href="capitulo-6.html#fig-133">Figura No. 133: Palpador dirigido hacia el barreno para el ajuste de sensibilidad</a></li>
+</ul>
+<h1 id="lista-tablas">Lista de tablas</h1>
+<h2 id="lista-tablas-introduccion">Introducción</h2>
+<ul class="lista-ref">
+<li><a href="introduccion.html#tab-cronologia">Tabla (tab-cronologia)</a></li>
+<li><a href="introduccion.html#tab-pnd-superficiales">Tabla (tab-pnd-superficiales)</a></li>
+<li><a href="introduccion.html#tab-pnd-volumetricas">Tabla (tab-pnd-volumetricas)</a></li>
+<li><a href="introduccion.html#tab-pnd-hermeticidad">Tabla (tab-pnd-hermeticidad)</a></li>
+</ul>
+<h2 id="lista-tablas-capitulo-1">Capítulo 1: Principios de Ultrasonido</h2>
+<ul class="lista-ref">
+<li><a href="capitulo-1.html#tab-hz">Múltiplos del Hertz</a></li>
+<li><a href="capitulo-1.html#tab-c1-colores">Código de colores por frecuencia</a></li>
+</ul>
+<h2 id="lista-tablas-capitulo-2">Capítulo 2: Introducción al Equipo Ultrasónico</h2>
+<ul class="lista-ref">
+<li><a href="capitulo-2.html#tab-palpadores-da">Características y rangos de medición de la serie de palpadores DA</a></li>
+<li><a href="capitulo-2.html#tab-acoplantes">Acoplantes de General Electric Inspection Technologies</a></li>
+<li><a href="capitulo-2.html#tab-teclas">Teclas especiales del DMS 2</a></li>
+<li><a href="capitulo-2.html#c2-tab-burdo-1">Funciones con ajuste burdo y fino (1 de 2)</a></li>
+<li><a href="capitulo-2.html#c2-tab-burdo-2">Funciones con ajuste burdo y fino (2 de 2)</a></li>
+</ul>
+<h2 id="lista-tablas-capitulo-3">Capítulo 3: Técnicas de Inspección</h2>
+<ul class="lista-ref">
+<li><a href="capitulo-3.html#tab-sens">Tabla (tab-sens)</a></li>
+<li><a href="capitulo-3.html#tab-bloques">Resumen de bloques y sus usos</a></li>
+</ul>
+<h2 id="lista-tablas-capitulo-4">Capítulo 4: Consideraciones Prácticas</h2>
+<ul class="lista-ref">
+<li><a href="capitulo-4.html#tab-c4-1">Técnicas para determinar las características de la discontinuidad (tabla sin número en el original)</a></li>
+</ul>
+<h2 id="lista-tablas-capitulo-8">Capítulo 8: Tablas y Fórmulas</h2>
+<ul class="lista-ref">
+<li><a href="capitulo-8.html#tab-propiedades-acusticas">Propiedades Acústicas</a></li>
+</ul>
+
+</article>
+<nav class="paginacion" aria-label="Navegación entre capítulos"><span></span><a class="sig" href="introduccion.html">Introducción &rarr;</a></nav>
+</main>
+<button id="arriba" class="arriba" aria-label="Volver arriba" hidden>&uarr;</button>
+</body>
+</html>
